@@ -159,6 +159,7 @@ Currently these countries are available:
 * Georgia
 * Kazakhstan
 * Faroe Islands
+* Gibraltar
 
 But the list is constantly extending.
 
