@@ -151,6 +151,7 @@ Currently these countries are available:
 * Latvia
 * Malta
 * Monaco
+* San Marino
 
 But the list is constantly extending.
 
