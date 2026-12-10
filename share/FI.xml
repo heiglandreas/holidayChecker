@@ -3,19 +3,23 @@
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
           xsi:schemaLocation="https://heigl.org/xml/xsd/holidays.xsd"
 >
+    <resources>
+        <resource href="https://almanakka.helsinki.fi/fi/liputus-ja-juhlapaivat/" lastChecked="2026-12-10">Helsingin yliopiston almanakkatoimisto, Liputus- ja juhlapäivät</resource>
+        <resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Finland" lastChecked="2026-12-10">Wikipedia</resource>
+    </resources>
     <date day="1" month="1" free="true">Uudenvuodenpäivä</date>
     <date day="6" month="1" free="true">Loppiainen</date>
-    <easter offset="-7" free="false">Palmusunnuntai</easter>
     <easter offset="-2" free="true">Pitkäperjantai</easter>
-    <easter offset="0" free="false">Pääsiäispäivä</easter>
+    <easter offset="0" free="true">Pääsiäispäivä</easter>
     <easter offset="1" free="true">2. pääsiäispäivä</easter>
     <easter offset="39" free="true">Helatorstai</easter>
     <easter offset="49" free="true">Helluntai</easter>
     <date day="1" month="5" free="true">Vappu</date>
     <relative day="26" month="6" free="true" relation="last friday">Juhannusaatto</relative>
     <relative day="27" month="6" free="true" relation="last saturday">Juhannuspäivä</relative>
-    <date day="12" month="6" free="true">Itsenäisyyspäivä</date>
+    <relative day="30" month="10" free="true" relation="next saturday">Pyhäinpäivä</relative>
+    <date day="6" month="12" free="true">Itsenäisyyspäivä</date>
     <date day="24" month="12" free="true">Jouluaatto</date>
     <date day="25" month="12" free="true">Joulupäivä</date>
-    <date day="24" month="12" free="true">Tapaninpäivä</date>
+    <date day="26" month="12" free="true">Tapaninpäivä</date>
 </holidays>
