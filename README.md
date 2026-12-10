@@ -154,6 +154,7 @@ Currently these countries are available:
 * San Marino
 * Vatican City
 * Montenegro
+* North Macedonia
 
 But the list is constantly extending.
 

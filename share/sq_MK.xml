@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://fol.mk/nga-gjithsej-11-dite-jo-pune-per-vitin-2026-ne-maqedoni-7-do-te-jene-vikende-te-zgjatura/" lastChecked="2026-12-10">Ditët jo pune 2026 sipas Ligjit për Festat (Gazeta Zyrtare 21/98, 18/07)</resource>
+		<resource href="https://trudovopravo.mk/wp-content/uploads/2020/07/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8%D1%86%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0-%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0-%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B8%D1%80%D0%B0%D0%BD-%D1%82%D0%B5%D0%BA%D1%81%D1%82.pdf" lastChecked="2026-12-10">Закон за празниците на Република Македонија, консолидиран текст (Сл. весник 21/1998, 18/2007)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_North_Macedonia" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="sunday" forwardto="monday">Viti i Ri</date>
+	<date day="7" month="1" free="true" forwardwhen="sunday" forwardto="monday">Krishtlindja sipas kalendarit ortodoks</date>
+	<easterorthodox offset="1" free="true">Pashka – dita e dytë sipas kalendarit ortodoks</easterorthodox>
+	<date day="1" month="5" free="true" forwardwhen="sunday" forwardto="monday">Dita e Punës</date>
+	<date day="1" month="10" free="true" calendar="islamic-umalqura" forwardwhen="sunday" forwardto="monday">Fitër Bajrami</date>
+	<date day="24" month="5" free="true" forwardwhen="sunday" forwardto="monday">Shën Kirili dhe Metodi</date>
+	<date day="2" month="8" free="true" forwardwhen="sunday" forwardto="monday">Dita e Republikës</date>
+	<date day="8" month="9" free="true" forwardwhen="sunday" forwardto="monday">Dita e Pavarësisë</date>
+	<date day="11" month="10" free="true" forwardwhen="sunday" forwardto="monday">Dita e Kryengritjes Popullore</date>
+	<date day="23" month="10" free="true" forwardwhen="sunday" forwardto="monday">Dita e Luftës Revolucionare Maqedonase</date>
+	<date day="8" month="12" free="true" forwardwhen="sunday" forwardto="monday">Shën Klimenti i Ohrit</date>
+</holidays>
