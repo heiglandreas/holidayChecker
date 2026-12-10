@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://press.vatican.va/content/leo-xiv/it/motu_proprio/documents/20251123-regolamento-personale-curia-romana.html" lastChecked="2026-12-10">Regolamento del Personale della Curia Romana (23 novembre 2025), Art. 52</resource>
+		<resource href="https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19920204_regolamento-curia-romana_it.html" lastChecked="2026-12-10">Regolamento Generale della Curia Romana (4 febbraio 1992)</resource>
+		<resource href="https://www.vatican.va/archive/cod-iuris-canonici/ita/documents/cic_libroIV_1246-1248_it.html" lastChecked="2026-12-10">Codice di Diritto Canonico, can. 1246</resource>
+		<resource href="https://www.vaticannews.va/de/vatikan/news/2025-09/heiliger-jesuit-robert-bellarmin-namenspatron-papst-leo-xiv.html" lastChecked="2026-12-10">Vatican News, Robert Bellarmin Namenspatron von Papst Leo XIV.</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Vatican_City" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">Maria Santissima Madre di Dio</date>
+	<date day="6" month="1" free="true">Epifania del Signore</date>
+	<date day="11" month="2" free="true">Anniversario della istituzione dello Stato della Città del Vaticano</date>
+	<date day="13" month="3" free="true" firstobservance="2014" lastobservance="2025">Anniversario della elezione del Romano Pontefice</date>
+	<date day="19" month="3" free="true">San Giuseppe</date>
+	<easter offset="-3" free="true">Giovedì Santo</easter>
+	<easter offset="-2" free="true">Venerdì Santo</easter>
+	<easter offset="-1" free="true">Sabato Santo</easter>
+	<easter offset="0" free="true">Pasqua di Risurrezione</easter>
+	<easter offset="1" free="true">Lunedì di Pasqua</easter>
+	<easter offset="2" free="true">Martedì di Pasqua</easter>
+	<date day="23" month="4" free="true" firstobservance="2013" lastobservance="2024">Onomastico del Romano Pontefice</date>
+	<date day="1" month="5" free="true">San Giuseppe artigiano</date>
+	<date day="8" month="5" free="true" firstobservance="2026">Anniversario della elezione del Romano Pontefice</date>
+	<date day="29" month="6" free="true">Santi Pietro e Paolo</date>
+	<date day="14" month="8" free="true">Vigilia dell'Assunzione di Maria Santissima</date>
+	<date day="15" month="8" free="true">Assunzione di Maria Santissima</date>
+	<date day="16" month="8" free="true">Giorno successivo all'Assunzione di Maria Santissima</date>
+	<date day="17" month="9" free="true" firstobservance="2025">Onomastico del Romano Pontefice</date>
+	<date day="1" month="11" free="true">Tutti i Santi</date>
+	<date day="2" month="11" free="true">Commemorazione dei fedeli defunti</date>
+	<date day="8" month="12" free="true">Immacolata Concezione</date>
+	<date day="24" month="12" free="true">Vigilia del Santo Natale</date>
+	<date day="25" month="12" free="true">Santo Natale</date>
+	<date day="26" month="12" free="true">Santo Stefano</date>
+	<date day="27" month="12" free="true">San Giovanni Apostolo</date>
+	<date day="31" month="12" free="true">Ultimo giorno dell'anno</date>
+</holidays>

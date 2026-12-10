@@ -152,6 +152,7 @@ Currently these countries are available:
 * Malta
 * Monaco
 * San Marino
+* Vatican City
 
 But the list is constantly extending.
 
