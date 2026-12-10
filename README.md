@@ -157,6 +157,7 @@ Currently these countries are available:
 * North Macedonia
 * Kosovo
 * Georgia
+* Kazakhstan
 
 But the list is constantly extending.
 

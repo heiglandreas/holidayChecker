@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://zakon.uchet.kz/kaz/docs/Z010000267_" lastChecked="2026-12-10">Қазақстан Республикасындағы мерекелер туралы Қазақстан Республикасының 2001 жылғы 13 желтоқсандағы № 267-II Заңы (01.07.2026)</resource>
+		<resource href="https://zakon.uchet.kz/kaz/docs/Z1100000509" lastChecked="2026-12-10">2011 жылғы 14 желтоқсандағы № 509-IV Заң (Тұңғыш Президент күні)</resource>
+		<resource href="https://zakon.uchet.kz/kaz/docs/K1500000414" lastChecked="2026-12-10">Қазақстан Республикасының Еңбек кодексі, 84-бап</resource>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z010000267_" lastChecked="2026-12-10">Закон «О праздниках в Республике Казахстан» и изменения (см. ru_KZ.xml)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Kazakhstan" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Жаңа жыл</date>
+	<date day="2" month="1" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Жаңа жыл</date>
+	<date day="7" month="1" free="true" firstobservance="2006">Православиелік Рождество</date>
+	<date day="8" month="3" free="true" forwardwhen="saturday sunday" forwardto="monday">Халықаралық әйелдер күні</date>
+	<date day="15" month="3" free="true" firstobservance="2027" forwardwhen="saturday sunday" forwardto="monday">Қазақстан Республикасының Конституциясы күні</date>
+	<date day="22" month="3" free="true" lastobservance="2009" forwardwhen="saturday sunday" forwardto="monday">Наурыз мейрамы</date>
+	<date day="21" month="3" free="true" firstobservance="2010" forwardwhen="saturday" forwardto="tuesday" alternateforwardwhen="sunday" alternateforwardto="wednesday">Наурыз мейрамы</date>
+	<date day="22" month="3" free="true" firstobservance="2010" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="wednesday">Наурыз мейрамы</date>
+	<date day="23" month="3" free="true" firstobservance="2010" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Наурыз мейрамы</date>
+	<date day="1" month="5" free="true" forwardwhen="saturday sunday" forwardto="monday">Қазақстан халқының бірлігі мерекесі</date>
+	<date day="7" month="5" free="true" firstobservance="2013" forwardwhen="saturday" forwardto="tuesday" alternateforwardwhen="sunday" alternateforwardto="monday">Отан қорғаушы күні</date>
+	<date day="9" month="5" free="true" forwardwhen="saturday sunday" forwardto="monday">Жеңіс күні</date>
+	<date day="6" month="7" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Астана күні</date>
+	<date day="30" month="8" free="true" lastobservance="2025" forwardwhen="saturday sunday" forwardto="monday">Қазақстан Республикасының Конституциясы күні</date>
+	<date day="25" month="10" free="true" lastobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Қазақстан Республикасы күні</date>
+	<date day="25" month="10" free="true" firstobservance="2022" forwardwhen="saturday sunday" forwardto="monday">Қазақстан Республикасы күні</date>
+	<date day="1" month="12" free="true" firstobservance="2012" lastobservance="2021" forwardwhen="saturday sunday" forwardto="monday">Қазақстан Республикасының Тұңғыш Президенті күні</date>
+	<date day="16" month="12" free="true" lastobservance="2021" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Тәуелсіздік күні</date>
+	<date day="17" month="12" free="true" lastobservance="2021" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Тәуелсіздік күні</date>
+	<date day="16" month="12" free="true" firstobservance="2022" forwardwhen="saturday sunday" forwardto="monday">Тәуелсіздік күні</date>
+	<date day="10" month="12" free="true" calendar="islamic-umalqura" firstobservance="2006">Құрбан айттың бірінші күні</date>
+</holidays>
