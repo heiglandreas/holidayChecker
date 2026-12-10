@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://legimonaco.mc/tnc/loi/1966/02-18-798/" lastChecked="2026-12-10">Loi n° 798 du 18 février 1966 portant fixation des jours fériés légaux</resource>
+		<resource href="https://www.gouv.mc/en/government-institutions/history-and-heritage/symbols/fete-nationale" lastChecked="2026-12-10">Gouvernement Princier, Fête nationale</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Monaco" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="sunday" forwardto="monday">Jour de l'an</date>
+	<date day="27" month="1" free="true">Sainte-Dévote</date>
+	<easter offset="1" free="true">Lundi de Pâques</easter>
+	<date day="1" month="5" free="true" forwardwhen="sunday" forwardto="monday">Premier mai</date>
+	<easter offset="39" free="true">Ascension</easter>
+	<easter offset="50" free="true">Lundi de Pentecôte</easter>
+	<easter offset="60" free="true">Fête-Dieu</easter>
+	<date day="15" month="8" free="true" forwardwhen="sunday" forwardto="monday">Assomption</date>
+	<date day="1" month="11" free="true" forwardwhen="sunday" forwardto="monday">Toussaint</date>
+	<date day="19" month="11" free="true" forwardwhen="sunday" forwardto="monday">Fête du Prince</date>
+	<date day="8" month="12" free="true">Immaculée-Conception</date>
+	<date day="25" month="12" free="true" forwardwhen="sunday" forwardto="monday">Noël</date>
+</holidays>
