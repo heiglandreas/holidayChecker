@@ -155,6 +155,7 @@ Currently these countries are available:
 * Vatican City
 * Montenegro
 * North Macedonia
+* Kosovo
 
 But the list is constantly extending.
 

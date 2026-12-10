@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.uni-gjilan.net/wp-content/uploads/2021/01/LIGJI-NR.-03-L-064-P%C3%8BR-FESTAT-ZYRTARE-N%C3%8B-REPUBLIK%C3%8BN-E-KOSOV%C3%8BS.pdf" lastChecked="2026-12-10">Ligji Nr. 03/L-064 për festat zyrtare në Republikën e Kosovës (Gazeta Zyrtare Nr. 30, 15.06.2008)</resource>
+		<resource href="https://bqk-kos.org/wp-content/uploads/2025/01/Kalendari-i-festave-2025.pdf" lastChecked="2026-12-10">Ministria e Punëve të Brendshme, Festat zyrtare 2025 / Službeni praznici 2025</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Kosovo" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Nova godina</date>
+	<date day="2" month="1" free="true" firstobservance="2008" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday monday" alternateforwardto="tuesday">Nova godina</date>
+	<date day="7" month="1" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Pravoslavni Božić</date>
+	<date day="17" month="2" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Dan nezavisnosti Republike Kosova</date>
+	<date day="9" month="4" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Dan Ustava Republike Kosova</date>
+	<easter offset="1" free="true" firstobservance="2008">Katolički Uskrs, Uskršnji ponedeljak</easter>
+	<easterorthodox offset="1" free="true" firstobservance="2008">Pravoslavni Uskrs, Uskršnji ponedeljak</easterorthodox>
+	<date day="1" month="5" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Međunarodni dan rada</date>
+	<date day="9" month="5" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Dan Evrope</date>
+	<date day="1" month="10" free="true" firstobservance="2008" calendar="islamic-umalqura" forwardwhen="saturday sunday" forwardto="monday">Fitr Bajram, prvi dan</date>
+	<date day="10" month="12" free="true" firstobservance="2008" calendar="islamic-umalqura" forwardwhen="saturday sunday" forwardto="monday">Kurban Bajram, prvi dan</date>
+	<date day="25" month="12" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Katolički Božić</date>
+</holidays>
