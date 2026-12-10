@@ -156,6 +156,7 @@ Currently these countries are available:
 * Montenegro
 * North Macedonia
 * Kosovo
+* Georgia
 
 But the list is constantly extending.
 
