@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://legislation.mt/eli/cap/252/mlt" lastChecked="2026-12-10">Att dwar il-Festi Nazzjonali u Btajjel Pubbliċi oħra (Kapitolu 252)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Malta" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">L-Ewwel tas-Sena</date>
+	<date day="10" month="2" free="true">Il-Festa tan-Nawfraġju ta' San Pawl</date>
+	<date day="19" month="3" free="true">Il-Festa ta' San Ġużepp</date>
+	<date day="31" month="3" free="true">Jum il-Ħelsien</date>
+	<easter offset="-2" free="true">Il-Ġimgħa l-Kbira</easter>
+	<date day="1" month="5" free="true">Jum il-Ħaddiem</date>
+	<date day="7" month="6" free="true">Sette Giugno</date>
+	<date day="29" month="6" free="true">Il-Festa ta' San Pietru u San Pawl</date>
+	<date day="15" month="8" free="true">Il-Festa ta' Santa Marija</date>
+	<date day="8" month="9" free="true">Jum il-Vittorja</date>
+	<date day="21" month="9" free="true">Jum l-Indipendenza</date>
+	<date day="8" month="12" free="true">Il-Festa tal-Immakulata Kunċizzjoni</date>
+	<date day="13" month="12" free="true">Jum ir-Repubblika</date>
+	<date day="25" month="12" free="true">Il-Milied</date>
+</holidays>

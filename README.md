@@ -149,6 +149,7 @@ Currently these countries are available:
 * Iceland
 * Lithuania
 * Latvia
+* Malta
 
 But the list is constantly extending.
 
