@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="https://heigl.org/xml/xsd/holidays.xsd"
+>
+    <date day="1" month="1" free="true" forwardwhen="sunday" forwardto="monday" firstobservance="2020" lastobservance="2030">date</date>
+</holidays>

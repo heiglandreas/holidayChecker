@@ -69,8 +69,8 @@ class HolidayIteratorFactory
 		];
 
 		$this->decorators = [
-			new ObservanceDecoratorFactory(),
 			new SwapDecoratorFactory(),
+			new ObservanceDecoratorFactory(),
 		];
 	}
 
