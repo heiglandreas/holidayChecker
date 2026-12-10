@@ -10,7 +10,7 @@
 	<date day="5" month="2" free="true">Unity Day</date>
 	<date day="6" month="4" free="true">Cyprien Ntaryamira Day</date>
 	<date day="1" month="5" free="true">Labour Day</date>
-	<easter offset="40" free="true">Ascension</easter>
+	<easter offset="39" free="true">Ascension</easter>
 	<date day="1" month="7" free="true">Independence Day</date>
 	<date day="15" month="8" free="true">Assumption</date>
 	<date day="13" month="10" free="true">Rwagasore Day</date>

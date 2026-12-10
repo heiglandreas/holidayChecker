@@ -15,6 +15,6 @@
 	<date day="28" month="11" free="true" comment="Republic Day">Jour de la République</date>
 	<date day="25" month="12" free="true" comment="Christmas Day">Noël</date>
 	<easter offset="1" free="true" comment="Easter Monday">Lundi de Pâques</easter>
-	<easter offset="40" free="true" comment="Ascension Day">Ascension</easter>
+	<easter offset="39" free="true" comment="Ascension Day">Ascension</easter>
 	<easter offset="50" free="true" comment="Whit Monday">Lundi de Pentecôte</easter>
 </holidays>

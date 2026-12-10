@@ -9,7 +9,7 @@
     <date day="25" month="3" free="true" comment="Annunciation/Independence Day">Ευαγγελισμός της Θεοτόκου/Εικοστή Πέμπτη Μαρτίου</date>
     <easterorthodox offset="-2" free="true" comment="Good Friday">Μεγάλη Παρασκευή</easterorthodox>
     <easterorthodox offset="0" free="true" comment="Easter Sunday">Κυριακή του Πάσχα</easterorthodox>
-    <easterorthodox offset="-1" free="true" comment="Easter Monday">Δευτέρα του Πάσχα</easterorthodox>
+    <easterorthodox offset="1" free="true" comment="Easter Monday">Δευτέρα του Πάσχα</easterorthodox>
     <date day="1" month="5" free="true" comment="Labour Day">Εργατική Πρωτομαγιά</date>
     <easterorthodox offset="49" free="true" comment="Pentecost">Πεντηκοστή'</easterorthodox>
     <easterorthodox offset="50" free="true" comment="Pentecost Monday">Δευτέρα Πεντηκοστής</easterorthodox>
