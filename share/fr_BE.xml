@@ -7,7 +7,7 @@
     <easter offset="0" free="false">Pâques</easter>
     <easter offset="1" free="true">Lundi de Pâques</easter>
     <date day="1" month="5" free="true">Fête du Travail</date>
-    <easter offset="40" free="true">Ascension</easter>
+    <easter offset="39" free="true">Ascension</easter>
     <easter offset="49" free="true">Pentecôte</easter>
     <easter offset="50" free="true">Lundi de Pentecôte</easter>
     <date day="21" month="7" free="true">Fête nationale</date>

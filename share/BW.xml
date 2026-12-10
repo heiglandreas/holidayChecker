@@ -12,7 +12,7 @@
 	<easter offset="-2" free="true">Good Friday</easter>
 	<easter offset="1" free="true">Easter Monday</easter>
 	<date day="1" month="5" free="true">Labour Day</date>
-	<easter offset="40" free="true">Ascension Day</easter>
+	<easter offset="39" free="true">Ascension Day</easter>
 	<date day="1" month="7" free="true">Sir Seretse Khama Day</date>
 	<relative day="1" month="7" relation="third monday of july" free="true">Presidents' Day</relative>
 	<date day="30" month="9" free="true">Botswana Day</date>

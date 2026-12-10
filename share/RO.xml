@@ -17,8 +17,8 @@
 	<easterorthodox offset="0" free="true" comment="Easter Sunday">Paștele</easterorthodox>
 	<easterorthodox offset="1" free="true" comment="Easter Monday">Paștele</easterorthodox>
 	<date day="1" month="6" free="true" comment="Childrens Day">Ziua Copilului</date>
+	<easterorthodox offset="49" free="true" comment="Pentecost">Rusaliile</easterorthodox>
 	<easterorthodox offset="50" free="true" comment="Pentecost">Rusaliile</easterorthodox>
-	<easterorthodox offset="51" free="true" comment="Pentecost">Rusaliile</easterorthodox>
 	<date day="15" month="8" free="true" comment="Dormition of the Mother of God">Adormirea Maicii Domnului</date>
 	<date day="30" month="11" free="true" comment="Saint Andrews Day">Sfântul Andrei</date>
 	<date day="1" month="12" free="true" comment="National Day of Romania">Ziua Națională a României</date>

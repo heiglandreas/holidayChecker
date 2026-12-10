@@ -9,7 +9,7 @@
 	<date day="1" month="1" free="true">New Year's Day</date>
 	<date day="29" month="3" free="true">Barthelemy Boganda Day</date>
 	<easter offset="1" free="true">Easter Monday</easter>
-	<easter offset="40" free="true">Ascension Day</easter>
+	<easter offset="39" free="true">Ascension Day</easter>
 	<easter offset="50" free="true">Whit Monday</easter>
 	<date day="1" month="5" free="true">Labour Day</date>
 	<date day="30" month="6" free="true">General Prayer Day</date>

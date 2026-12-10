@@ -7,7 +7,7 @@
     <easter offset="0" free="false">Paas</easter>
     <easter offset="1" free="true">Paasmaandag</easter>
     <date day="1" month="5" free="true">Dag van de arbeid</date>
-    <easter offset="40" free="true">Onze Lieve Heer hemelvaart</easter>
+    <easter offset="39" free="true">Onze Lieve Heer hemelvaart</easter>
     <easter offset="49" free="true">Pinkster</easter>
     <easter offset="50" free="true">Pinkstermaandag</easter>
     <date day="21" month="7" free="true">Nationale feestdag</date>

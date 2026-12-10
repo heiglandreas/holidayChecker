@@ -10,7 +10,7 @@
     <date day="1" month="1" free="true">New Year's Day</date>
 		<easter offset="1" free="true">Easter Monday</easter>
     <date day="1" month="5" free="true">Labour Day</date>
-		<easter offset="40" free="true">Ascension Day</easter>
+		<easter offset="39" free="true">Ascension Day</easter>
 		<easter offset="50" free="true">Whit Monday</easter>
     <date day="7" month="8" free="true">Independence Day</date>
     <date day="15" month="8" free="true">Assumption Day</date>
