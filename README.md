@@ -160,6 +160,7 @@ Currently these countries are available:
 * Kazakhstan
 * Faroe Islands
 * Gibraltar
+* Åland
 
 But the list is constantly extending.
 
