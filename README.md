@@ -148,6 +148,7 @@ Currently these countries are available:
 * Liechtenstein
 * Iceland
 * Lithuania
+* Latvia
 
 But the list is constantly extending.
 
