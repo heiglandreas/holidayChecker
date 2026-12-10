@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<xi:include href="ME-Cyrl.xml" parse="xml" xpointer="xpointer(*/*)">
+		<xi:fallback></xi:fallback>
+	</xi:include>
+	<date day="1" month="10" free="true" calendar="islamic-umalqura" comment="Eid al-Fitr">Рамазански бајрам</date>
+	<date day="2" month="10" free="true" calendar="islamic-umalqura" comment="Eid al-Fitr">Рамазански бајрам</date>
+	<date day="3" month="10" free="true" calendar="islamic-umalqura" comment="Eid al-Fitr">Рамазански бајрам</date>
+	<date day="10" month="12" free="true" calendar="islamic-umalqura" comment="Eid al-Adha">Курбански бајрам</date>
+	<date day="11" month="12" free="true" calendar="islamic-umalqura" comment="Eid al-Adha">Курбански бајрам</date>
+	<date day="12" month="12" free="true" calendar="islamic-umalqura" comment="Eid al-Adha">Курбански бајрам</date>
+</holidays>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://wapi.gov.me/download/927f23a3-db4e-4f65-9f29-ce3c9dde0c90?version=1.0" lastChecked="2026-12-10">Zakon o državnim i drugim praznicima, prečišćeni tekst (Sl. list RCG 27/07, Sl. list CG 36/13, 145/21)</resource>
+		<resource href="https://bilansbiro.com/vijesti/13-i-14-novembar-neradni-dani-njegosev-dan/" lastChecked="2026-12-10">Njegošev dan od 2023. dva dana (Sl. list CG 3/23, 30/23)</resource>
+		<resource href="https://unija.com/cg/slobodni-dani-za-vrijeme-praznika/" lastChecked="2026-12-10">Zakon o svetkovanju vjerskih praznika (Sl. list RCG 56/93, 27/94, Sl. list CG 73/10)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Montenegro" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="sunday" forwardto="monday">Nova godina</date>
+	<date day="2" month="1" free="true" forwardwhen="sunday" forwardto="monday" alternateforwardwhen="monday" alternateforwardto="tuesday">Nova godina</date>
+	<date day="1" month="5" free="true" forwardwhen="sunday" forwardto="monday">Praznik rada</date>
+	<date day="2" month="5" free="true" forwardwhen="sunday" forwardto="monday" alternateforwardwhen="monday" alternateforwardto="tuesday">Praznik rada</date>
+	<date day="21" month="5" free="true" forwardwhen="sunday" forwardto="monday">Dan nezavisnosti</date>
+	<date day="22" month="5" free="true" forwardwhen="sunday" forwardto="monday" alternateforwardwhen="monday" alternateforwardto="tuesday">Dan nezavisnosti</date>
+	<date day="13" month="7" free="true" forwardwhen="sunday" forwardto="monday">Dan državnosti</date>
+	<date day="14" month="7" free="true" forwardwhen="sunday" forwardto="monday" alternateforwardwhen="monday" alternateforwardto="tuesday">Dan državnosti</date>
+	<date day="20" month="9" free="false" firstobservance="2013">Dan Ekološke države</date>
+	<date day="13" month="11" free="true" firstobservance="2022" lastobservance="2022">Njegošev dan, crnogorski praznik kulture</date>
+	<date day="13" month="11" free="true" firstobservance="2023" forwardwhen="sunday" forwardto="monday">Njegošev dan, crnogorski praznik kulture</date>
+	<date day="14" month="11" free="true" firstobservance="2023" forwardwhen="sunday" forwardto="monday" alternateforwardwhen="monday" alternateforwardto="tuesday">Njegošev dan, crnogorski praznik kulture</date>
+</holidays>

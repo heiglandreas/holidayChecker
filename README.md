@@ -153,6 +153,7 @@ Currently these countries are available:
 * Monaco
 * San Marino
 * Vatican City
+* Montenegro
 
 But the list is constantly extending.
 
