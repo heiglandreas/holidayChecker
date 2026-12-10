@@ -158,6 +158,7 @@ Currently these countries are available:
 * Kosovo
 * Georgia
 * Kazakhstan
+* Faroe Islands
 
 But the list is constantly extending.
 
