@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<xi:include href="ME-Latn.xml" parse="xml" xpointer="xpointer(*/*)">
+		<xi:fallback></xi:fallback>
+	</xi:include>
+	<easter offset="-2" free="true">Veliki petak</easter>
+	<easter offset="1" free="true">Uskrs, drugi dan</easter>
+	<date day="1" month="11" free="true">Svi Sveti</date>
+	<date day="24" month="12" free="true">Badnji dan</date>
+	<date day="25" month="12" free="true">Božić</date>
+	<date day="26" month="12" free="true">Božić</date>
+</holidays>

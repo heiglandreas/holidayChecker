@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021104.html" lastChecked="2026-12-10">Legge 18 dicembre 1990 n.152, Calendario delle Festività</resource>
+		<resource href="https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17017907.html" lastChecked="2026-12-10">Legge per la tutela del lavoro e dei lavoratori sammarinesi (1949), Art. 17</resource>
+		<resource href="https://it.wikipedia.org/wiki/San_Marino" lastChecked="2026-12-10">Wikipedia</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_San_Marino" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">Maria Santissima Madre di Dio</date>
+	<date day="6" month="1" free="true">Epifania del Signore</date>
+	<date day="5" month="2" free="true">Sant'Agata, Compatrona della Repubblica</date>
+	<easter offset="-47" free="true" restriction="afternoon only" lastobservance="1990">Pomeriggio dell'ultimo giorno di carnevale</easter>
+	<easter offset="-47" free="false" firstobservance="1991">Pomeriggio dell'ultimo giorno di carnevale</easter>
+	<date day="19" month="3" free="true" lastobservance="1990">San Giuseppe</date>
+	<date day="19" month="3" free="false" firstobservance="1991">San Giuseppe</date>
+	<date day="25" month="3" free="true">Arengo</date>
+	<easter offset="0" free="true">Pasqua</easter>
+	<easter offset="1" free="true">Lunedì di Pasqua</easter>
+	<date day="1" month="4" free="true">Ingresso dei Capitani Reggenti</date>
+	<date day="1" month="5" free="true">Festa del lavoro</date>
+	<easter offset="39" free="true" lastobservance="1990">Ascensione</easter>
+	<easter offset="39" free="false" firstobservance="1991">Ascensione</easter>
+	<easter offset="60" free="true">Santissimo Corpo e Sangue di Cristo</easter>
+	<date day="29" month="6" free="true" lastobservance="1990">SS. Apostoli Pietro e Paolo</date>
+	<date day="29" month="6" free="false" firstobservance="1991">SS. Apostoli Pietro e Paolo</date>
+	<date day="28" month="7" free="true">Caduta del Fascismo</date>
+	<date day="14" month="8" free="true" lastobservance="1990">14 agosto</date>
+	<date day="14" month="8" free="false" firstobservance="1991">14 agosto</date>
+	<date day="15" month="8" free="true">Assunzione della Beata Vergine Maria</date>
+	<date day="16" month="8" free="true" lastobservance="1990">16 agosto</date>
+	<date day="16" month="8" free="false" firstobservance="1991">16 agosto</date>
+	<date day="3" month="9" free="true">San Marino, Patrono e Fondatore della Repubblica</date>
+	<date day="1" month="10" free="true">Ingresso dei Capitani Reggenti</date>
+	<date day="1" month="11" free="true">Tutti i Santi</date>
+	<date day="2" month="11" free="true">Commemorazione dei defunti</date>
+	<date day="8" month="12" free="true">Immacolata Concezione della Beata Vergine Maria</date>
+	<date day="24" month="12" free="true" lastobservance="1990">Vigilia di Natale</date>
+	<date day="24" month="12" free="false" firstobservance="1991">Vigilia di Natale</date>
+	<date day="25" month="12" free="true">Natale del Signore</date>
+	<date day="26" month="12" free="true">Santo Stefano</date>
+	<date day="31" month="12" free="true" lastobservance="1990">Vigilia di Capodanno</date>
+	<date day="31" month="12" free="false" firstobservance="1991">Vigilia di Capodanno</date>
+</holidays>

@@ -147,6 +147,20 @@ Currently these countries are available:
 * Estonia
 * Liechtenstein
 * Iceland
+* Lithuania
+* Latvia
+* Malta
+* Monaco
+* San Marino
+* Vatican City
+* Montenegro
+* North Macedonia
+* Kosovo
+* Georgia
+* Kazakhstan
+* Faroe Islands
+* Gibraltar
+* Åland
 
 But the list is constantly extending.
 

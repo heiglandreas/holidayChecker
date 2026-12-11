@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2026-9073" lastChecked="2026-12-10">Bank and Public Holidays Order 2026 (LN.2026/349), holidays for 2027</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2025-7796" lastChecked="2026-12-10">Bank and Public Holidays Order 2025 (LN.2025/247), holidays for 2026</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2024-7456" lastChecked="2026-12-10">Bank and Public Holidays Order 2024 (LN.2024/216), holidays for 2025</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2023-7215" lastChecked="2026-12-10">Bank and Public Holidays Order 2023 (LN.2023/293), holidays for 2024</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2022-6735" lastChecked="2026-12-10">Bank and Public Holidays Order 2022 (LN.2022/292), holidays for 2023</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2021-6286" lastChecked="2026-12-10">Bank and Public Holidays Order 2021 (LN.2021/431), holidays for 2022</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2020-5593" lastChecked="2026-12-10">Bank and Public Holidays Order 2020 (LN.2020/377), holidays for 2021</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2019-4720" lastChecked="2026-12-10">Bank and Public Holidays Order 2019 (LN.2019/217), holidays for 2020</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2018-4419" lastChecked="2026-12-10">Bank and Public Holidays Order 2018 (LN.2018/229), holidays for 2019</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2017-4231" lastChecked="2026-12-10">Bank and Public Holidays Order 2017 (LN.2017/224), holidays for 2018</resource>
+		<resource href="https://gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2016-3555" lastChecked="2026-12-10">Bank and Public Holidays Order 2016 (LN.2016/217), holidays for 2017</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Gibraltar" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" firstobservance="2017" forwardwhen="saturday sunday" forwardto="monday">New Year's Day</date>
+	<relative day="1" month="3" relation="second monday of this month" free="true" firstobservance="2017" lastobservance="2020">Commonwealth Day</relative>
+	<date day="15" month="2" year="2021" free="true">Commonwealth Day</date>
+	<relative day="1" month="2" relation="third monday of this month" free="true" firstobservance="2022" lastobservance="2023">Winter Midterm Bank Holiday</relative>
+	<date day="12" month="2" year="2024" free="true">Winter Midterm Bank Holiday</date>
+	<relative day="1" month="2" relation="third monday of this month" free="true" firstobservance="2025">Winter Midterm Bank Holiday</relative>
+	<easter offset="-2" free="true" firstobservance="2017">Good Friday</easter>
+	<easter offset="1" free="true" firstobservance="2017">Easter Monday</easter>
+	<date day="28" month="4" free="true" firstobservance="2017" forwardwhen="saturday sunday" forwardto="monday">Workers' Memorial Day</date>
+	<date day="1" month="5" free="true" firstobservance="2017" forwardwhen="saturday sunday" forwardto="monday">May Day</date>
+	<date day="8" month="5" year="2020" free="true">75th anniversary of VE Day</date>
+	<date day="8" month="5" year="2023" free="true">Special King's Coronation Bank Holiday</date>
+	<relative day="1" month="5" relation="last monday of this month" free="true" firstobservance="2017" lastobservance="2021">Spring Bank Holiday</relative>
+	<date day="2" month="6" year="2022" free="true">Spring Bank Holiday</date>
+	<date day="3" month="6" year="2022" free="true">Platinum Jubilee</date>
+	<relative day="1" month="5" relation="last monday of this month" free="true" firstobservance="2023">Spring Bank Holiday</relative>
+	<relative day="1" month="6" relation="third monday of this month" free="true" firstobservance="2017" lastobservance="2017">Queen's Birthday</relative>
+	<date day="11" month="6" year="2018" free="true">Queen's Birthday</date>
+	<relative day="1" month="6" relation="third monday of this month" free="true" firstobservance="2019" lastobservance="2020">Queen's Birthday</relative>
+	<date day="14" month="6" year="2021" free="true">Queen's Birthday</date>
+	<date day="13" month="6" year="2022" free="true">Queen's Birthday</date>
+	<relative day="1" month="6" relation="third monday of this month" free="true" firstobservance="2023">King's Birthday</relative>
+	<relative day="1" month="8" relation="last monday of this month" free="true" firstobservance="2017">Late Summer Bank Holiday</relative>
+	<date day="4" month="9" year="2017" free="true">Gibraltar National Day</date>
+	<date day="10" month="9" free="true" firstobservance="2018" forwardwhen="saturday sunday" forwardto="monday">Gibraltar National Day</date>
+	<date day="25" month="12" free="true" firstobservance="2017" forwardwhen="saturday sunday" forwardto="monday">Christmas Day</date>
+	<date day="26" month="12" free="true" firstobservance="2017" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday monday" alternateforwardto="tuesday">Boxing Day</date>
+</holidays>

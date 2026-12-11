@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="http://tilfar.lms.fo/logaskra/lo-19.htm" lastChecked="2026-12-10">Lógaskráin, Kirkja, C. Halgidagar: A. nr. 441 af 21.11.1923 (Lov nr. 353 af 7. August 1922 om den offentlige Fred paa Folkekirkens Helligdage samt Grundlovsdagen), sum broytt við Ll. nr. 183 frá 21.12.2018</resource>
+		<resource href="https://www.logting.fo/files/casestate/10291/012.10%20Halgidagslog-olavsokufri-Sjurdur.pdf" lastChecked="2026-12-10">Løgtingsmál nr. 12/2010: Uppskot til samtyktar um at endurskoða halgidagslógina</resource>
+		<resource href="https://www.folkakirkjan.fo/kunning/kirkjuarid" lastChecked="2026-12-10">Fólkakirkjan, Kirkjuárið</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_the_Faroe_Islands" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">Nytårsdag</date>
+	<easter offset="-7" free="true">Palmesøndag</easter>
+	<easter offset="-3" free="true">Skærtorsdag</easter>
+	<easter offset="-2" free="true">Langfredag</easter>
+	<easter offset="0" free="true">Påskedag</easter>
+	<easter offset="1" free="true">2. påskedag</easter>
+	<easter offset="26" free="true">Store bededag</easter>
+	<date day="25" month="4" free="false" restriction="from 12:00, by collective agreement">Flagdag</date>
+	<easter offset="39" free="true">Kristi himmelfartsdag</easter>
+	<easter offset="49" free="true">Pinsedag</easter>
+	<easter offset="50" free="true">2. pinsedag</easter>
+	<date day="5" month="6" free="true" restriction="from 12:00">Grundlovsdag</date>
+	<date day="28" month="7" free="false" restriction="from 12:00, by collective agreement">Ólavsøkuaften</date>
+	<date day="29" month="7" free="false" restriction="by collective agreement">Ólavsøkudag</date>
+	<date day="24" month="12" free="false" restriction="by collective agreement">Juleaften</date>
+	<date day="25" month="12" free="true">Juledag</date>
+	<date day="26" month="12" free="true">2. juledag</date>
+	<date day="31" month="12" free="false" restriction="by collective agreement">Nytårsaften</date>
+</holidays>

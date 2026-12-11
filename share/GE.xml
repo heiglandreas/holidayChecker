@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://matsne.gov.ge/ka/document/view/1155567?publication=29" lastChecked="2026-12-10">საქართველოს ორგანული კანონი საქართველოს შრომის კოდექსი, მუხლი 30. უქმე დღეები</resource>
+		<resource href="https://www.agenda.ge/en/news/2024/39156" lastChecked="2026-12-10">Gov’t sets May 17 as public holiday for Day of Family Purity and Respect for Parents (2024)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Georgia" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">ახალი წლის სადღესასწაულო დღეები</date>
+	<date day="2" month="1" free="true">ახალი წლის სადღესასწაულო დღეები</date>
+	<date day="7" month="1" free="true">უფლისა ჩვენისა იესო ქრისტეს შობის დღე</date>
+	<date day="19" month="1" free="true">ნათლისღება – უფლისა ჩვენისა იესო ქრისტეს გაცხადების დღე</date>
+	<date day="3" month="3" free="true">დედის დღე</date>
+	<date day="8" month="3" free="true">ქალთა საერთაშორისო დღე</date>
+	<date day="9" month="4" free="true">საქართველოს სახელმწიფოებრივი დამოუკიდებლობის აღდგენის აქტის მიღების დღე, საქართველოს ეროვნული ერთიანობის, სამოქალაქო თანხმობისა და სამშობლოსათვის დაღუპულთა მოგონების დღე</date>
+	<easterorthodox offset="-2" free="true">დიდი პარასკევი</easterorthodox>
+	<easterorthodox offset="-1" free="true">დიდი შაბათი</easterorthodox>
+	<easterorthodox offset="0" free="true">უფლისა ჩვენისა იესო ქრისტეს ბრწყინვალე აღდგომის დღე</easterorthodox>
+	<easterorthodox offset="1" free="true">მიცვალებულთა მოხსენიების დღე – აღდგომის მეორე დღე</easterorthodox>
+	<date day="9" month="5" free="true">ფაშიზმზე გამარჯვების დღე</date>
+	<date day="12" month="5" free="true">ყოვლადწმინდა ღვთისმშობლისადმი საქართველოს წილხვდომილობის დღე, საქართველოს ეკლესიის, როგორც სამოციქულო საყდრის, დამაარსებლის − წმინდა ანდრია მოციქულის ხსენების დღე − იმედის დღე</date>
+	<date day="17" month="5" free="true" firstobservance="2024">ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე</date>
+	<date day="26" month="5" free="true">საქართველოს დამოუკიდებლობის დღე</date>
+	<date day="28" month="8" free="true">ყოვლადწმინდა ღვთისმშობლის მიძინების დღე (მარიამობა)</date>
+	<date day="14" month="10" free="true">მცხეთობის (სვეტიცხოვლობის, კვართის დღესასწაულის) დღე</date>
+	<date day="23" month="11" free="true">გიორგობის დღე</date>
+</holidays>

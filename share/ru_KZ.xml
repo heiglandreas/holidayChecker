@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z010000267_" lastChecked="2026-12-10">Закон Республики Казахстан от 13 декабря 2001 года № 267-II «О праздниках в Республике Казахстан» (ред. 01.07.2026)</resource>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z080000047_" lastChecked="2026-12-10">Закон № 47-IV от 25.06.2008 (День Столицы)</resource>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z090000152_" lastChecked="2026-12-10">Закон № 152-IV от 22.04.2009 (Наурыз мейрамы 21-23 марта)</resource>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z1100000509" lastChecked="2026-12-10">Закон № 509-IV от 14.12.2011 (День Первого Президента)</resource>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z1200000043" lastChecked="2026-12-10">Закон № 43-V от 19.10.2012 (День защитника Отечества)</resource>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z2200000143" lastChecked="2026-12-10">Закон № 143-VII от 29.09.2022 (День Республики, День Независимости)</resource>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z2600000306" lastChecked="2026-12-10">Закон № 306-VIII от 11.06.2026 (День Конституции 15 марта)</resource>
+		<resource href="https://zakon.uchet.kz/rus/docs/Z050000109_" lastChecked="2026-12-10">Закон № 109-III от 30.12.2005 (Курбан-айт, православное Рождество)</resource>
+		<resource href="https://pavlodar.com/zakon/?dok=05995&amp;uro=080086" lastChecked="2026-12-10">Трудовой кодекс Республики Казахстан, статья 84</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Kazakhstan" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Новый год</date>
+	<date day="2" month="1" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Новый год</date>
+	<date day="7" month="1" free="true" firstobservance="2006">Православное Рождество</date>
+	<date day="8" month="3" free="true" forwardwhen="saturday sunday" forwardto="monday">Международный женский день</date>
+	<date day="15" month="3" free="true" firstobservance="2027" forwardwhen="saturday sunday" forwardto="monday">День Конституции Республики Казахстан</date>
+	<date day="22" month="3" free="true" lastobservance="2009" forwardwhen="saturday sunday" forwardto="monday">Наурыз мейрамы</date>
+	<date day="21" month="3" free="true" firstobservance="2010" forwardwhen="saturday" forwardto="tuesday" alternateforwardwhen="sunday" alternateforwardto="wednesday">Наурыз мейрамы</date>
+	<date day="22" month="3" free="true" firstobservance="2010" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="wednesday">Наурыз мейрамы</date>
+	<date day="23" month="3" free="true" firstobservance="2010" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Наурыз мейрамы</date>
+	<date day="1" month="5" free="true" forwardwhen="saturday sunday" forwardto="monday">Праздник единства народа Казахстана</date>
+	<date day="7" month="5" free="true" firstobservance="2013" forwardwhen="saturday" forwardto="tuesday" alternateforwardwhen="sunday" alternateforwardto="monday">День защитника Отечества</date>
+	<date day="9" month="5" free="true" forwardwhen="saturday sunday" forwardto="monday">День Победы</date>
+	<date day="6" month="7" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">День Столицы</date>
+	<date day="30" month="8" free="true" lastobservance="2025" forwardwhen="saturday sunday" forwardto="monday">День Конституции Республики Казахстан</date>
+	<date day="25" month="10" free="true" lastobservance="2008" forwardwhen="saturday sunday" forwardto="monday">День Республики Казахстан</date>
+	<date day="25" month="10" free="true" firstobservance="2022" forwardwhen="saturday sunday" forwardto="monday">День Республики Казахстан</date>
+	<date day="1" month="12" free="true" firstobservance="2012" lastobservance="2021" forwardwhen="saturday sunday" forwardto="monday">День Первого Президента Республики Казахстан</date>
+	<date day="16" month="12" free="true" lastobservance="2021" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">День Независимости</date>
+	<date day="17" month="12" free="true" lastobservance="2021" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">День Независимости</date>
+	<date day="16" month="12" free="true" firstobservance="2022" forwardwhen="saturday sunday" forwardto="monday">День Независимости</date>
+	<date day="10" month="12" free="true" calendar="islamic-umalqura" firstobservance="2006">Курбан-айт, первый день</date>
+</holidays>

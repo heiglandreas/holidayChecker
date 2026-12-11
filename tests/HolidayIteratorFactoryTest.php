@@ -32,6 +32,8 @@ declare(strict_types=1);
 
 namespace Org_Heigl\HolidaycheckerTest;
 
+use DateTimeImmutable;
+use Org_Heigl\Holidaychecker\Holidaychecker;
 use Org_Heigl\Holidaychecker\HolidayIterator;
 use Org_Heigl\Holidaychecker\HolidayIteratorFactory;
 use Org_Heigl\Holidaychecker\IteratorItem\Date;
@@ -40,6 +42,7 @@ use Org_Heigl\Holidaychecker\IteratorItem\Easter;
 use Org_Heigl\Holidaychecker\IteratorItem\EasterOrthodox;
 use Org_Heigl\Holidaychecker\IteratorItem\Relative;
 use Org_Heigl\Holidaychecker\ObservanceDecorator;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Throwable;
 use UnexpectedValueException;
@@ -121,5 +124,33 @@ class HolidayIteratorFactoryTest extends TestCase
 		foreach ($result as $item) {
 			$this->assertInstanceOf(ObservanceDecorator::class, $item);
 		}
+	}
+
+	/** @dataProvider swappedDaysOutsideObservanceProvider */
+	#[DataProvider('swappedDaysOutsideObservanceProvider')]
+	public function testThatSwappedDaysRespectObservance(
+		string $date,
+		bool $isHoliday
+	): void {
+		$factory = new HolidayIteratorFactory();
+		$checker = new Holidaychecker($factory->createIteratorFromXmlFile(
+			__DIR__ . '/_assets/testObservanceWithSwap.xml'
+		));
+
+		$this->assertSame(
+			$isHoliday,
+			$checker->check(new DateTimeImmutable($date))->isHoliday()
+		);
+	}
+
+	/** @return array<string, array{string, bool}> */
+	public static function swappedDaysOutsideObservanceProvider(): array
+	{
+		return [
+			'swapped before first observance' => ['2017-01-02', false],
+			'swapped within observance' => ['2023-01-02', true],
+			'swapped after last observance' => ['2034-01-02', false],
+			'sunday within observance' => ['2023-01-01', false],
+		];
 	}
 }

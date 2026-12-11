@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.uni-gjilan.net/wp-content/uploads/2021/01/LIGJI-NR.-03-L-064-P%C3%8BR-FESTAT-ZYRTARE-N%C3%8B-REPUBLIK%C3%8BN-E-KOSOV%C3%8BS.pdf" lastChecked="2026-12-10">Ligji Nr. 03/L-064 për festat zyrtare në Republikën e Kosovës (Gazeta Zyrtare Nr. 30, 15.06.2008)</resource>
+		<resource href="https://bqk-kos.org/wp-content/uploads/2025/01/Kalendari-i-festave-2025.pdf" lastChecked="2026-12-10">Ministria e Punëve të Brendshme, Festat zyrtare 2025 / Službeni praznici 2025</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Kosovo" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Viti i Ri</date>
+	<date day="2" month="1" free="true" firstobservance="2008" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday monday" alternateforwardto="tuesday">Viti i Ri</date>
+	<date day="7" month="1" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Krishtlindjet Ortodokse</date>
+	<date day="17" month="2" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Dita e Pavarësisë së Republikës së Kosovës</date>
+	<date day="9" month="4" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Dita e Kushtetutës së Republikës së Kosovës</date>
+	<easter offset="1" free="true" firstobservance="2008">Pashkët Katolike, E hëna e Pashkëve</easter>
+	<easterorthodox offset="1" free="true" firstobservance="2008">Pashkët Ortodokse, E hëna e Pashkëve</easterorthodox>
+	<date day="1" month="5" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Dita Ndërkombëtare e Punës</date>
+	<date day="9" month="5" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Dita e Evropës</date>
+	<date day="1" month="10" free="true" firstobservance="2008" calendar="islamic-umalqura" forwardwhen="saturday sunday" forwardto="monday">Bajrami i Madh, dita e parë</date>
+	<date day="10" month="12" free="true" firstobservance="2008" calendar="islamic-umalqura" forwardwhen="saturday sunday" forwardto="monday">Bajrami i Vogël, dita e parë</date>
+	<date day="25" month="12" free="true" firstobservance="2008" forwardwhen="saturday sunday" forwardto="monday">Krishtlindjet Katolike</date>
+</holidays>

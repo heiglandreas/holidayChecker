@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.regeringen.ax/alandsk-lagstiftning/alex/197626" lastChecked="2026-12-10">Landskapslag (1976:26) om Ålands självstyrelsedag</resource>
+		<resource href="https://almanakka.helsinki.fi/en/flag-days-and-holidays" lastChecked="2026-12-10">University of Helsinki Almanac Office, Flagging and public holidays</resource>
+		<resource href="https://www.finlex.fi/sv/lagstiftning/2005/162" lastChecked="2026-12-10">Semesterlag (162/2005)</resource>
+		<resource href="https://en.wikipedia.org/wiki/%C3%85land%27s_Autonomy_Day" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">Nyårsdagen</date>
+	<date day="6" month="1" free="true">Trettondagen</date>
+	<easter offset="-2" free="true">Långfredagen</easter>
+	<easter offset="0" free="true">Påskdagen</easter>
+	<easter offset="1" free="true">Annandag påsk</easter>
+	<date day="1" month="5" free="true">Första maj</date>
+	<easter offset="39" free="true">Kristi himmelsfärds dag</easter>
+	<easter offset="49" free="true">Pingstdagen</easter>
+	<date day="9" month="6" free="false" restriction="public sector of Åland and its municipalities only">Ålands självstyrelsedag</date>
+	<relative day="18" month="6" relation="next friday" free="false" restriction="by collective agreement">Midsommaraftonen</relative>
+	<relative day="19" month="6" relation="next saturday" free="true">Midsommardagen</relative>
+	<relative day="30" month="10" relation="next saturday" free="true">Alla helgons dag</relative>
+	<date day="6" month="12" free="true">Självständighetsdagen</date>
+	<date day="24" month="12" free="false" restriction="by collective agreement">Julaftonen</date>
+	<date day="25" month="12" free="true">Juldagen</date>
+	<date day="26" month="12" free="true">Annandag jul</date>
+</holidays>

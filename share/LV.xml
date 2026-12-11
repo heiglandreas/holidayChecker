@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://likumi.lv/ta/id/72608" lastChecked="2026-12-10">Par svētku, atceres un atzīmējamām dienām</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Latvia" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">Jaungada diena</date>
+	<easter offset="-2" free="true">Lielā Piektdiena</easter>
+	<easter offset="0" free="true">Pirmās Lieldienas</easter>
+	<easter offset="1" free="true">Otrās Lieldienas</easter>
+	<date day="1" month="5" free="true">Darba svētki, Latvijas Republikas Satversmes sapulces sasaukšanas diena</date>
+	<date day="4" month="5" free="true" forwardwhen="saturday sunday" forwardto="monday">Latvijas Republikas Neatkarības atjaunošanas diena</date>
+	<relative day="1" month="5" relation="second sunday of this month" free="true">Mātes diena</relative>
+	<easter offset="49" free="true">Vasarsvētki</easter>
+	<date day="23" month="6" free="true">Līgo diena</date>
+	<date day="24" month="6" free="true">Jāņu diena</date>
+	<date day="18" month="11" free="true" forwardwhen="saturday sunday" forwardto="monday">Latvijas Republikas Proklamēšanas diena</date>
+	<date day="24" month="12" free="true">Ziemassvētku vakars</date>
+	<date day="25" month="12" free="true">Pirmie Ziemassvētki</date>
+	<date day="26" month="12" free="true">Otrie Ziemassvētki</date>
+	<date day="31" month="12" free="true">Vecgada diena</date>
+	<date day="24" month="9" year="2018" free="true">Viņa Svētības pāvesta Franciska pastorālās vizītes Latvijā diena</date>
+	<date day="29" month="5" year="2023" free="true">Diena, kad Latvijas hokeja komanda ieguva bronzas medaļu 2023. gada Pasaules hokeja čempionātā</date>
+</holidays>

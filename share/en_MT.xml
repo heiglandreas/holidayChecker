@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://legislation.mt/eli/cap/252/eng" lastChecked="2026-12-10">National Holidays and other Public Holidays Act (Chapter 252)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Malta" lastChecked="2026-12-10">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">New Year's Day</date>
+	<date day="10" month="2" free="true">Feast of St. Paul's Shipwreck</date>
+	<date day="19" month="3" free="true">Feast of St. Joseph</date>
+	<date day="31" month="3" free="true">Freedom Day</date>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<date day="1" month="5" free="true">Workers' Day</date>
+	<date day="7" month="6" free="true">Sette Giugno</date>
+	<date day="29" month="6" free="true">Feast of St. Peter and St. Paul</date>
+	<date day="15" month="8" free="true">Feast of the Assumption</date>
+	<date day="8" month="9" free="true">Victory Day</date>
+	<date day="21" month="9" free="true">Independence Day</date>
+	<date day="8" month="12" free="true">Feast of the Immaculate Conception</date>
+	<date day="13" month="12" free="true">Republic Day</date>
+	<date day="25" month="12" free="true">Christmas Day</date>
+</holidays>

@@ -4,7 +4,7 @@
           xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
           xmlns:xi="http://www.w3.org/2001/XInclude"
 >
-	<xi:include href="BA-SRP.xml" parse="xml" xpointer="xpointer(*/*)">
+	<xi:include href="RS-Latn.xml" parse="xml" xpointer="xpointer(*/*)">
 		<xi:fallback></xi:fallback>
 	</xi:include>
 	<date day="1" month="10" free="true" calendar="islamic-umalqura" comment="Eid al-Fitr">Ramazanski Bajram</date>
