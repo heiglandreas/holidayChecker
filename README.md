@@ -180,6 +180,7 @@ Currently these countries are available:
 * Falkland Islands
 * Aruba
 * Curaçao
+* Sint Maarten
 
 But the list is constantly extending.
 
