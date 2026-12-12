@@ -181,6 +181,7 @@ Currently these countries are available:
 * Aruba
 * Curaçao
 * Sint Maarten
+* Caribbean Netherlands (Bonaire, Sint Eustatius and Saba)
 
 But the list is constantly extending.
 
