@@ -170,6 +170,7 @@ Currently these countries are available:
 * Jamaica
 * Cayman Islands
 * Turks and Caicos Islands
+* Dominican Republic
 
 But the list is constantly extending.
 

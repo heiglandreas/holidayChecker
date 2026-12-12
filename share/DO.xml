@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- DO.xml already existed in share/ as an untracked file from an earlier
+	  run. I checked it against the Ley 139-97 text and the 2026 ministry list
+	  and changed one thing: the moving rule for 6 November (Constitution Day)
+	  now starts in 1997 instead of 1998, because the law took effect on 27
+	  June 1997.
+	- The law's start date (Gaceta Oficial 9957, in force 27 June 1997) comes
+	  from the existing resource text. I did not re-read the Gaceta itself.
+	- Modelled reading of Art.2: 16 August is not moved only in years when a
+	  constitutional term starts (2000, 2004), and is never moved from 2008 on
+	  because of the SCJ ruling. I did not read the 2008 ruling PDF again.
+	- The 2026 ministry page returned 403. The 2026 dates (5 January, 4 May, 9
+	  November moved; 26 January, 4 June, 16 August and 24 September not moved)
+	  were checked against press reports of that ministry list.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://republica-dominicana.justia.com/nacionales/leyes/ley-139-97/gdoc" lastChecked="2026-12-11">Ley No. 139-97 del 19 de junio de 1997 sobre traslado de días feriados (Gaceta Oficial No. 9957 del 25 de junio de 1997, en vigor desde el 27 de junio de 1997)</resource>
+		<resource href="https://poderjudicial.gob.do/wp-content/uploads/2022/07/Principales-sentencias-2008-Tomo-II.pdf" lastChecked="2026-12-11">Suprema Corte de Justicia, sentencia No. 14 del 20 de febrero de 2008: artículos 1, 2 y 4 de la Ley 139-97 inconstitucionales respecto al 16 de agosto</resource>
+		<resource href="https://presidencia.gob.do/noticias/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2026" lastChecked="2026-12-11">Ministerio de Trabajo: días feriados 2026</resource>
+		<resource href="https://presidencia.gob.do/noticias/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2024" lastChecked="2026-12-11">Ministerio de Trabajo: días feriados 2024</resource>
+		<resource href="https://presidencia.gob.do/noticias/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2023" lastChecked="2026-12-11">Ministerio de Trabajo: días feriados 2023 (16 de agosto según Art. 35 de la Constitución y sentencia SCJ No. 14 del 20/02/2008)</resource>
+		<resource href="https://presidencia.gob.do/noticias/ministerio-de-trabajo-reitera-16-de-agosto-dia-de-la-restauracion-no-se-cambia" lastChecked="2026-12-11">Ministerio de Trabajo: el 16 de agosto, Día de la Restauración, no se cambia</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_the_Dominican_Republic" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="New Year's Day">Año Nuevo</date>
+	<date day="6" month="1" free="true" lastobservance="1997" comment="Epiphany">Día de los Santos Reyes</date>
+	<date day="6" month="1" free="true" firstobservance="1998" rewindwhen="tuesday wednesday" rewindto="monday" alternateforwardwhen="thursday friday" alternateforwardto="monday" comment="Epiphany">Día de los Santos Reyes</date>
+	<date day="21" month="1" free="true" comment="Our Lady of Altagracia">Día de Nuestra Señora de la Altagracia</date>
+	<date day="26" month="1" free="true" lastobservance="1997" comment="Duarte's Day">Día de Duarte</date>
+	<date day="26" month="1" free="true" firstobservance="1998" rewindwhen="tuesday wednesday" rewindto="monday" alternateforwardwhen="thursday friday" alternateforwardto="monday" comment="Duarte's Day">Día de Duarte</date>
+	<date day="27" month="2" free="true" comment="Independence Day">Día de la Independencia Nacional</date>
+	<easter offset="-2" free="true" comment="Good Friday">Viernes Santo</easter>
+	<date day="1" month="5" free="true" lastobservance="1997" comment="Labour Day">Día del Trabajo</date>
+	<date day="1" month="5" free="true" firstobservance="1998" rewindwhen="tuesday wednesday" rewindto="monday" alternateforwardwhen="thursday friday sunday" alternateforwardto="monday" comment="Labour Day">Día del Trabajo</date>
+	<easter offset="60" free="true" comment="Corpus Christi">Corpus Christi</easter>
+	<date day="16" month="8" free="true" lastobservance="1997" comment="Restoration Day">Día de la Restauración</date>
+	<date day="16" month="8" free="true" firstobservance="1998" lastobservance="1999" rewindwhen="tuesday wednesday" rewindto="monday" alternateforwardwhen="thursday friday" alternateforwardto="monday" comment="Restoration Day">Día de la Restauración</date>
+	<date day="16" month="8" year="2000" free="true" comment="Restoration Day">Día de la Restauración</date>
+	<date day="16" month="8" free="true" firstobservance="2001" lastobservance="2003" rewindwhen="tuesday wednesday" rewindto="monday" alternateforwardwhen="thursday friday" alternateforwardto="monday" comment="Restoration Day">Día de la Restauración</date>
+	<date day="16" month="8" year="2004" free="true" comment="Restoration Day">Día de la Restauración</date>
+	<date day="16" month="8" free="true" firstobservance="2005" lastobservance="2007" rewindwhen="tuesday wednesday" rewindto="monday" alternateforwardwhen="thursday friday" alternateforwardto="monday" comment="Restoration Day">Día de la Restauración</date>
+	<date day="16" month="8" free="true" firstobservance="2008" comment="Restoration Day">Día de la Restauración</date>
+	<date day="24" month="9" free="true" comment="Our Lady of Mercy">Día de Nuestra Señora de las Mercedes</date>
+	<date day="6" month="11" free="true" lastobservance="1996" comment="Constitution Day">Día de la Constitución</date>
+	<date day="6" month="11" free="true" firstobservance="1997" rewindwhen="tuesday wednesday" rewindto="monday" alternateforwardwhen="thursday friday" alternateforwardto="monday" comment="Constitution Day">Día de la Constitución</date>
+	<date day="25" month="12" free="true" comment="Christmas Day">Navidad</date>
+</holidays>
