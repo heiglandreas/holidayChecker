@@ -167,6 +167,7 @@ Currently these countries are available:
 * Saint Lucia
 * Saint Kitts and Nevis
 * Trinidad and Tobago
+* Jamaica
 
 But the list is constantly extending.
 
