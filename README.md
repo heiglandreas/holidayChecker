@@ -168,6 +168,7 @@ Currently these countries are available:
 * Saint Kitts and Nevis
 * Trinidad and Tobago
 * Jamaica
+* Cayman Islands
 
 But the list is constantly extending.
 
