@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- No official page says in so many words that Saint-Pierre-et-Miquelon has
+	  no local holiday. The conclusion rests on L3133-1 and L3422-2 not listing
+	  any. The file therefore only includes FR.xml.
+	- Art. L3422-1 is reported to exclude the journée de solidarité rules in
+	  Saint-Pierre-et-Miquelon. I could not read the text; it does not affect
+	  the holiday list from FR.xml.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.service-public.gouv.fr/particuliers/actualites/A19019" lastChecked="2026-12-11">Service-public.fr : jours fériés 2027, liste des fêtes légales de l'article L3133-1 du Code du travail ; aucun jour férié propre à Saint-Pierre-et-Miquelon</resource>
+		<resource href="https://code.travail.gouv.fr/code-du-travail/l3422-2" lastChecked="2026-12-11">Code du travail, article L3422-2 : jours fériés de l'abolition de l'esclavage, Saint-Pierre-et-Miquelon non visé</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Saint_Pierre_and_Miquelon" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<xi:include href="FR.xml" parse="xml" xpointer="xpointer(*/*)">
+		<xi:fallback></xi:fallback>
+	</xi:include>
+</holidays>

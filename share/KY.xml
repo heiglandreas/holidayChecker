@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- The law as written does not move Christmas Day, and moves Boxing Day only
+	  when Christmas falls on a Saturday or Sunday. The official lists of 2009,
+	  2010, 2011, 2015, 2016, 2020, 2022 and 2026 instead show the Gibraltar-
+	  style rule: Christmas on Sat/Sun moves to Monday, Boxing Day on Saturday
+	  moves to Monday, and Boxing Day on Sunday/Monday moves to Tuesday. The
+	  file follows the official lists. Only 2009 is backed by a legal Order
+	  that was read.
+	- King's/Queen's Birthday is 'the Monday after the UK official birthday
+	  Saturday'. This is modelled as 'second Saturday of June +2 days', with
+	  year-specific dates where official lists differ: 2007, 2012, 2013, 2017,
+	  2022, 2023, 2024 and 2025. 2019, 2020 and 2024 were confirmed only by
+	  secondary or 'expected' announcements. The rule for 2027 and later is an
+	  assumption.
+	- Before 2006 (Orders 2002-2006, Law 27 of 2002) nothing was verified. The
+	  rules carry no firstobservance, so they are assumed to apply before 2006,
+	  for example National Heroes Day.
+	- General election days: 2009, 2013 and 2017 come from gov.ky lists;
+	  2021-04-14 (Public Holidays Order 2021) and 2025-04-30 come only from
+	  press reports of government lists. Elections before 2009 are not
+	  included. Referendum days of 2012 and 2019 are not included because no
+	  official holiday source was found.
+	- The National Day of Wellness motion of 2026 (second Monday in October) is
+	  not modelled. No enacting Order was found.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://web.archive.org/web/20250227060525/https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1964/1964-0140/PublicHolidaysAct_2007%20Revision_g.pdf" lastChecked="2026-12-11">Public Holidays Law (2007 Revision), Supplement No. 2 to Gazette No. 17 of 20 August 2007, Schedule</resource>
+		<resource href="https://caymanlawschool.ky/n0c-storage/legislation2/public_holidays_order_2009.pdf" lastChecked="2026-12-11">Public Holidays Order, 2009 (Extraordinary Gazette No. 69 of 23 October 2009): 6 November 2009 holiday</resource>
+		<resource href="https://caymanlawschool.ky/n0c-storage/legislation2/public_holidays_no-_2_order_2009.pdf" lastChecked="2026-12-11">Public Holidays (No. 2) Order, 2009 (Extraordinary Gazette No. 90 of 23 December 2009): 28 December 2009 instead of 26 December 2009</resource>
+		<resource href="https://caymanlawschool.ky/n0c-storage/legislation2/public_holidays_order_2011.pdf" lastChecked="2026-12-11">Public Holidays Order, 2011 (Gazette No. 3 of 31 January 2011): 29 April 2011 royal wedding</resource>
+		<resource href="https://caymanlawschool.ky/n0c-storage/legislation2/public_holidays_no-_2_order_2011.pdf" lastChecked="2026-12-11">Public Holidays (No. 2) Order, 2011 (Gazette No. 18 of 29 August 2011): 4 June 2012 Diamond Jubilee</resource>
+		<resource href="https://web.archive.org/web/20240518181823/https://legislation.gov.ky/cms/images/LEGISLATION/AMENDING/2024/2024-O004/PublicHolidaysOrder2024SL4of2024.pdf" lastChecked="2026-12-11">Public Holidays Order, 2024 (SL 4 of 2024): Emancipation Day, first Monday in May</resource>
+		<resource href="https://web.archive.org/web/20151014061601/http://www.gov.ky/portal/page?_pageid=1142,1592653&amp;_dad=portal&amp;_schema=PORTAL" lastChecked="2026-12-11">Cayman Islands Government: Public Holidays 2006-2015 (archived snapshots)</resource>
+		<resource href="https://web.archive.org/web/20180330170202/http://www.gov.ky:80/portal/page/portal/cighome/cayman/islands/publicholidays" lastChecked="2026-12-11">Cayman Islands Government: Public Holidays 2016-2018 (archived snapshots)</resource>
+		<resource href="https://www.radiocayman.gov.ky/news/public-holidays-for-2022-confirmed" lastChecked="2026-12-11">Radio Cayman (government): Public Holidays for 2022</resource>
+		<resource href="https://www.radiocayman.gov.ky/news/public-holidays-for-2023-unconfirmed" lastChecked="2026-12-11">Radio Cayman (government): Public Holidays for 2023, coronation holiday by Public Holidays (No. 2) Order, 2022</resource>
+		<resource href="https://www.radiocayman.gov.ky/news/monday-19-june-to-be-observed-as-king-s-birthday-holiday" lastChecked="2026-12-11">Radio Cayman (government): King's Birthday 2023 on 19 June</resource>
+		<resource href="https://archives.gov.ky/sites/dlp/dlp.gov.ky/portal/page/portal/dlphome/announcements/public-holiday-guidance.html" lastChecked="2026-12-11">Cayman Islands Government: 19 September 2022 public holiday for the State Funeral of Queen Elizabeth II</resource>
+		<resource href="https://gov.ky/e/govky-article-view/29309/659166" lastChecked="2026-12-11">Cayman Islands Government press release, 10 June 2025: King's Birthday on 23 June 2025</resource>
+		<resource href="https://gov.ky/e/govky-article-view/29309/1450607" lastChecked="2026-12-11">Cayman Islands Government press release, 8 December 2025: Public Holidays 2026</resource>
+		<resource href="https://gov.ky/public-holidays" lastChecked="2026-12-11">Cayman Islands Government: Public Holidays</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_the_Cayman_Islands" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="saturday sunday" forwardto="monday">New Year's Day</date>
+	<relative day="1" month="1" relation="fourth monday of this month" free="true">National Heroes Day</relative>
+	<easter offset="-46" free="true">Ash Wednesday</easter>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<date day="29" month="4" year="2011" free="true">Wedding of Prince William and Catherine Middleton</date>
+	<relative day="1" month="5" relation="first monday of this month" free="true" firstobservance="2024">Emancipation Day</relative>
+	<relative day="1" month="5" relation="third monday of this month" free="true">Discovery Day</relative>
+	<date day="8" month="5" year="2023" free="true">Coronation of King Charles III</date>
+	<date day="20" month="5" year="2009" free="true">General Election Day</date>
+	<date day="22" month="5" year="2013" free="true">General Election Day</date>
+	<date day="24" month="5" year="2017" free="true">General Election Day</date>
+	<date day="14" month="4" year="2021" free="true">General Election Day</date>
+	<date day="30" month="4" year="2025" free="true">General Election Day</date>
+	<date day="4" month="6" year="2012" free="true">Queen's Diamond Jubilee</date>
+	<date day="3" month="6" year="2022" free="true">Queen's Platinum Jubilee</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" lastobservance="2006">Queen's Birthday</relative>
+	<date day="18" month="6" year="2007" free="true">Queen's Birthday</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" firstobservance="2008" lastobservance="2011">Queen's Birthday</relative>
+	<date day="18" month="6" year="2012" free="true">Queen's Birthday</date>
+	<date day="17" month="6" year="2013" free="true">Queen's Birthday</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" firstobservance="2014" lastobservance="2016">Queen's Birthday</relative>
+	<date day="19" month="6" year="2017" free="true">Queen's Birthday</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" firstobservance="2018" lastobservance="2021">Queen's Birthday</relative>
+	<date day="6" month="6" year="2022" free="true">Queen's Birthday</date>
+	<date day="19" month="6" year="2023" free="true">King's Birthday</date>
+	<date day="17" month="6" year="2024" free="true">King's Birthday</date>
+	<date day="23" month="6" year="2025" free="true">King's Birthday</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" firstobservance="2026">King's Birthday</relative>
+	<relative day="1" month="7" relation="first monday of this month" free="true">Constitution Day</relative>
+	<date day="19" month="9" year="2022" free="true">State Funeral of Queen Elizabeth II</date>
+	<date day="6" month="11" year="2009" free="true">2009 Cayman Islands Constitution Day</date>
+	<relative day="1" month="11" relation="second sunday of this month +1 day" free="true">Remembrance Day</relative>
+	<date day="25" month="12" free="true" forwardwhen="saturday sunday" forwardto="monday">Christmas Day</date>
+	<date day="26" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday monday" alternateforwardto="tuesday">Boxing Day</date>
+</holidays>

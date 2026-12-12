@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- Good Friday and Christmas Day are not listed in the Act's Schedule. They
+	  are long-standing holidays (common law) and are confirmed only by JIS
+	  government holiday lists.
+	- The 2021-12-27 appointment is shown only indirectly by a JIS article; the
+	  Ministry of Labour notice citing s.7 was found only in a newspaper report
+	  (Jamaica Observer). It is included with year=2021.
+	- Other one-off s.7 appointments since 2000 were not searched for
+	  systematically, except the two December 27 cases.
+	- Schedule item 8, 'a day appointed by the Minister of national
+	  observance', is not modelled.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://laws.moj.gov.jm/library/statute/the-holidays-public-general-act" lastChecked="2026-12-11">The Holidays (Public General) Act (1895, as amended by Laws 38 of 1960 and 2 of 1962, L.N. 182/1967, L.N. 329/1968 and L.N. 19/1998), Schedule</resource>
+		<resource href="https://jis.gov.jm/information/get-the-facts/jamaican-public-holidays-2017/" lastChecked="2026-12-11">Jamaica Information Service: Jamaican Public Holidays for 2017 (incl. Good Friday and Christmas Day)</resource>
+		<resource href="https://jis.gov.jm/monday-december-27-is-a-public-holiday-2/" lastChecked="2026-12-11">Jamaica Information Service: Monday, December 27 (2010) appointed a Public General Holiday under the Holidays (Public General) Act</resource>
+		<resource href="https://jis.gov.jm/no-vaccination-activity-for-the-holiday-weekend/" lastChecked="2026-12-11">Jamaica Information Service, 24 December 2021: Boxing Day holiday on Sunday 26 and Monday 27 December 2021</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Jamaica" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="sunday" forwardto="monday">New Year's Day</date>
+	<easter offset="-46" free="true">Ash Wednesday</easter>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<date day="23" month="5" free="true" forwardwhen="saturday sunday" forwardto="monday">National Labour Day</date>
+	<date day="1" month="8" free="true" firstobservance="1998" forwardwhen="sunday" forwardto="monday">Emancipation Day</date>
+	<date day="6" month="8" free="true" forwardwhen="sunday" forwardto="monday">Independence Day</date>
+	<relative day="1" month="10" relation="third monday of this month" free="true">National Heroes' Day</relative>
+	<date day="25" month="12" free="true">Christmas Day</date>
+	<date day="26" month="12" free="true">Boxing Day</date>
+	<date day="25" month="12" free="true" forwardwhen="sunday" forwardto="tuesday">Boxing Day</date>
+	<date day="27" month="12" year="2010" free="true">Boxing Day</date>
+	<date day="27" month="12" year="2021" free="true">Boxing Day</date>
+</holidays>

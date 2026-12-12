@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- The holiday list is the Danish folkekirke helligdage (Danish Forordning
+	  of 1770, still valid in Greenland). The official Greenland sources I read
+	  confirm this framework and Store Bededag, but not the full list one by
+	  one. I did not read the original Danish/Greenland legal text.
+	- Greenland has no statutory days off. The helligdage are marked free=true
+	  as public church holidays, even though Naalakkersuisut says a helligdag
+	  is only a day off when a collective agreement says so. The national day
+	  (21 June, set by Home Rule in 1985; the year source is lex.dk, not
+	  official) is a day off only by agreement, so it is marked free=false.
+	  Christmas Eve, New Year's Eve and winter solstice (21 Dec, a 'national
+	  mærkedag' per EM2018/166) are left out.
+	- Greenlandic names (Ukiortaaq, Sisamanngortoq illernartoq,
+	  Tallimanngornersuaq, Poorskip ullua/aappaa, Tussiarfissuaq, Qilaliarfik,
+	  Piinsip ullua/aappaa, Ullortuneq, Juullerujussuaq, Juullip aappaa) come
+	  only from a calendar-feed lead (smartcalendars.ai), not an official
+	  Greenlandic source. The Rigsombudsmanden Greenlandic flag-day PDF could
+	  not be downloaded.
+	- Palm Sunday is not included because it is always a Sunday.
+	- norden.org (Nordic Council of Ministers, Info Norden) could not be
+	  fetched (403); it is listed as a resource from search snippets only.
+	  Wikipedia resource not read.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://inatsisartut.gl/media/qzzn4hvf/019_2023_helligdag_fridag_krjer_svar.pdf" lastChecked="2026-12-11">Naalakkersuisut, besvarelse af § 37 spørgsmål nr. 019/2023 (02-02-2023): Danish abolition of Store Bededag does not apply to Greenland</resource>
+		<resource href="https://inatsisartut.gl/media/wdzbt3hn/pkt57_fm2024_bf33_solhvervsdagen_sn_2beh_da.pdf" lastChecked="2026-12-11">Naalakkersuisut, svarnotat FM 2024/57 (06-05-2024): folkekirkens helligdage incl. Store Bededag are set by older Danish law</resource>
+		<resource href="https://www.ina.gl/media/oywmed0s/037_2025_vintersolhversdagen_niros_svar.pdf" lastChecked="2026-12-11">Naalakkersuisut, besvarelse af § 37 spørgsmål 2025-37 (08-08-2025): Greenland has no statutory days off, days off follow collective agreements</resource>
+		<resource href="https://www.norden.org/da/info-norden/helligdage-i-groenland" lastChecked="2026-12-11">Nordisk Ministerråd, Info Norden: Helligdage i Grønland</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Greenland" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="New Year's Day">Nytårsdag</date>
+	<easter offset="-3" free="true" comment="Maundy Thursday">Skærtorsdag</easter>
+	<easter offset="-2" free="true" comment="Good Friday">Langfredag</easter>
+	<easter offset="0" free="true" comment="Easter Sunday">Påskedag</easter>
+	<easter offset="1" free="true" comment="Easter Monday">2. påskedag</easter>
+	<easter offset="26" free="true" comment="General Prayer Day">Store bededag</easter>
+	<easter offset="39" free="true" comment="Ascension Day">Kristi himmelfartsdag</easter>
+	<easter offset="49" free="true" comment="Whit Sunday">Pinsedag</easter>
+	<easter offset="50" free="true" comment="Whit Monday">2. pinsedag</easter>
+	<date day="21" month="6" free="false" firstobservance="1985" comment="National Day">Grønlands nationaldag</date>
+	<date day="25" month="12" free="true" comment="Christmas Day">Juledag</date>
+	<date day="26" month="12" free="true" comment="Boxing Day">2. juledag</date>
+</holidays>

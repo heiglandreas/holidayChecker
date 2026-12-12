@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- No law or landsbesluit text was found for the legal basis of Curaçao Day
+	  (10 Oct). It is not in the consolidated Arbeidsregeling text. It is
+	  included because the government Loket Digital lists it as an official
+	  free day. firstobservance=2010 is assumed (country status from
+	  10-10-2010).
+	- Kingdom Day (15 Dec) is a feestdag in law (P.B. 2008 no. 50) and on the
+	  government page. The P.B. 2008 no. 50 text itself was not read, so
+	  firstobservance=2008 is assumed. Many aggregators do not list it.
+	- Carnival Monday is legally 'the day after the carnival parade', and the
+	  minister may set another date (art. 23(3)). It is modelled as Easter-48.
+	- Pre-2014 Koninginnedag on a Sunday is moved to Saturday 29 April. This
+	  was not verified for Curaçao.
+	- The Papiamentu names come from leads such as python-holidays and
+	  Wikipedia, apart from 'Dia di Reino' and 'Dia di Himno i Bandera' / 'Dia
+	  di Pais Kòrsou', which are official. 'Pinkster' for Whit Sunday and 'Dia
+	  di Obrero' for Labour Day are best guesses.
+	- Ouderjaarsavond (31 Dec, partial hours on the government page) is not in
+	  the law and was not included.
+	- The list is assumed unchanged since the Arbeidsregeling 2000 came into
+	  force on 1 Aug 2000. Earlier law was not checked.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://gobiernu.cw/wp-content/uploads/2022/12/123.-GT-Lb.Arebeidsregeling-2000-4.docx" lastChecked="2026-12-11">Arbeidsregeling 2000 (P.B. 2000, no. 67), article 23, consolidated text P.B. 2022, no. 123 (GT), incl. P.B. 2008, no. 50 (Koninkrijksdag) and P.B. 2014, no. 87</resource>
+		<resource href="https://loketdigital.gobiernu.cw/contact/officiele-vrije-dagen-op-curacao-nationale-feestdagen" lastChecked="2026-12-11">Gobiernu di Kòrsou, Loket Digital: Officiële vrije dagen op Curaçao (incl. Dia di Pais Kòrsou, 10 October)</resource>
+		<resource href="https://gobiernu.cw/wp-content/uploads/2023/10/Klapper-P.B.-Hoofdstuk.-XI.-ARBEID-1-Update-tot-en-met-P.B.-2023-no.-153.pdf" lastChecked="2026-12-11">Klapper P.B. Hoofdstuk XI Arbeid: P.B. 1984, no. 67 designates 2 July as Dia di Himno i Bandera</resource>
+		<resource href="https://zoek.officielebekendmakingen.nl/stcrt-2013-4075-n1.pdf" lastChecked="2026-12-11">Besluit van 30 januari 2013, nr. 13.000173 (Stcrt. 2013, 4075): 27 April is Koningsdag from 2014, on a Sunday the day before; sent to Aruba, Curaçao and Sint Maarten</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Cura%C3%A7ao" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="New Year's Day">Nieuwjaarsdag</date>
+	<easter offset="-48" free="true" comment="Carnival Monday">Carnavalsmaandag</easter>
+	<easter offset="-2" free="true" comment="Good Friday">Goede Vrijdag</easter>
+	<easter offset="0" free="true" comment="Easter Sunday">Eerste Paasdag</easter>
+	<easter offset="1" free="true" comment="Easter Monday">Tweede Paasdag</easter>
+	<date day="30" month="4" free="true" lastobservance="2013" rewindwhen="sunday" rewindto="saturday" comment="Queen's Day">Koninginnedag</date>
+	<date day="27" month="4" free="true" firstobservance="2014" rewindwhen="sunday" rewindto="saturday" comment="King's Day">Koningsdag</date>
+	<date day="1" month="5" free="true" forwardwhen="sunday" forwardto="monday" comment="Labour Day">Dag van de Arbeid</date>
+	<easter offset="39" free="true" comment="Ascension Day">Hemelvaartsdag</easter>
+	<easter offset="49" free="true" comment="Whit Sunday">Pinksterzondag</easter>
+	<date day="2" month="7" free="true" comment="National Anthem and Flag Day">Dag van het Volkslied en de Vlag</date>
+	<date day="10" month="10" free="true" firstobservance="2010" comment="Curaçao Day">Dag van het Land Curaçao</date>
+	<date day="15" month="12" free="true" firstobservance="2008" comment="Kingdom Day">Koninkrijksdag</date>
+	<date day="25" month="12" free="true" comment="Christmas Day">Eerste Kerstdag</date>
+	<date day="26" month="12" free="true" comment="Boxing Day">Tweede Kerstdag</date>
+</holidays>

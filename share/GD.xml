@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- Before Act 9 of 2023, Carnival Tuesday was by law a bank holiday only
+	  'from noon'. The format has no half days, so it is modelled as free=true
+	  for all years. Some years (e.g. 2018) also had proclamations covering the
+	  morning.
+	- Act 9 of 2023 got assent on 30 Aug 2023, after the 2023 carnival. The
+	  full-day rule therefore really applies from 2024, but this does not
+	  change the model.
+	- Act 11 of 2025 (Emancipation Day on 1 August) got assent on 4 Jul 2025
+	  and is modelled from 2025. That makes 1 Aug 2025 the holiday and Mon 4
+	  Aug 2025 not one. I did not check this against an official 2025 calendar.
+	- The law only moves Sunday holidays, so Emancipation Day on Sat 1 Aug 2026
+	  has no in-lieu day. Officeholidays lists Mon 3 Aug 2026 'in lieu', but I
+	  found no proclamation for it.
+	- National Heroes Day (19 Oct) has been proclaimed each year under s.7 and
+	  is not in the Schedule. Only 2023 is included, because that was the only
+	  proclamation I could read. S.R.O. 29 of 2024 (Sat 19 Oct 2024) is known
+	  only from search snippets (403 when fetched). 2025 and 2026 are
+	  unverified.
+	- Christmas Day has no Sunday forward rule, because the following Monday is
+	  Boxing Day anyway. The law gives no extra Tuesday.
+	- firstobservance=2000 is used because the consolidated Act includes
+	  amendments up to 1999. Earlier history is not modelled.
+	- Regional proclamations for Carriacou and Petit Martinique (e.g. Carnival
+	  in Feb/Mar, S.R.O. 3/2025, S.R.O. 2/2026) are not included.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap25-BANK-HOLIDAYS-ACT.pdf" lastChecked="2026-12-11">Bank Holidays Act, Chapter 25 (No. 27 of 1958, as amended up to Act No. 19 of 1999), Schedule and Sunday rule</resource>
+		<resource href="https://grenadaparliament.gd/wp-content/uploads/2021/08/Act-2-of-2017-Bank-Holidays-Amendment.pdf" lastChecked="2026-12-11">Bank Holidays (Amendment) Act, 2017 (Act No. 2 of 2017, 12 May 2017): 1 May becomes "Labour Day and Indian Arrival Day"</resource>
+		<resource href="https://laws.gov.gd/index.php/acts/979-act-no-9-of-2023-bank-holidays-amendment/download" lastChecked="2026-12-11">Bank Holidays (Amendment) Act, 2023 (Act No. 9 of 2023, 1 September 2023): Carnival Tuesday becomes a full day instead of from noon</resource>
+		<resource href="https://grenadaparliament.gd/wp-content/uploads/2025/07/Act-No.-11-of-2025-Bank-Holidays-Amendment-Act-2025.pdf" lastChecked="2026-12-11">Bank Holidays (Amendment) Act, 2025 (Act No. 11 of 2025, 4 July 2025): Emancipation Day on 1 August instead of the first Monday in August</resource>
+		<resource href="https://laws.gov.gd/index.php/s-r-o/629-sr-o-39-of-2023-bank-holiday-proclamation-2023/download" lastChecked="2026-12-11">S.R.O. 39 of 2023, Bank Holiday Proclamation: Thursday 19 October 2023 National Heroes Day</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Grenada" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" firstobservance="2000" forwardwhen="sunday" forwardto="monday">New Year's Day</date>
+	<date day="7" month="2" free="true" firstobservance="2000" forwardwhen="sunday" forwardto="monday">Independence Day</date>
+	<easter offset="-2" free="true" firstobservance="2000">Good Friday</easter>
+	<easter offset="1" free="true" firstobservance="2000">Easter Monday</easter>
+	<date day="1" month="5" free="true" firstobservance="2000" lastobservance="2016" forwardwhen="sunday" forwardto="monday">Labour Day</date>
+	<date day="1" month="5" free="true" firstobservance="2017" forwardwhen="sunday" forwardto="monday">Labour Day and Indian Arrival Day</date>
+	<easter offset="50" free="true" firstobservance="2000">Whit Monday</easter>
+	<easter offset="60" free="true" firstobservance="2000">Corpus Christi</easter>
+	<relative day="1" month="8" relation="first monday of this month" free="true" firstobservance="2000" lastobservance="2024">Emancipation Holiday</relative>
+	<date day="1" month="8" free="true" firstobservance="2025" forwardwhen="sunday" forwardto="monday">Emancipation Day</date>
+	<relative day="1" month="8" relation="second monday of this month" free="true" firstobservance="2000">Carnival Monday</relative>
+	<relative day="1" month="8" relation="second monday of this month +1 day" free="true" firstobservance="2000">Carnival Tuesday</relative>
+	<date day="19" month="10" year="2023" free="true">National Heroes Day</date>
+	<date day="25" month="10" free="true" firstobservance="2000" forwardwhen="sunday" forwardto="monday">Thanksgiving Day</date>
+	<date day="25" month="12" free="true" firstobservance="2000">Christmas Day</date>
+	<date day="26" month="12" free="true" firstobservance="2000" forwardwhen="sunday" forwardto="monday">Boxing Day</date>
+</holidays>

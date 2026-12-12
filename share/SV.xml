@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- I could not open the full consolidated text of Art. 190. The CSJ PDF
+	  returned 404, the transparencia.gob.sv copies are behind Cloudflare, and
+	  the ILO copy returned 404. The list (1 Jan, Holy Thursday, Good Friday
+	  and Holy Saturday, 1 May, 6 Aug, 15 Sep, 2 Nov, 25 Dec) comes from the
+	  CSJ search snippet, from Decreto 408/1995 for 6 August, and from press.
+	  25 December is confirmed only by press.
+	- For Decreto 208/2012 and Decreto 339/2016 I did not find the Diario
+	  Oficial publication dates. Both took effect 8 days after publication. I
+	  assumed 17 June is free from 2013 and 10 May from 2016. If Decreto 339
+	  was published later than about 2 May 2016, then 10 May 2016 was not yet a
+	  national holiday.
+	- Before 2016, 10 May was a paid holiday for the public sector only
+	  (Decreto 205/1983). It is not included for those years.
+	- 3 and 5 August, which apply only in the city of San Salvador, and local
+	  patron-saint days are not included.
+	- One-off decrees, such as Decreto 613 (2022) for 26 Dec 2022 and 2 Jan
+	  2023, are not included because I only saw them on vLex. El Salvador's law
+	  has no rule that moves holidays falling on a weekend.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.csj.gob.sv/wp-content/uploads/2021/06/11-C%C3%B3digo-de-Trabajo-de-El-Salvador-D%C3%ADas-de-asueto.pdf" lastChecked="2026-12-11">Corte Suprema de Justicia: Código de Trabajo, Art. 190 (días de asueto remunerado)</resource>
+		<resource href="https://www.jurisprudencia.gob.sv/DocumentosBoveda/R/2/1970-1979/1972/07/900A3.HTML" lastChecked="2026-12-11">Decreto Legislativo No. 408 of 20 July 1995 (Diario Oficial No. 135, Tomo 328, 21 July 1995), reforming Art. 190 lit. ch) of the Código de Trabajo: 6 August nationwide, 3 and 5 August in San Salvador</resource>
+		<resource href="https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2012/12/9DCC7.PDF" lastChecked="2026-12-11">Decreto Legislativo No. 208 of 28 November 2012: 17 June "Día del Padre" with paid holiday</resource>
+		<resource href="https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2016/04/B815C.PDF" lastChecked="2026-12-11">Decreto Legislativo No. 339 of 14 April 2016: 10 May "Día de la Madre" as national paid holiday for the public and private sector, repealing Decreto Legislativo No. 205 of 1983 (public sector only)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_El_Salvador" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="New Year's Day">Año Nuevo</date>
+	<easter offset="-3" free="true" comment="Maundy Thursday">Jueves Santo</easter>
+	<easter offset="-2" free="true" comment="Good Friday">Viernes Santo</easter>
+	<easter offset="-1" free="true" comment="Holy Saturday">Sábado Santo</easter>
+	<date day="1" month="5" free="true" comment="Labour Day">Día del Trabajo</date>
+	<date day="10" month="5" free="true" firstobservance="2016" comment="Mother's Day">Día de la Madre</date>
+	<date day="17" month="6" free="true" firstobservance="2013" comment="Father's Day">Día del Padre</date>
+	<date day="6" month="8" free="true" comment="Feast of the Divine Saviour of the World">Fiesta del Divino Salvador del Mundo</date>
+	<date day="15" month="9" free="true" comment="Independence Day">Día de la Independencia</date>
+	<date day="2" month="11" free="true" comment="All Souls' Day">Día de los Difuntos</date>
+	<date day="25" month="12" free="true" comment="Christmas Day">Navidad</date>
+</holidays>

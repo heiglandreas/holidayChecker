@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- I could not get the original 2010 text of Decreto 42-2010 Art. 2. Press
+	  reports (Prensa Libre 2015 and others) show 30 June being moved before
+	  2018, for example to Monday 29 June 2015. I assumed the original rule was
+	  the same as the 2018 wording (Tue/Wed to the previous Monday, Thu-Sun to
+	  the following Monday) and that it first applied in 2011. If the original
+	  rule or start year was different, the 2011-2017 dates may be wrong.
+	- Decreto 19-2018 took effect on 18 October 2018. This date comes from La
+	  Hora (press), not from the gazette. I modelled the moved dates 22 Oct
+	  2018, 29 Apr 2019 and 21 Oct 2019 by applying the law. One holiday list
+	  gave a different 2019 date for Labour Day, and I found no official 2019
+	  MINTRAB notice.
+	- The CC judgment was published in the Diario de Centro América around 16
+	  April 2020 (per a press snippet; I did not check the gazette). From 2020,
+	  1 May and 20 October are modelled as fixed dates.
+	- 24 and 31 December are half days from 12:00 under Art. 127. They are
+	  modelled as free=true and the comment says they are half days.
+	- Not included: 10 May (only paid to working mothers), the local patron-
+	  saint day, and the extra half day on Holy Wednesday for public servants
+	  (Ley de Servicio Civil).
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.amsclae.gob.gt/wp-content/uploads/2026/08/10.-DECRETO-1441-CODIGO-DE-TRABAJO.pdf" lastChecked="2026-12-11">Código de Trabajo, Decreto 1441, Art. 127 (días de asueto), as amended by Art. 5 of Decreto 64-92 (Diario de Centro América, 2 December 1992); edition of the Oficina Nacional de Servicio Civil</resource>
+		<resource href="https://vestex.com.gt/wp-content/uploads/2024/10/Sentencia-CC-Ley-Promocion-Turismo-Interno.pdf" lastChecked="2026-12-11">Corte de Constitucionalidad, Expediente 5536-2018, judgment of 17 March 2020: quotes Art. 2 of Decreto 42-2010 (Ley que Promueve el Turismo Interno) as reformed by Decreto 19-2018 and strikes "uno de mayo" and "veinte de octubre" from the list of movable holidays</resource>
+		<resource href="https://lahora.gt/?p=227072" lastChecked="2026-12-11">La Hora: reform of Decreto 42-2010 by Decreto 19-2018 in force since 18 October 2018 (press)</resource>
+		<resource href="https://www.prensalibre.com/?p=261281" lastChecked="2026-12-11">Prensa Libre, 27 June 2015: asueto of 30 June moved to Monday 29 June under Decreto 42-2010 (press)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Guatemala" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="New Year's Day">Año Nuevo</date>
+	<easter offset="-3" free="true" comment="Maundy Thursday">Jueves Santo</easter>
+	<easter offset="-2" free="true" comment="Good Friday">Viernes Santo</easter>
+	<easter offset="-1" free="true" comment="Holy Saturday">Sábado Santo</easter>
+	<date day="1" month="5" free="true" lastobservance="2018" comment="Labour Day">Día del Trabajo</date>
+	<date day="1" month="5" free="true" firstobservance="2019" lastobservance="2019" rewindwhen="tuesday wednesday" rewindto="monday" forwardwhen="thursday friday saturday sunday" forwardto="monday" comment="Labour Day (moved to a Monday by Decreto 19-2018)">Día del Trabajo</date>
+	<date day="1" month="5" free="true" firstobservance="2020" comment="Labour Day">Día del Trabajo</date>
+	<date day="30" month="6" free="true" lastobservance="2010" comment="Army Day">Día del Ejército</date>
+	<date day="30" month="6" free="true" firstobservance="2011" rewindwhen="tuesday wednesday" rewindto="monday" forwardwhen="thursday friday saturday sunday" forwardto="monday" comment="Army Day (moved to a Monday by Decreto 42-2010)">Día del Ejército</date>
+	<date day="15" month="9" free="true" comment="Independence Day">Día de la Independencia</date>
+	<date day="20" month="10" free="true" lastobservance="2017" comment="Revolution Day">Día de la Revolución</date>
+	<date day="20" month="10" free="true" firstobservance="2018" lastobservance="2019" rewindwhen="tuesday wednesday" rewindto="monday" forwardwhen="thursday friday saturday sunday" forwardto="monday" comment="Revolution Day (moved to a Monday by Decreto 19-2018)">Día de la Revolución</date>
+	<date day="20" month="10" free="true" firstobservance="2020" comment="Revolution Day">Día de la Revolución</date>
+	<date day="1" month="11" free="true" comment="All Saints' Day">Día de Todos los Santos</date>
+	<date day="24" month="12" free="true" comment="Christmas Eve (half day, from 12:00)">Nochebuena</date>
+	<date day="25" month="12" free="true" comment="Christmas Day">Navidad</date>
+	<date day="31" month="12" free="true" comment="New Year's Eve (half day, from 12:00)">Fin de Año</date>
+</holidays>

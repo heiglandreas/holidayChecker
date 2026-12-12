@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- The Sovereign's birthday is 'a Monday in June' or a day appointed by
+	  proclamation, so there is no rule. Only years with an official source are
+	  included: 2013, 2016, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Years
+	  2000-2012, 2014, 2015 and 2017-2019 are missing.
+	- 2026: S.R.O. 22/2026 appoints Saturday 13 June. Monday 15 June is added
+	  under Schedule para 2 (a holiday on a Saturday gives the next Monday). No
+	  2026 list or SRO confirms the Monday; in 2024 the same situation produced
+	  a Monday (17 June).
+	- Festival Day (31 Dec) was proclaimed yearly before Act 3/2017. Only 2013,
+	  2014 and 2016 are included (SROs found); 2015 and earlier years are
+	  missing.
+	- Festival Day on a weekend: the Monday falls in the next year, which the
+	  library cannot express. From 2018 it is modelled as an extra 'Festival
+	  Day' entry on 2 Jan (Monday when 1 Jan is a Sunday, Tuesday when 1 Jan is
+	  a Monday). This matches the official 2023 and 2024 lists.
+	- St Patrick's Day, Labour Monday, Whit Monday and Boxing Day are applied
+	  to all years with no start date; the Schedule substituted by Act 14 of
+	  1999 is the earliest text I read.
+	- The Act of 2024 calls it 'Day of Prayer and Thanksgiving'; SRO 15/2023
+	  and the government lists use 'National Day of Prayer and Thanksgiving'. I
+	  kept the second name.
+	- The commencement date of Act 13/2024 is not stated in the copy I read.
+	  Its rules are identical to Cap. 6.09 as amended, so no split was needed.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://parliament.ms/wp-content/uploads/2026/05/Act-No.-13-of-2024-Public-Holidays-Act-2024-For-Assent-01.05.2024.pdf" lastChecked="2026-12-11">Public Holidays Act 2024 (Act No. 13 of 2024, assented 2 May 2024), Schedule and s. 4 (date of Sovereign's birthday by proclamation), repeals Cap. 6.09</resource>
+		<resource href="https://parliament.ms/wp-content/uploads/2022/03/6.09-Public-Holidays-Act.pdf" lastChecked="2026-12-11">Public Holidays Act, Cap. 6.09, Revised Edition showing the law as at 1 January 2019 (Act 19 of 1954 as amended up to Act 3 of 2017, in force 8 May 2017: Emancipation Day, Festival Day, weekend rules)</resource>
+		<resource href="https://parliament.ms/wp-content/uploads/2026/05/6.09-Public-Holidays-Act.pdf" lastChecked="2026-12-11">Public Holidays Act, Cap. 6.09, revised edition (parliament.ms)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2023/05/SRO-No.-15-of-2023-Public-Holidays-Amendment-of-Schedule-Order.pdf" lastChecked="2026-12-11">S.R.O. 15 of 2023, Public Holidays (Amendment of Schedule) Order 2023: National Day of Prayer and Thanksgiving, second Wednesday in July</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2023/06/SRO-No.-18-of-2023-Public-Holidays-Amendment-of-Schedule-No.-2-Order.pdf" lastChecked="2026-12-11">S.R.O. 18 of 2023, Public Holidays (Amendment of Schedule) (No. 2) Order 2023: Anniversary of the birth of His Majesty, a Monday in June</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2026/04/Public-Holidays-Montserrat-2026.pdf" lastChecked="2026-12-11">Office of the Deputy Governor: Montserrat Public Holidays 2026</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2025/01/2025-Public-Holidays-on-Montserrat.pdf" lastChecked="2026-12-11">Office of the Deputy Governor: Montserrat Public Holidays 2025</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2024/05/2024-Public-Holidays-Updated.pdf" lastChecked="2026-12-11">Office of the Deputy Governor: Montserrat Public Holidays 2024 (updated)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2023/02/Public-Holidays-Montserrat-2023_page-0001.jpg" lastChecked="2026-12-11">Office of the Deputy Governor: Montserrat Public Holidays 2023</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2022/05/Updated-2022-Public-Holidays-on-Montserrat.pdf" lastChecked="2026-12-11">Office of the Deputy Governor: Montserrat Public Holidays 2022 (updated)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2020/08/2020-Public-Holidays.png" lastChecked="2026-12-11">Government of Montserrat: 2020 Montserrat Public Holidays</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2021/06/Queens-Parade-Public-Holiday-.png" lastChecked="2026-12-11">Government of Montserrat: Queen's Birthday public holiday on Monday 14 June 2021</resource>
+		<resource href="https://www.gov.ms/?p=33628" lastChecked="2026-12-11">Cabinet press notes 15 and 22 June 2023: Monday 19 June 2023 public holiday for the King's official birthday</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2026/06/SRO-No.-22-of-2026-Proclamation-Appointing-Saturday-13-June-2026-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 22 of 2026: Saturday 13 June 2026 appointed as the anniversary of the birth of the Sovereign</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2026/04/SRO-No.-11-of-2026-Proclamation-Appointing-Friday-3-April-2026-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 11 of 2026: Friday 3 April 2026 appointed as Good Friday</resource>
+		<resource href="https://parliament.ms/wp-content/uploads/2024/09/SRO-No.-18-of-2024-PROCOLAMATION-APPOINTING-MONDAY-17-JUNE-2024-AS-A-PUBLIC-HOLIDAY.pdf" lastChecked="2026-12-11">S.R.O. 18 of 2024: Monday 17 June 2024 a public holiday (King's birthday)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2025/02/SRo-No.-3-of-2025-Proclamation-Appointing-Monday-16-June-2025-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 3 of 2025: Monday 16 June 2025 a public holiday (King's birthday)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2023/04/SRO-No.-8-of-2023-Proclamation-Appointing-Monday-8-May-2023-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 8 of 2023: Monday 8 May 2023 a public holiday (Coronation of King Charles III)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2023/04/SRO-No.-6-of-2023-Proclamation-Appointing-Wednesday-12-April-2023-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 6 of 2023: Wednesday 12 April 2023 a public holiday (national day of mourning)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2022/03/SRO-No.-15-of-2022-Proclamation-Appointing-Thursday-2-June-2022-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 15 of 2022: Thursday 2 June 2022 a public holiday (Queen's birthday)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2022/03/SRO-No.-14-of-2022-Proclamation-Appointing-Friday-3-June-2022-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 14 of 2022: Friday 3 June 2022 a public holiday (Platinum Jubilee)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2020/11/SRO.-No.-2-of-2017-Proclamation-declaring-December-31-2016-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 2 of 2017: Saturday 31 December 2016 a public holiday</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2020/11/SRO.-No.-21-of-2016-Proclamation-declaring-June-13-2016-a-Public-Holiday.pdf" lastChecked="2026-12-11">S.R.O. 21 of 2016: Monday 13 June 2016 a public holiday (Queen's birthday)</resource>
+		<resource href="https://www.gov.ms/wp-content/uploads/2020/11/SRO.-No.-86-of-2014-Proclamation-declaring-31-December-2014-a-public-holiday.pdf" lastChecked="2026-12-11">S.R.O. 86 of 2014: 31 December 2014 a public holiday</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Montserrat" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">New Year's Day</date>
+	<date day="1" month="1" free="true" lastobservance="2017" forwardwhen="saturday sunday" forwardto="monday">New Year's Day</date>
+	<date day="1" month="1" free="true" firstobservance="2018" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">New Year's Day</date>
+	<date day="1" month="1" free="true" firstobservance="2018" forwardwhen="saturday sunday" forwardto="monday" alternateforwardwhen="monday" alternateforwardto="tuesday">Festival Day</date>
+	<date day="17" month="3" free="true">St. Patrick's Day</date>
+	<date day="17" month="3" free="true" forwardwhen="saturday sunday" forwardto="monday">St. Patrick's Day</date>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<date day="12" month="4" year="2023" free="true">National Day of Mourning</date>
+	<relative day="1" month="5" relation="first monday of this month" free="true">Labour Monday</relative>
+	<date day="8" month="5" year="2023" free="true">Coronation of King Charles III</date>
+	<easter offset="50" free="true">Whit Monday</easter>
+	<date day="17" month="6" year="2013" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="13" month="6" year="2016" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="8" month="6" year="2020" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="14" month="6" year="2021" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="2" month="6" year="2022" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="3" month="6" year="2022" free="true">Queen's Platinum Jubilee</date>
+	<date day="19" month="6" year="2023" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="15" month="6" year="2024" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="17" month="6" year="2024" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="16" month="6" year="2025" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="13" month="6" year="2026" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="15" month="6" year="2026" free="true">Anniversary of the birth of the Sovereign</date>
+	<date day="15" month="7" year="2020" free="true">National Day of Thanksgiving</date>
+	<relative day="1" month="7" relation="second wednesday of this month" free="true" firstobservance="2023">National Day of Prayer and Thanksgiving</relative>
+	<relative day="1" month="8" relation="first monday of this month" free="true" lastobservance="2016">August Monday</relative>
+	<relative day="1" month="8" relation="first monday of this month" free="true" firstobservance="2017">Emancipation Day</relative>
+	<date day="25" month="12" free="true">Christmas Day</date>
+	<date day="25" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Christmas Day</date>
+	<date day="26" month="12" free="true">Boxing Day</date>
+	<date day="26" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Boxing Day</date>
+	<date day="31" month="12" year="2013" free="true">Festival Day</date>
+	<date day="31" month="12" year="2014" free="true">Festival Day</date>
+	<date day="31" month="12" year="2016" free="true">Festival Day</date>
+	<date day="31" month="12" free="true" firstobservance="2017">Festival Day</date>
+</holidays>

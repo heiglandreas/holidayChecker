@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- 'Every Sunday' is a public holiday in the Schedule but is not modelled,
+	  because the format has no weekly rule. Its effect is modelled instead
+	  through s.9: a holiday on a Sunday moves to the next day that is not a
+	  holiday. So Independence Day (3 Nov) and Christmas Day move from Sunday
+	  to Tuesday; New Year's Day, Labour Day, Community Day and Boxing Day move
+	  to Monday. On the moved-from Sunday the library returns the Sunday as not
+	  named.
+	- The Schedule only says 'The first Monday of August' and gives it no name.
+	  It is named 'Emancipation Day' here, which is the common usage.
+	- firstobservance=1991 is taken from the L.R.O. 1/1991 consolidation. The
+	  exact commencement date of Act 12 of 1990 was not checked, and no history
+	  before 1990 is modelled.
+	- I found no later Orders amending the Schedule after 1991, but the
+	  printery site was not searched exhaustively. One-off orders such as the
+	  2019 September 19th Order were not read and are not included.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.dominica.gov.dm/laws/chapters/chap19-10.pdf" lastChecked="2026-12-11">Public Holidays Act, Chapter 19:10 (L.I. 1 of 1907 as amended by Act 12 of 1990, L.R.O. 1/1991), Schedule and section 9 (two holidays on the same day)</resource>
+		<resource href="https://printery.dominica.gov.dm/ProductDocuments/Download/2389" lastChecked="2026-12-11">S.R.O. 49 of 2021: Monday 27 December 2021 a public holiday</resource>
+		<resource href="https://printery.dominica.gov.dm/ProductDocuments/Download/2088" lastChecked="2026-12-11">S.R.O. 30 of 2024, November 5th Public Holiday Order, 2024</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Dominica" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" firstobservance="1991" forwardwhen="sunday" forwardto="monday">New Year's Day</date>
+	<easter offset="-48" free="true" firstobservance="1991">Carnival Monday</easter>
+	<easter offset="-47" free="true" firstobservance="1991">Carnival Tuesday</easter>
+	<easter offset="-2" free="true" firstobservance="1991">Good Friday</easter>
+	<easter offset="1" free="true" firstobservance="1991">Easter Monday</easter>
+	<date day="1" month="5" free="true" firstobservance="1991" forwardwhen="sunday" forwardto="monday">Labour Day</date>
+	<easter offset="50" free="true" firstobservance="1991">Whit Monday</easter>
+	<relative day="1" month="8" relation="first monday of this month" free="true" firstobservance="1991">Emancipation Day</relative>
+	<date day="3" month="11" free="true" firstobservance="1991" forwardwhen="sunday" forwardto="tuesday">Independence Day</date>
+	<date day="4" month="11" free="true" firstobservance="1991" forwardwhen="sunday" forwardto="monday">Community Day</date>
+	<date day="25" month="12" free="true" firstobservance="1991" forwardwhen="sunday" forwardto="tuesday">Christmas Day</date>
+	<date day="26" month="12" free="true" firstobservance="1991" forwardwhen="sunday" forwardto="monday">Boxing Day</date>
+</holidays>

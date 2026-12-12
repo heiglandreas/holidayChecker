@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- The period 2008–2011 is unclear. Saint-Barthélemy left Guadeloupe in July
+	  2007, and no date was set for it until décret 2012-553. The file models
+	  27 May up to 2007 (as part of Guadeloupe) and 9 October from 2012, with
+	  no abolition day for 2008–2011.
+	- The Saint-Barthélemy patron day (24 August) is not added: I found no
+	  legal text making it a public holiday.
+	- Good Friday is not added (see Saint-Martin).
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://code.travail.gouv.fr/code-du-travail/l3422-2" lastChecked="2026-12-11">Code du travail, article L3422-2 (créé par la loi n° 2016-1088 du 8 août 2016, version en vigueur) : « Le 9 octobre à Saint-Barthélemy »</resource>
+		<resource href="https://www.service-public.gouv.fr/particuliers/actualites/A19019" lastChecked="2026-12-11">Service-public.fr : jours fériés 2027, abolition de l'esclavage Saint-Barthélemy le 9 octobre (article L3133-1 du Code du travail)</resource>
+		<resource href="https://www.maire-info.com/commemoration-de-labolition-de-lesclavage-un-decret-fixe-les-dates-de-commemoration-pour-saint-barthelemy-et-saint-martin-article2-14837" lastChecked="2026-12-11">Décret n° 2012-553 du 23 avril 2012 modifiant le décret n° 83-1003 du 23 novembre 1983 relatif à la commémoration de l'abolition de l'esclavage (Saint-Barthélemy : 9 octobre)</resource>
+	</resources>
+	<date day="27" month="5" free="true" lastobservance="2007" comment="Abolition of Slavery (as part of Guadeloupe)">Abolition de l’esclavage</date>
+	<date day="9" month="10" free="true" firstobservance="2012" comment="Abolition of Slavery">Abolition de l’esclavage</date>
+	<xi:include href="FR.xml" parse="xml" xpointer="xpointer(*/*)">
+		<xi:fallback></xi:fallback>
+	</xi:include>
+</holidays>

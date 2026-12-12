@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- Pre-2014 Koninginnedag on a Sunday (2000, 2006) is moved to Saturday 29
+	  April, as in the Netherlands. The 1980 KB that was revoked in 2013 was
+	  not read, and there is no Aruban confirmation.
+	- Carnival Monday before July 2022 was legally 'the day after the grand
+	  carnival parade'. It is modelled as Easter-48 for all years. In 2021 (and
+	  possibly 2022) there was no parade because of Covid, and the real status
+	  of those days is unclear.
+	- The 2008 Labour Day shift to 2 May is derived from the law text (May 1 =
+	  Ascension Day). It is not confirmed by a 2008 calendar.
+	- The Papiamento names are taken from Wikipedia and tourism sites, not from
+	  an official Papiamento text: Aña Nobo, Dialuna di Carnaval, Bierna Santo,
+	  Dialuna di Pasco, Dia di Rey/Reina, Dia di Labor, Dia di Ascension, Pasco
+	  di Nacemento.
+	- Funeral days of the King, Governor or a minister (art. 22(3)) are one-off
+	  days and were not modelled.
+	- No firstobservance before 2000. The GT 74 list has been stable since AB
+	  1997 no. 3, but AB 1992 no. 51 was not read.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://archive.org/details/DWJZ-11.01AB13.014" lastChecked="2026-12-11">Arbeidsverordening 2013 (AB 2013 no. 14), article 22, consolidated text of the Centraal Wettenregister, 3 November 2021, in force since 1 April 2013</resource>
+		<resource href="https://archive.org/details/DWJZ-AB2022No.095" lastChecked="2026-12-11">Landsverordening van 7 juli 2022 (AB 2022 no. 95): carnival holiday is the Monday before Ash Wednesday</resource>
+		<resource href="https://archive.org/details/DWJZ-11.01GT89.074" lastChecked="2026-12-11">Landsbesluit met zondagen gelijkgestelde dagen (AB 1989 no. GT 74, amended AB 1992 no. 51 and AB 1997 no. 3), consolidated text of 13 September 2007, in force until 31 March 2013</resource>
+		<resource href="https://archive.org/details/DWJZ-AB1997No.3" lastChecked="2026-12-11">Landsbesluit van 23 december 1996 (AB 1997 no. 3): Dia di Betico and Dia di Himno y Bandera always on the day itself</resource>
+		<resource href="https://www.gobierno.aw/en/the-department-of-labor-and-research-dao-informs-that-the-kings-day-celebration-is-officially-on" lastChecked="2026-12-11">Departamento di Labor y Investigacion (DAO), 25 April 2025: King's Day 2025 on Saturday 26 April</resource>
+		<resource href="https://zoek.officielebekendmakingen.nl/stcrt-2013-4075-n1.pdf" lastChecked="2026-12-11">Besluit van 30 januari 2013, nr. 13.000173 (Stcrt. 2013, 4075): 27 April is Koningsdag from 2014, on a Sunday the day before; sent to Aruba, Curaçao and Sint Maarten</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Aruba" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="New Year's Day">Nieuwjaarsdag</date>
+	<date day="25" month="1" free="true" comment="Betico Croes Day">Dia di Betico</date>
+	<easter offset="-48" free="true" comment="Carnival Monday">Carnavalsmaandag</easter>
+	<date day="18" month="3" free="true" comment="National Anthem and Flag Day">Dia di Himno y Bandera</date>
+	<easter offset="-2" free="true" comment="Good Friday">Goede Vrijdag</easter>
+	<easter offset="1" free="true" comment="Easter Monday">Tweede Paasdag</easter>
+	<date day="30" month="4" free="true" lastobservance="2013" rewindwhen="sunday" rewindto="saturday" comment="Queen's Day">Koninginnedag</date>
+	<date day="27" month="4" free="true" firstobservance="2014" rewindwhen="sunday" rewindto="saturday" comment="King's Day">Koningsdag</date>
+	<date day="1" month="5" free="true" lastobservance="2007" forwardwhen="sunday" forwardto="monday" comment="Labour Day">Dag van de Arbeid</date>
+	<date day="2" month="5" year="2008" free="true" comment="Labour Day">Dag van de Arbeid</date>
+	<date day="1" month="5" free="true" firstobservance="2009" forwardwhen="sunday" forwardto="monday" comment="Labour Day">Dag van de Arbeid</date>
+	<easter offset="39" free="true" comment="Ascension Day">Hemelvaartsdag</easter>
+	<date day="25" month="12" free="true" comment="Christmas Day">Eerste Kerstdag</date>
+	<date day="26" month="12" free="true" comment="Second Day of Christmas">Tweede Kerstdag</date>
+</holidays>

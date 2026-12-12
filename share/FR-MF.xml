@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- Légifrance was blocked (403), so I could not read the consolidated décret
+	  83-1003 or L3422-2 version by version. The current L3422-2 text was read
+	  on code.travail.gouv.fr (government site).
+	- Local practice differs: since 2018 the préfecture and the Collectivité
+	  hold the commemoration and holiday on 28 May. This is based on loi n°
+	  2017-256 and a CNMHE circular of 4 May 2018, as reported by the Soualiga
+	  Post and Le Pélican. The current Code du travail and service-public.fr
+	  (2027) still give 27 May, so the file uses 27 May. If the user prefers
+	  local practice, 28 May from 2018 would be the alternative.
+	- Good Friday is not added. FR-GP.xml has it for Guadeloupe, but I found no
+	  legal text making it a holiday in Saint-Martin.
+	- The 11 November Saint-Martin/Concordia day coincides with Armistice,
+	  which already comes from FR.xml.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://code.travail.gouv.fr/code-du-travail/l3422-2" lastChecked="2026-12-11">Code du travail, article L3422-2 (créé par la loi n° 2016-1088 du 8 août 2016, version en vigueur) : « Le 27 mai en Guadeloupe et à Saint-Martin »</resource>
+		<resource href="https://www.service-public.gouv.fr/particuliers/actualites/A19019" lastChecked="2026-12-11">Service-public.fr : jours fériés 2027, abolition de l'esclavage Guadeloupe et Saint-Martin le 27 mai (article L3133-1 du Code du travail)</resource>
+		<resource href="https://www.maire-info.com/commemoration-de-labolition-de-lesclavage-un-decret-fixe-les-dates-de-commemoration-pour-saint-barthelemy-et-saint-martin-article2-14837" lastChecked="2026-12-11">Décret n° 2012-553 du 23 avril 2012 modifiant le décret n° 83-1003 du 23 novembre 1983 relatif à la commémoration de l'abolition de l'esclavage (Saint-Martin : 27 mai)</resource>
+		<resource href="https://www.soualigapost.com/fr/actualite/22207/culture/le-lundi-28-mai-sera-f%C3%A9ri%C3%A9" lastChecked="2026-12-11">Soualiga Post, 16 mai 2018 : la préfecture fixe la commémoration au 28 mai (circulaire CNMHE du 4 mai 2018) – non repris dans le Code du travail</resource>
+	</resources>
+	<date day="27" month="5" free="true" comment="Abolition of Slavery">Abolition de l’esclavage</date>
+	<xi:include href="FR.xml" parse="xml" xpointer="xpointer(*/*)">
+		<xi:fallback></xi:fallback>
+	</xi:include>
+</holidays>

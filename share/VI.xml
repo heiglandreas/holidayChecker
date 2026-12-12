@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- I could not read the text of 1 V.I.C. § 171 itself. Justia, legvi.org and
+	  the news sites all returned 403. The holiday list comes from the court
+	  and government pages above.
+	- The weekend rule is inferred from what the government did. The 2023
+	  Juneteenth Act is reported (in a summary of Bill 35-0009) to make
+	  national holidays fall on the same date as the federal holiday. I could
+	  not read the enacted text. As evidence: Veterans Day 2023 (a Saturday)
+	  was observed on Friday, while local days on a Saturday were not moved
+	  (Three Kings Day 2024, D. Hamilton Jackson Day 2025). So from 2023 only
+	  Juneteenth, Independence Day and Veterans Day use the federal rule
+	  (Saturday to Friday, Sunday to Monday).
+	- The federal rule is not applied to New Year's Day or Christmas Day. When
+	  New Year's Day falls on a Saturday, the federal holiday is the previous
+	  Friday, 31 December, which the library cannot express. Christmas
+	  interacts with Christmas Second Day. The federal practice may still apply
+	  to both.
+	- In 2026 Independence Day (federal date Fri 3 July) falls on the same day
+	  as Emancipation Day. The University of the Virgin Islands closed on Thu 2
+	  July for Emancipation Day. That ad-hoc move is not modelled.
+	- Sunday rule: the 1994 handbook quotes § 171(a): a holiday falling on a
+	  Sunday makes the Monday a legal holiday. Later reports say the law now
+	  only lets the Governor grant administrative leave on the Monday, at his
+	  discretion. Neither rule is modelled for local days.
+	- Organic Act Day (3rd Monday of June), Hurricane Supplication Day (4th
+	  Monday of July) and Local/Hurricane Thanksgiving (3rd Monday of October)
+	  were legal holidays in 1994. Press reports say they became Sunday
+	  observances before 2001, but I found no year or Act number, so they are
+	  left out.
+	- Juneteenth was a holiday by Governor's proclamation in 2021 and 2022
+	  (administrative leave). Those one-off days are not modelled. The
+	  statutory holiday is modelled from 2023.
+	- Liberty Day is named 'D. Hamilton Jackson Day', as on the court list.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://superior.vicourts.org/about_the_court/holidays" lastChecked="2026-12-11">Superior Court of the Virgin Islands: legal holidays under 1 V.I.C. § 171(a)</resource>
+		<resource href="https://www.vicourts.org/about_us/overview_of_judiciary_of_the_virgin_islands/holidays" lastChecked="2026-12-11">Virgin Islands Judiciary: holiday list 2025 (incl. Juneteenth; D. Hamilton Jackson Day on Saturday 1 Nov 2025 not moved)</resource>
+		<resource href="https://www.vi.gov/governor-bryan-takes-action-on-25-bills/" lastChecked="2026-12-11">Office of the Governor, 27 April 2023: Bill No. 35-0009 approved, enacting the Juneteenth National Independence Day Act (amends 1 V.I.C. § 171(a)), national holidays observed on the federal date</resource>
+		<resource href="https://www.vi.gov/governor-bryan-announces-2023-holiday-schedule/" lastChecked="2026-12-11">Office of the Governor: 2023/24 holiday schedule (Veterans Day observed Friday 10 Nov 2023; Three Kings Day on Saturday 6 Jan 2024 not moved)</resource>
+		<resource href="https://www.vi.gov/?p=8719" lastChecked="2026-12-11">Office of the Governor: 2024/25 holiday schedule</resource>
+		<resource href="https://www.vi.gov/?p=9584" lastChecked="2026-12-11">Office of the Governor: 2025/26 holiday schedule, legal holidays under Title 1 V.I.C. § 171</resource>
+		<resource href="https://www.vi.gov/governor-bryan-joins-virgin-islands-community-in-recognizing-juneteenth-government-offices-to-close-friday/" lastChecked="2026-12-11">Office of the Governor: Juneteenth 2026</resource>
+		<resource href="https://www.dopusvi.org/wp-content/uploads/2020/06/Employee-Handbook.pdf" lastChecked="2026-12-11">Division of Personnel: Government of the Virgin Islands Employee Handbook (1994), section 100:3 quoting 1 V.I.C. § 171(a)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States_Virgin_Islands" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true">New Year's Day</date>
+	<date day="6" month="1" free="true">Three Kings Day</date>
+	<relative day="1" month="1" relation="third monday of this month" free="true">Martin Luther King, Jr. Birthday</relative>
+	<relative day="1" month="2" relation="third monday of this month" free="true">Presidents' Day</relative>
+	<date day="31" month="3" free="true">Transfer Day</date>
+	<easter offset="-3" free="true">Holy Thursday</easter>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<relative day="1" month="5" relation="last monday of this month" free="true">Memorial Day</relative>
+	<date day="19" month="6" free="true" firstobservance="2023" rewindwhen="saturday" rewindto="friday" forwardwhen="sunday" forwardto="monday">Juneteenth National Independence Day</date>
+	<date day="3" month="7" free="true">Emancipation Day</date>
+	<date day="4" month="7" free="true" lastobservance="2022">Independence Day</date>
+	<date day="4" month="7" free="true" firstobservance="2023" rewindwhen="saturday" rewindto="friday" forwardwhen="sunday" forwardto="monday">Independence Day</date>
+	<relative day="1" month="9" relation="first monday of this month" free="true">Labor Day</relative>
+	<relative day="1" month="10" relation="second monday of this month" free="true">Columbus Day and Puerto Rico Friendship Day</relative>
+	<date day="1" month="11" free="true">D. Hamilton Jackson Day</date>
+	<date day="11" month="11" free="true" lastobservance="2022">Veterans Day</date>
+	<date day="11" month="11" free="true" firstobservance="2023" rewindwhen="saturday" rewindto="friday" forwardwhen="sunday" forwardto="monday">Veterans Day</date>
+	<relative day="1" month="11" relation="fourth thursday of this month" free="true">Thanksgiving Day</relative>
+	<date day="25" month="12" free="true">Christmas Day</date>
+	<date day="26" month="12" free="true">Christmas Second Day</date>
+</holidays>

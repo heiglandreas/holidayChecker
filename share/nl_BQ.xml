@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- The day after the carnival parade is in the law for Bonaire (2010-2019),
+	  Sint Eustatius (2010-2021) and Saba (2010-today), but its date is set
+	  locally every year. Only Saba 2024-2027 is modelled, as year-specific
+	  entries: 2024-07-29 (RCN), 2025-08-04 and 2026-08-03 (Saba government
+	  notices), 2027-08-02 (RCN nl/pap). The Bonaire and Sint Eustatius
+	  carnival days and Saba before 2024 are missing, because no official dates
+	  were found.
+	- Conflicting official data: RCN listed Saba carnival 2025 as 29 July and
+	  2026 as 28 July, but the Saba government says 4 Aug 2025 and 3 Aug 2026;
+	  the Saba dates were used. The English RCN page gives 28 July 2027, while
+	  the nl and pap pages give 2 Aug 2027; 2 Aug was used. RCN nl lists Saba
+	  Day 2025 as 6 Dec (a Saturday), but the Saba government and the law rule
+	  give 5 Dec.
+	- Art. 23(3) lets each island's executive council move the carnival day and
+	  the island days (6 Sep, 16 Nov, Saba Day) to another date. These one-off
+	  moves are not modelled.
+	- Law in force from 10-10-2010: days before that date in 2010 are not
+	  modelled (firstobservance 2011, or 2010 for 16 Nov, Saba Day, 25 and 26
+	  Dec). The earlier Netherlands Antilles rules are not modelled.
+	- Papiamentu names are taken from the RCN Papiamentu page. 'Dia di Reina'
+	  (Queen's Day 2011-2013) and 'Djaluna di Karnaval' for Saba's carnival day
+	  are my own Papiamentu wording: RCN writes 'Karnaval maandag'. Papiamentu
+	  files are made for Sint Eustatius and Saba as requested, though
+	  Papiamentu is mainly spoken on Bonaire.
+	- Name of 6 September: the law gives only the date. RCN calls it 'Dia di
+	  Boneiru' / 'Bonaire Day', and the 2019 civil-servant regulation calls it
+	  'Dia di Himno y Bandera'. 'Dia di Boneiru' is used for all years.
+	- The Sunday-to-Saturday move of King's Day is only stated as 'behoudens
+	  uitzonderingen in verband met zondagen' in the KB. The exact rule comes
+	  from the RCN 2025 list (26 April).
+	- Wikipedia resource URL added last without being read; it was not used as
+	  evidence.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://wetten.overheid.nl/BWBR0028202/2025-01-01" lastChecked="2026-12-11">Arbeidswet 2000 BES, artikel 23 (feestdagen), geconsolideerde tekst, in force since 10-10-2010 (Stb. 2010, 590)</resource>
+		<resource href="https://zoek.officielebekendmakingen.nl/stb-2019-483.html" lastChecked="2026-12-11">Stb. 2019, 483: wijziging Arbeidswet 2000 BES per 01-01-2020 (Dia di Rincon instead of Bonaire carnival day)</resource>
+		<resource href="https://zoek.officielebekendmakingen.nl/stb-2021-627.html" lastChecked="2026-12-11">Stb. 2021, 627: wijziging Arbeidswet 2000 BES per 01-01-2022 (Emancipation Day 1 July instead of Sint Eustatius carnival day)</resource>
+		<resource href="https://wetten.overheid.nl/BWBR0032908/2014-01-01" lastChecked="2026-12-11">Besluit vaststelling en aanduiding zevenentwintigste april als Koningsdag (Stcrt. 2013, 4075), in force 01-01-2014</resource>
+		<resource href="https://zoek.officielebekendmakingen.nl/stcrt-2019-63152.html" lastChecked="2026-12-11">Regeling feestdagen ambtenaren BES (Stcrt. 2019, 63152), Dia di Rincon on 30 April</resource>
+		<resource href="https://www.rijksdienstcn.com/sociale-zaken-werk/arbeid/officiele-feestdagen" lastChecked="2026-12-11">Rijksdienst Caribisch Nederland, Officiële feestdagen (2024-2027 lists)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_the_Caribbean_Netherlands" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" firstobservance="2011" comment="New Year's Day">Nieuwjaarsdag</date>
+	<easter offset="-2" free="true" firstobservance="2011" comment="Good Friday">Goede Vrijdag</easter>
+	<easter offset="0" free="true" firstobservance="2011" comment="Easter Sunday">Eerste Paasdag</easter>
+	<easter offset="1" free="true" firstobservance="2011" comment="Easter Monday">Tweede Paasdag</easter>
+	<date day="30" month="4" free="true" firstobservance="2011" lastobservance="2013" comment="Queen's Day">Koninginnedag</date>
+	<date day="27" month="4" free="true" firstobservance="2014" rewindwhen="sunday" rewindto="saturday" comment="King's Day">Koningsdag</date>
+	<date day="1" month="5" free="true" firstobservance="2011" forwardwhen="sunday" forwardto="monday" comment="Labour Day">Dag van de Arbeid</date>
+	<easter offset="39" free="true" firstobservance="2011" comment="Ascension Day">Hemelvaartsdag</easter>
+	<easter offset="49" free="true" firstobservance="2011" comment="Whit Sunday">Eerste Pinksterdag</easter>
+	<date day="25" month="12" free="true" firstobservance="2010" comment="Christmas Day">Eerste Kerstdag</date>
+	<date day="26" month="12" free="true" firstobservance="2010" comment="Boxing Day">Tweede Kerstdag</date>
+</holidays>

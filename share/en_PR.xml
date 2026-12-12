@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- The files model the official holidays of the Puerto Rico government
+	  (Código Político Art. 387, Ley 88-1969 and Ley 26-2017 Sec. 2.05).
+	  Private employers are not bound by them.
+	- Before 2014, the moving rules for Hostos (2nd Monday of January), José de
+	  Diego (3rd Monday of April) and Muñoz Rivera (3rd Monday of July) come
+	  from Ley 111-2014's count of 19 holidays and from secondary leads. The
+	  pre-2014 wording of Ley 88 and Art. 387 was not read.
+	- Juneteenth (19 June) starts in 2022. The 2025 OATRH memo confirms it, but
+	  I could not read the 2022-2024 memos (the 2023 memo is a scanned image).
+	  18 June 2021 was a one-off proclamation reported only in the news and is
+	  not included.
+	- Día de la Ciudadanía Americana (2 March) starts in 2018, under Ley
+	  26-2017 of 29 Apr 2017. Press says a 2017 executive order already gave 2
+	  March 2017 off; this was not verified.
+	- 25 July from 2017 to 2020 is modelled as named but not a day off, because
+	  Ley 26-2017 left it out for government employees (as Ley 8-2021 states).
+	  Art. 387 still listed it as a legal holiday in those years.
+	- Pre-2015 names are simplified: 'Día de los Presidentes' for the 3rd
+	  Monday of February and 'Día del Descubrimiento de Puerto Rico' for 19
+	  November. The 2015-2018 patriots' day name is also simplified; there was
+	  an interim name, 'Día del Prócer y la Mujer Ilustre', that is not
+	  modelled.
+	- General election days are entered per year, with year=, because the
+	  library does not implement the interval attribute: 2000-11-07,
+	  2004-11-02, 2008-11-04, 2012-11-06, 2016-11-08, 2020-11-03, 2024-11-05.
+	  These are the known PR general election dates; they are not taken from a
+	  holiday list.
+	- Days the Governor grants for a single year (for example 24 and 31
+	  December, the Friday after Thanksgiving) are not included.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/88-1969.pdf" lastChecked="2026-12-11">Ley Núm. 88 de 27 de junio de 1969, según enmendada (1 L.P.R.A. § 84), compilación OGP rev. 15 de abril de 2024</resource>
+		<resource href="https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/111-2014.pdf" lastChecked="2026-12-11">Ley Núm. 111 de 29 de julio de 2014, enmienda el Artículo 387 del Código Político de 1902 (días de fiesta, regla del domingo al lunes, días de elecciones generales) y consolida los natalicios de próceres en el tercer lunes de febrero</resource>
+		<resource href="https://www.lexjuris.com/lexlex/Leyes2014/lexl2014111.htm" lastChecked="2026-12-11">Ley Núm. 111-2014, texto del Artículo 387 del Código Político de 1902 enmendado</resource>
+		<resource href="https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2-ingles/26-2017.pdf" lastChecked="2026-12-11">Act No. 26 of April 29, 2017 (Ley de Cumplimiento con el Plan Fiscal), Section 2.05: holidays of government employees</resource>
+		<resource href="https://www.lexjuris.com/lexlex/Leyes2018/lexl2018152.htm" lastChecked="2026-12-11">Ley Núm. 152 de 23 de julio de 2018: Día de las Mujeres y Hombres Próceres de Puerto Rico</resource>
+		<resource href="https://www.lexjuris.com/lexlex/leyes2021/lexl2021008.htm" lastChecked="2026-12-11">Ley Núm. 8 de 16 de junio de 2021: restituye el 25 de julio (Constitución) y el 27 de julio (José Celso Barbosa) en el Artículo 2.05 de la Ley 26-2017</resource>
+		<resource href="https://www.lexjuris.com/lexlex/Leyes2022/lexl2022117.htm" lastChecked="2026-12-11">Ley Núm. 117 de 23 de diciembre de 2022: el 19 de noviembre pasa a ser el Día de la Puertorriqueñidad</resource>
+		<resource href="https://oatrh.pr.gov/ServiciosProgramas/Area_Asesoramiento_Legal/Division_Asuntos_Legales_Legislativos/Comunicacoines%20Numeradas/2024/ME%2023%20-%202024.pdf" lastChecked="2026-12-11">OATRH, Memorando Especial Núm. 23-2024 de 11 de septiembre de 2024: días feriados de enero a diciembre de 2025 (2 de marzo y 27 de julio trasladados al lunes por el Artículo 387 del Código Político; 19 de junio Juneteenth)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Puerto_Rico" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="sunday" forwardto="monday">New Year's Day</date>
+	<date day="6" month="1" free="true" forwardwhen="sunday" forwardto="monday">Three Kings' Day</date>
+	<relative day="1" month="1" relation="second monday of this month" free="true" lastobservance="2014">Eugenio María de Hostos' Birthday</relative>
+	<relative day="1" month="1" relation="third monday of this month" free="true">Martin Luther King, Jr. Day</relative>
+	<relative day="1" month="2" relation="third monday of this month" free="true" lastobservance="2014">Presidents' Day</relative>
+	<relative day="1" month="2" relation="third monday of this month" free="true" firstobservance="2015" lastobservance="2018">Washington's Birthday, Presidents' Day and Puerto Rican Patriots' Day</relative>
+	<relative day="1" month="2" relation="third monday of this month" free="true" firstobservance="2019">Washington's Birthday, Presidents' Day and Day of the Women and Men Patriots of Puerto Rico</relative>
+	<date day="2" month="3" free="true" firstobservance="2018" forwardwhen="sunday" forwardto="monday">American Citizenship Day</date>
+	<date day="22" month="3" free="true" forwardwhen="sunday" forwardto="monday">Emancipation Day</date>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<relative day="1" month="4" relation="third monday of this month" free="true" lastobservance="2014">José de Diego's Birthday</relative>
+	<relative day="1" month="5" relation="last monday of this month" free="true">Memorial Day</relative>
+	<date day="19" month="6" free="true" firstobservance="2022" forwardwhen="sunday" forwardto="monday">Juneteenth National Independence Day</date>
+	<date day="4" month="7" free="true" forwardwhen="sunday" forwardto="monday">Independence Day</date>
+	<relative day="1" month="7" relation="third monday of this month" free="true" lastobservance="2014">Luis Muñoz Rivera's Birthday</relative>
+	<date day="25" month="7" free="true" lastobservance="2016" forwardwhen="sunday" forwardto="monday">Puerto Rico Constitution Day</date>
+	<date day="25" month="7" free="false" firstobservance="2017" lastobservance="2020">Puerto Rico Constitution Day</date>
+	<date day="25" month="7" free="true" firstobservance="2021" forwardwhen="sunday" forwardto="monday">Puerto Rico Constitution Day</date>
+	<date day="27" month="7" free="true" lastobservance="2014" forwardwhen="sunday" forwardto="monday">José Celso Barbosa's Birthday</date>
+	<date day="27" month="7" free="true" firstobservance="2021" forwardwhen="sunday" forwardto="monday">José Celso Barbosa Day</date>
+	<relative day="1" month="9" relation="first monday of this month" free="true">Labor Day</relative>
+	<relative day="1" month="10" relation="second monday of this month" free="true">Columbus Day</relative>
+	<date day="7" month="11" year="2000" free="true">General Election Day</date>
+	<date day="2" month="11" year="2004" free="true">General Election Day</date>
+	<date day="4" month="11" year="2008" free="true">General Election Day</date>
+	<date day="6" month="11" year="2012" free="true">General Election Day</date>
+	<date day="8" month="11" year="2016" free="true">General Election Day</date>
+	<date day="3" month="11" year="2020" free="true">General Election Day</date>
+	<date day="5" month="11" year="2024" free="true">General Election Day</date>
+	<date day="11" month="11" free="true" forwardwhen="sunday" forwardto="monday">Veterans Day</date>
+	<date day="19" month="11" free="true" lastobservance="2014" forwardwhen="sunday" forwardto="monday">Discovery of Puerto Rico Day</date>
+	<date day="19" month="11" free="true" firstobservance="2015" lastobservance="2022" forwardwhen="sunday" forwardto="monday">Puerto Rican Culture and Discovery of Puerto Rico Day</date>
+	<date day="19" month="11" free="true" firstobservance="2023" forwardwhen="sunday" forwardto="monday">Puerto Rican Identity Day</date>
+	<relative day="1" month="11" relation="fourth thursday of this month" free="true">Thanksgiving Day</relative>
+	<date day="25" month="12" free="true" forwardwhen="sunday" forwardto="monday">Christmas Day</date>
+</holidays>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- Ley 1272 came into force on publication (20 Jan 2026), so 18 January is
+	  modelled from 2027 (18 Jan 2026 fell before the law came into force); 2
+	  Feb, 21 Feb and 8 Nov are modelled from 2026
+	- Base list modelled without firstobservance (in force since the 1996
+	  Código del Trabajo; I did not check older law)
+	- No moving rules: Art. 68 only grants pay compensation when a holiday
+	  falls on the weekly rest day, so it does not move the day
+	- Municipal asueto days (Art. 67: 1 and 10 August in Managua, local patron
+	  saint days) and ad-hoc presidential asueto days are not included
+	- The 1996 gazette scan (sajurin.enriquebolanos.org) was downloaded but not
+	  read page by page; the Art. 66 wording came from justia and matches the
+	  reform texts
+	- English holiday names in the comments and Spanish names for 19 July, 14
+	  Sep, 8 Dec and 18/21 Feb, 8 Nov are descriptive names that I chose, not
+	  literal names from the law
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.lagaceta.gob.ni/la-gaceta-no-11-martes-20-de-enero-de-2026/" lastChecked="2026-12-11">Ley N°. 1272, Ley que declara el dieciocho de enero, dos de febrero, veintiuno de febrero y ocho de noviembre, Feriados Nacionales (La Gaceta, Diario Oficial N°. 11 of 20 January 2026), current text of Art. 66 Código del Trabajo</resource>
+		<resource href="http://www.leybook.com/doc/28076" lastChecked="2026-12-11">Ley N°. 1118, Ley que declara el Día de la Madre feriado nacional (La Gaceta, Diario Oficial N°. 92 of 20 May 2022), reforming Art. 66 Código del Trabajo</resource>
+		<resource href="https://sajurin.enriquebolanos.org/docs/G-1996-10-30.pdf" lastChecked="2026-12-11">Ley N°. 185, Código del Trabajo (La Gaceta, Diario Oficial N°. 205 of 30 October 1996), Art. 66 to 68</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Nicaragua" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="New Year's Day">Año Nuevo</date>
+	<date day="18" month="1" free="true" firstobservance="2027" comment="Birth of Rubén Darío">Natalicio de Rubén Darío</date>
+	<date day="2" month="2" free="true" firstobservance="2026" comment="National Day of Reconciliation and Peace">Día Nacional de la Reconciliación y la Paz</date>
+	<date day="21" month="2" free="true" firstobservance="2026" comment="Day of General Augusto C. Sandino">Día del General Augusto C. Sandino</date>
+	<easter offset="-3" free="true" comment="Maundy Thursday">Jueves Santo</easter>
+	<easter offset="-2" free="true" comment="Good Friday">Viernes Santo</easter>
+	<date day="1" month="5" free="true" comment="Labour Day">Día del Trabajo</date>
+	<date day="30" month="5" free="true" firstobservance="2022" comment="Mother's Day">Día de la Madre</date>
+	<date day="19" month="7" free="true" comment="Revolution Day">Aniversario de la Revolución Popular Sandinista</date>
+	<date day="14" month="9" free="true" comment="Battle of San Jacinto">Batalla de San Jacinto</date>
+	<date day="15" month="9" free="true" comment="Independence Day">Día de la Independencia</date>
+	<date day="8" month="11" free="true" firstobservance="2026" comment="Day of Commander Carlos Fonseca Amador">Día del Comandante Carlos Fonseca Amador</date>
+	<date day="8" month="12" free="true" comment="Immaculate Conception">Día de la Purísima Concepción</date>
+	<date day="25" month="12" free="true" comment="Christmas Day">Navidad</date>
+</holidays>

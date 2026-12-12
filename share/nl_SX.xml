@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- The law defines Carnival Day as 'the day before the carnival parade', and
+	  the minister may set another date, so there is no fixed legal rule. It is
+	  modelled as 30 April, moved to Tuesday when 30 April falls on Saturday or
+	  Sunday. This fits 2016, 2017, 2018 and 2023 but is not law. It is only
+	  modelled from 2014, because the date before 2014 (under Koninginnedag)
+	  could not be determined. Carnival Day for 2000-2013 is missing.
+	- The 2017/2018 schedules and the 2016 change come from news reports of
+	  Department of Labour releases. The original government PDFs were not
+	  found.
+	- The CVDR entry is marked 'vervallen per 01-10-2022', apparently an
+	  administrative move off CVDR. No newer amendment was found, and the 2025
+	  government page confirms Constitution Day is still in force.
+	- Kingdom Day from 2008 (P.B. 2008 no. 50) was not read directly.
+	- Pre-2014 Koninginnedag Sunday rule (rewind to Saturday) was not verified
+	  for Sint Maarten.
+	- The Dutch names 'Carnavalsdag' and 'Sint-Maartensdag' are descriptive.
+	  The law says 'de datum vallende voor de datum van de Carnavalsoptocht'
+	  and 'de datum 11 november'.
+	- Pre-2000 history was not checked.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://lokaleregelgeving.overheid.nl/CVDR142704/5" lastChecked="2026-12-11">Arbeidsregeling of Sint Maarten (former Arbeidsregeling 2000, P.B. 2000, no. 67), article 23, version in force from 4 October 2015: Constitution Day replaces Kingdom Day</resource>
+		<resource href="https://lokaleregelgeving.overheid.nl/CVDR142704/2" lastChecked="2026-12-11">Arbeidsregeling, article 23, version in force from 26 June 2012: Emancipation Day added</resource>
+		<resource href="https://lokaleregelgeving.overheid.nl/CVDR142704/3" lastChecked="2026-12-11">Arbeidsregeling, article 23, version in force from 30 April 2013: King instead of Queen</resource>
+		<resource href="https://lokaleregelgeving.overheid.nl/CVDR142704/1" lastChecked="2026-12-11">Arbeidsregeling, article 23, version in force from 10 October 2010</resource>
+		<resource href="https://lokaleregelgeving.overheid.nl/CVDR144325" lastChecked="2026-12-11">Arbeidsregeling 2000 of the Netherlands Antilles (P.B. 2000, no. 67), article 23, with Koninkrijksdag (P.B. 2008, no. 50)</resource>
+		<resource href="https://www.sintmaartengov.org/news/Pages/Constitution-Day-on-October-13th-marks-15-years--of-Country-status-within-the-Dutch-Kingdom.aspx" lastChecked="2026-12-11">Government of Sint Maarten: Constitution Day on the second Monday of October</resource>
+		<resource href="https://721news.com/2016/12/2017-2018-national-holidays" lastChecked="2026-12-11">Department of Labour: National Public Holiday Schedules 2017 and 2018 (as reported)</resource>
+		<resource href="https://www.smn-news.com/st-maarten-st-martin-news/24562-further-clarification-public-holiday-schedule-for-2017-and-2018.html" lastChecked="2026-12-11">Department of Labour: clarification, only Labour Day and Emancipation Day move from Sunday to Monday (as reported)</resource>
+		<resource href="https://zoek.officielebekendmakingen.nl/stcrt-2013-4075-n1.pdf" lastChecked="2026-12-11">Besluit van 30 januari 2013, nr. 13.000173 (Stcrt. 2013, 4075): 27 April is Koningsdag from 2014, on a Sunday the day before; sent to Aruba, Curaçao and Sint Maarten</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Sint_Maarten" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="New Year's Day">Nieuwjaarsdag</date>
+	<easter offset="-2" free="true" comment="Good Friday">Goede Vrijdag</easter>
+	<easter offset="0" free="true" comment="Easter Sunday">Eerste Paasdag</easter>
+	<easter offset="1" free="true" comment="Easter Monday">Tweede Paasdag</easter>
+	<date day="30" month="4" free="true" lastobservance="2013" rewindwhen="sunday" rewindto="saturday" comment="Queen's Day">Koninginnedag</date>
+	<date day="27" month="4" free="true" firstobservance="2014" rewindwhen="sunday" rewindto="saturday" comment="King's Day">Koningsdag</date>
+	<date day="30" month="4" free="true" firstobservance="2014" forwardwhen="saturday sunday" forwardto="tuesday" comment="Carnival Day">Carnavalsdag</date>
+	<date day="1" month="5" free="true" forwardwhen="sunday" forwardto="monday" comment="Labour Day">Dag van de Arbeid</date>
+	<easter offset="39" free="true" comment="Ascension Day">Hemelvaartsdag</easter>
+	<easter offset="49" free="true" comment="Whit Sunday">Pinksterzondag</easter>
+	<date day="1" month="7" free="true" firstobservance="2012" forwardwhen="sunday" forwardto="monday" comment="Emancipation Day">Dag van de Bevrijding</date>
+	<relative day="1" month="10" relation="second monday of this month" free="true" firstobservance="2015" comment="Constitution Day">Dag van de Constitutie</relative>
+	<date day="11" month="11" free="true" comment="Sint Maarten's Day">Sint-Maartensdag</date>
+	<date day="15" month="12" free="true" firstobservance="2008" lastobservance="2014" comment="Kingdom Day">Koninkrijksdag</date>
+	<date day="25" month="12" free="true" comment="Christmas Day">Eerste Kerstdag</date>
+	<date day="26" month="12" free="true" comment="Boxing Day">Tweede Kerstdag</date>
+</holidays>
