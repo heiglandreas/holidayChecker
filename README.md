@@ -172,6 +172,7 @@ Currently these countries are available:
 * Turks and Caicos Islands
 * Dominican Republic
 * Haiti
+* Puerto Rico
 
 But the list is constantly extending.
 
