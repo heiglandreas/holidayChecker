@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- The 2023 source I read is the published Bill, not the enacted Ordinance.
+	  Its effect (14 Nov in, 21 Apr out) matches the official 2023-2026
+	  calendar
+	- HM The King's Birthday on 14 Nov 2022 (a one-off Executive Council
+	  appointment) and Queen Elizabeth II's funeral (19 Sep 2022) are left out.
+	  They are reported only by MercoPress and Wikipedia, and I found no
+	  official source
+	- Falkland Day (14 Aug) as a free day up to 2001 and Peat Cutting Monday
+	  from 2002 are taken from the note in the official calendars. The Monday
+	  rule for Falkland Day before 2002 and for 21 April is assumed from the
+	  general weekend rule
+	- Margaret Thatcher Day (10 Jan, not free) is modelled from 2020, the
+	  earliest official calendar I read. It likely existed earlier
+	- Government Holidays (two closure days between Christmas and New Year) are
+	  left out because they are not public holidays
+	- Modelling compromise: the Christmas Holiday (27 Dec) uses <relative
+	  day=24 month=12 relation="+3 weekdays">, so it lands on the third weekday
+	  from 25 Dec. This reproduces s.72(2)(b) and every official date for
+	  2020-2029. A date swap would need three different weekday rules, and the
+	  decorator supports only two forward rules
+	- No history before 2000 (Liberation Day from 1984 etc.) is modelled with
+	  firstobservance
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://web.archive.org/web/20250704040815/https://www.falklands.gov.fk/legalservices/statute-law-commissioner/gazettes-supplements/2023/supplements-2023?task=download.send&amp;id=140" lastChecked="2026-12-11">Interpretation and General Clauses (Amendment) Bill 2023, Falkland Islands Gazette Supplement Vol. 34 No. 1 of 31 January 2023: new section 72(1) and (2) of the Interpretation and General Clauses Ordinance 1977</resource>
+		<resource href="https://www.gov.fk/wp-content/uploads/2026/01/Falkland-Islands-Public-Holidays-2026-2029.pdf" lastChecked="2026-12-11">Falkland Islands Government: Falkland Islands Public Holidays 2026 - 2029</resource>
+		<resource href="https://web.archive.org/web/20250402143330/https://www.falklands.gov.fk/policy/downloads?task=download.send&amp;id=186:falkland-islands-public-holidays-2023-2026&amp;catid=12" lastChecked="2026-12-11">Falkland Islands Government: Falkland Islands Public Holidays 2023 - 2026</resource>
+		<resource href="https://web.archive.org/web/20220805134148/http://www.falklands.gov.fk/policy/jdownloads/Reports%20&amp;%20Publications/Public%20Health,%20Social%20and%20Community%20Publications/Falkland%20Islands%20Public%20Holidays%202020-2023.pdf" lastChecked="2026-12-11">Falkland Islands Government: Falkland Islands Public Holidays 2020 - 2023</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_the_Falkland_Islands" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="saturday sunday" forwardto="monday">New Year's Day</date>
+	<date day="10" month="1" free="false" firstobservance="2020">Margaret Thatcher Day</date>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<date day="21" month="4" free="true" lastobservance="2022" forwardwhen="saturday sunday" forwardto="monday">HM The Queen's Birthday</date>
+	<date day="8" month="5" year="2023" free="true">HM The King's Coronation</date>
+	<date day="14" month="6" free="true" forwardwhen="saturday sunday" forwardto="monday">Liberation Day</date>
+	<date day="14" month="8" free="true" lastobservance="2001" forwardwhen="saturday sunday" forwardto="monday">Falkland Day</date>
+	<date day="14" month="8" free="false" firstobservance="2002">Falkland Day</date>
+	<relative day="1" month="10" relation="first monday of this month" free="true" firstobservance="2002">Peat Cutting Monday</relative>
+	<date day="14" month="11" free="true" firstobservance="2023" forwardwhen="saturday sunday" forwardto="monday">HM The King's Birthday</date>
+	<date day="8" month="12" free="true" forwardwhen="saturday sunday" forwardto="monday">Battle Day</date>
+	<date day="25" month="12" free="true" forwardwhen="saturday sunday" forwardto="monday">Christmas Day</date>
+	<date day="26" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday monday" alternateforwardto="tuesday">Boxing Day</date>
+	<relative day="24" month="12" relation="+3 weekdays" free="true">Christmas Holiday</relative>
+</holidays>

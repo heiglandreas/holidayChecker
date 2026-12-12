@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- National Heroes and Heroines Day weekend rule: the 2000/2010 Regulations
+	  say Saturday/Sunday moves to the previous Friday. The official lists for
+	  2015, 2020 and 2021 instead used the next Monday, and the 2026 list uses
+	  Friday 18 Dec. I found no amending regulation. Modelled as: previous
+	  Friday up to 2010 (as Separation Day), next Monday 2011-2025, previous
+	  Friday from 2026.
+	- The rename from Separation Day to National Heroes and Heroines Day is
+	  dated 2011 from the government lists (the 2010 Regulations still say
+	  Separation Day). I did not find the amending instrument.
+	- Anguilla Day in 2020: the official list gives Friday 29 May (May 30 was a
+	  Saturday and Monday 1 June was Whit Monday), but the Regulations would
+	  give Tuesday 2 June. I followed the official list.
+	- Anguilla Day when it clashes with Whit Monday: the library cannot express
+	  this rule, so I added year-specific entries computed from the Regulations
+	  for 2004, 2009, 2039, 2050, 2061, 2066, 2072, 2077, 2088, 2093 and 2099.
+	  None except 2020 was checked against an official list.
+	- The Sovereign's birthday has no fixed rule in the Regulations. 2011-2022
+	  use exact dates from the official lists. 2023-2024 and 2026+ use 'Monday
+	  after the third Saturday of June' (ExCo 2023). 2025 uses Monday 16 June
+	  from the official list, which differs from that rule (it would give 23
+	  June). No dates before 2011 are included.
+	- No official source found for one-off days before 2011.
+	- The archived 2025 list shows Monday 16 June; a later revision may exist.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://web.archive.org/web/20250611055143/https://laws.gov.ai/storage/pdfs/2010%20AXA%20Revised%20Statutes%20and%20Regulations/PDF%20(Regulations)/P-R.R.A.s/P130-Public%20Holidays%20Regulations.pdf" lastChecked="2026-12-11">Public Holidays Regulations, R.R.A. P130-1 under the Public Holidays Act R.S.A. c. P130, showing the law as at 15 December 2010 (consolidates R.A. 5/2010, in force 1 March 2010: James Ronald Webster Day)</resource>
+		<resource href="https://web.archive.org/web/20250611054639/https://laws.gov.ai/storage/pdfs/2000%20AXA%20Revised%20Statutes%20and%20Regulations/PDF%20(Regulations)/P-R.R.A.s/P130-Public%20Holidays%20Regulations.pdf" lastChecked="2026-12-11">Public Holidays Regulations, R.R.A. P130-1, showing the law as at 15 December 2000</resource>
+		<resource href="https://gov.ai/service/public-holidays-for-2026" lastChecked="2026-12-11">Government of Anguilla: Public Holidays for 2026</resource>
+		<resource href="https://web.archive.org/web/20250425025259/https://www.gov.ai/service/public-holidays-for-2025" lastChecked="2026-12-11">Government of Anguilla: Public Holidays for 2025</resource>
+		<resource href="https://web.archive.org/web/20241004074741/https://www.gov.ai/service/public-holidays-for-2024" lastChecked="2026-12-11">Government of Anguilla: Public Holidays for 2024</resource>
+		<resource href="https://gov.ai/document/exco/2023/Mn-23-01.pdf" lastChecked="2026-12-11">Executive Council minutes of 5 January 2023, Ex Min 23/002: revised list of public holidays for 2023 (King's birthday on the Monday after the third Saturday in June)</resource>
+		<resource href="https://gov.ai/document/exco/2022/Smn-Mn-05.pdf" lastChecked="2026-12-11">Executive Council minutes of 12 September 2022, Ex Min 22/297: public holiday on 19 September 2022 (State Funeral of Queen Elizabeth II)</resource>
+		<resource href="https://gov.ai/document/2025-04-07-025724_1834353645.pdf" lastChecked="2026-12-11">Executive Council minutes of 27 February 2025, Ex Min 25/33: Special Public Holiday Regulations, 2025 (28 February 2025)</resource>
+		<resource href="https://web.archive.org/web/20110531155208/https://www.gov.ai/holiday.php" lastChecked="2026-12-11">Government of Anguilla: Public Holidays for 2011 (archived; same page archived for 2012 to 2022 was used as well)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Anguilla" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="saturday sunday" forwardto="monday">New Year's Day</date>
+	<date day="28" month="2" year="2025" free="true">Special Public Holiday</date>
+	<date day="2" month="3" free="true" firstobservance="2010" forwardwhen="saturday sunday" forwardto="monday">James Ronald Webster Day</date>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="0" free="true">Easter Sunday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<date day="29" month="4" year="2011" free="true">Royal Wedding of Prince William &amp; Kate Middleton</date>
+	<date day="1" month="5" free="true" forwardwhen="saturday sunday" forwardto="monday">Labour Day</date>
+	<easter offset="50" free="true">Whit Monday</easter>
+	<date day="1" month="6" year="2004" free="true">Anguilla Day</date>
+	<date day="2" month="6" year="2009" free="true">Anguilla Day</date>
+	<date day="29" month="5" year="2020" free="true">Anguilla Day</date>
+	<date day="31" month="5" year="2039" free="true">Anguilla Day</date>
+	<date day="31" month="5" year="2050" free="true">Anguilla Day</date>
+	<date day="31" month="5" year="2061" free="true">Anguilla Day</date>
+	<date day="1" month="6" year="2066" free="true">Anguilla Day</date>
+	<date day="31" month="5" year="2072" free="true">Anguilla Day</date>
+	<date day="1" month="6" year="2077" free="true">Anguilla Day</date>
+	<date day="1" month="6" year="2088" free="true">Anguilla Day</date>
+	<date day="2" month="6" year="2093" free="true">Anguilla Day</date>
+	<date day="2" month="6" year="2099" free="true">Anguilla Day</date>
+	<date day="30" month="5" free="true" forwardwhen="saturday sunday" forwardto="monday">Anguilla Day</date>
+	<date day="4" month="6" year="2012" free="true">Diamond Jubilee Celebration of Her Majesty The Queen</date>
+	<date day="14" month="6" year="2011" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="5" month="6" year="2012" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="17" month="6" year="2013" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="16" month="6" year="2014" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="15" month="6" year="2015" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="13" month="6" year="2016" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="19" month="6" year="2017" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="11" month="6" year="2018" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="17" month="6" year="2019" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="15" month="6" year="2020" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="14" month="6" year="2021" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<date day="3" month="6" year="2022" free="true">Celebration of the Birthday of Her Majesty the Queen</date>
+	<relative day="1" month="6" relation="third saturday of this month +2 days" free="true" firstobservance="2023" lastobservance="2024">Celebration of the Birthday of His Majesty The King</relative>
+	<date day="16" month="6" year="2025" free="true">Celebration of the Birthday of His Majesty The King</date>
+	<relative day="1" month="6" relation="third saturday of this month +2 days" free="true" firstobservance="2026">Celebration of the Birthday of His Majesty The King</relative>
+	<relative day="1" month="8" relation="first monday of this month" free="true">August Monday</relative>
+	<relative day="1" month="8" relation="first monday of this month +3 days" free="true">August Thursday</relative>
+	<relative day="1" month="8" relation="first monday of this month +4 days" free="true">Constitution Day</relative>
+	<date day="19" month="9" year="2022" free="true">State Funeral of Her Majesty Queen Elizabeth II</date>
+	<date day="19" month="12" free="true" lastobservance="2010" rewindwhen="saturday sunday" rewindto="friday">Separation Day</date>
+	<date day="19" month="12" free="true" firstobservance="2011" lastobservance="2025" forwardwhen="saturday sunday" forwardto="monday">National Heroes and Heroines Day</date>
+	<date day="19" month="12" free="true" firstobservance="2026" rewindwhen="saturday sunday" rewindto="friday">National Heroes and Heroines Day</date>
+	<date day="25" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Christmas Day</date>
+	<date day="26" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Boxing Day</date>
+</holidays>

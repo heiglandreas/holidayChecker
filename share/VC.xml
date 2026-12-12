@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	WARNING: No official source could be read for this file. Every
+	government site of Saint Vincent and the Grenadines (legal.gov.vc,
+	gov.vc, pmoffice.gov.vc, assembly.gov.vc) failed the TLS certificate
+	check. The data comes from the 2026 list of the SVG consulate and
+	from secondary sources (Wikipedia, python-holidays). Verify it
+	against the Public Holidays Act Cap. 274 and its amendments.
+
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- I could not read any primary SVG government source. legal.gov.vc, gov.vc,
+	  pmoffice.gov.vc and assembly.gov.vc all fail TLS certificate checks in
+	  WebFetch. Downloading with curl -k was denied by the permission system
+	  and I did not try to get around that. The Public Holidays Act Cap. 274
+	  (Revised Edition 2009), Gazette No. 74/2022, Gazette No. 49/2024 (Act 14
+	  of 2024) and the PM office holiday page are listed as resources but were
+	  not read.
+	- The list of holidays comes from the 2026 consulate list plus python-
+	  holidays and Wikipedia as leads: New Year's Day, National Heroes' Day 14
+	  Mar, Good Friday, Easter Monday, Labour Day 1 May, Whit Monday, Carnival
+	  Monday/Tuesday, Emancipation Day 1 Aug, Independence Day 27 Oct,
+	  Christmas Day, Boxing Day.
+	- Carnival dates are set yearly. The default is the first Monday and
+	  Tuesday of July. Year-specific dates for 2013, 2018, 2019, 2020 (3-4
+	  Aug), 2021 (6-7 Sep), 2023 and 2024 come from python-holidays, which
+	  cites bank calendars and pmoffice.gov.vc via archive.org. None were
+	  verified officially. 2022 (4-5 Jul) uses the first-Monday default, and
+	  2026 (6-7 Jul) matches the consulate list.
+	- The weekend rule is not verified against the Act. Sunday moves to Monday,
+	  and Christmas Day on a Sunday moves to Tuesday (python-holidays;
+	  consistent with the 27 Dec 2022 declaration in Gazette 74/2022, which I
+	  know only by title). The consulate note mentions Saturday too ('normally
+	  the following Monday'), but that is not modelled.
+	- National Spiritual Baptist Day (21 May) comes from the Public Holidays
+	  (Amendment) Act 2024 (Act 14 of 2024, passed 27 Aug 2024; news reports
+	  and Gazette title only). It is modelled from 2025, and its Sunday rule is
+	  assumed.
+	- firstobservance=2013 everywhere because I have no reliable data before
+	  that. National Heroes' Day probably dates from 2002, but this is not
+	  verified.
+	- One-off holidays such as 22 and 25 Jan 2021 (S.R.O. 2021 No. 1) and 27
+	  Dec 2022 are not added, because I could not read the official documents.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.svgconsulate.vc/documents/public-holidays.pdf" lastChecked="2026-12-11">Consulate General for Saint Vincent and the Grenadines: 2026 Public and Bank Holidays</resource>
+		<resource href="https://legal.gov.vc/legal/images/PDF/2024Gazettes/Gazette_No_49_2024.pdf" lastChecked="2026-12-11">Gazette No. 49 of 2024: Public Holidays (Amendment) Act, 2024 (Act No. 14 of 2024), National Spiritual Baptist Day on 21 May (not readable, TLS error)</resource>
+		<resource href="https://legal.gov.vc/legal/images/PDF/2022Gazettes/Gazette_No_74_2022_Extra-Ordinary.pdf" lastChecked="2026-12-11">Gazette No. 74 of 2022 (extraordinary): 27 December 2022 declared a public holiday under the Public Holidays Act, Cap. 274 (not readable, TLS error)</resource>
+		<resource href="https://pmoffice.gov.vc/pmoffice/index.php/public-holidays" lastChecked="2026-12-11">Office of the Prime Minister: public holidays 2019-2025 (not readable, TLS error)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Saint_Vincent_and_the_Grenadines" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" firstobservance="2013" forwardwhen="sunday" forwardto="monday">New Year's Day</date>
+	<date day="14" month="3" free="true" firstobservance="2013" forwardwhen="sunday" forwardto="monday">National Heroes' Day</date>
+	<easter offset="-2" free="true" firstobservance="2013">Good Friday</easter>
+	<easter offset="1" free="true" firstobservance="2013">Easter Monday</easter>
+	<date day="1" month="5" free="true" firstobservance="2013" forwardwhen="sunday" forwardto="monday">Labour Day</date>
+	<date day="21" month="5" free="true" firstobservance="2025" forwardwhen="sunday" forwardto="monday">National Spiritual Baptist Day</date>
+	<easter offset="50" free="true" firstobservance="2013">Whit Monday</easter>
+	<date day="8" month="7" year="2013" free="true">Carnival Monday</date>
+	<date day="9" month="7" year="2013" free="true">Carnival Tuesday</date>
+	<relative day="1" month="7" relation="first monday of this month" free="true" firstobservance="2014" lastobservance="2017">Carnival Monday</relative>
+	<relative day="1" month="7" relation="first monday of this month +1 day" free="true" firstobservance="2014" lastobservance="2017">Carnival Tuesday</relative>
+	<date day="9" month="7" year="2018" free="true">Carnival Monday</date>
+	<date day="10" month="7" year="2018" free="true">Carnival Tuesday</date>
+	<date day="8" month="7" year="2019" free="true">Carnival Monday</date>
+	<date day="9" month="7" year="2019" free="true">Carnival Tuesday</date>
+	<date day="3" month="8" year="2020" free="true">Carnival Monday</date>
+	<date day="4" month="8" year="2020" free="true">Carnival Tuesday</date>
+	<date day="6" month="9" year="2021" free="true">Carnival Monday</date>
+	<date day="7" month="9" year="2021" free="true">Carnival Tuesday</date>
+	<date day="4" month="7" year="2022" free="true">Carnival Monday</date>
+	<date day="5" month="7" year="2022" free="true">Carnival Tuesday</date>
+	<date day="10" month="7" year="2023" free="true">Carnival Monday</date>
+	<date day="11" month="7" year="2023" free="true">Carnival Tuesday</date>
+	<date day="8" month="7" year="2024" free="true">Carnival Monday</date>
+	<date day="9" month="7" year="2024" free="true">Carnival Tuesday</date>
+	<relative day="1" month="7" relation="first monday of this month" free="true" firstobservance="2025">Carnival Monday</relative>
+	<relative day="1" month="7" relation="first monday of this month +1 day" free="true" firstobservance="2025">Carnival Tuesday</relative>
+	<date day="1" month="8" free="true" firstobservance="2013" forwardwhen="sunday" forwardto="monday">Emancipation Day</date>
+	<date day="27" month="10" free="true" firstobservance="2013" forwardwhen="sunday" forwardto="monday">Independence Day</date>
+	<date day="25" month="12" free="true" firstobservance="2013" forwardwhen="sunday" forwardto="tuesday">Christmas Day</date>
+	<date day="26" month="12" free="true" firstobservance="2013" forwardwhen="sunday" forwardto="monday">Boxing Day</date>
+</holidays>

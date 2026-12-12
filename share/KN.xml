@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- Carnival Day (2 Jan) and Culturama Day (the Tuesday after Emancipation
+	  Day) are not in the Act. The Governor-General proclaims them each year
+	  under s.5. I modelled them as recurring because gov.kn lists them, but
+	  past years that were cancelled or moved (for example during COVID) are
+	  not reflected.
+	- Carnival Day on a Sunday is modelled as moving to Monday. This is based
+	  only on aggregators for 2022; no official source found. A Saturday is not
+	  moved, which matches the 2021 proclamation for Saturday 2 Jan.
+	- The Sovereign's Birthday is in the Schedule but has no fixed date and
+	  does not appear on the government list, so it is left out.
+	- The consolidated text I found is the 2002 revision. I found no later
+	  amendment, but cannot rule one out.
+	- Christmas on a Sunday: the law makes the following Monday and Tuesday
+	  holidays. This is modelled with a plain Christmas entry plus a second
+	  Christmas entry that moves to Tuesday, so 25 Dec itself also stays a
+	  holiday (it is a common-law holiday).
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://lawcommission.gov.kn/wp-content/documents/Revised-Acts-of-St-Kitts-and-Nevis/Revised-Acts-of-St-Kitts-and-Nevis-2009/Ch-23_23-Public-Holidays-Act.pdf" lastChecked="2026-12-11">Public Holidays Act, Cap. 23.23 (Act 19 of 1954, amended up to Act 14 of 1998), Revised Edition as at 31 December 2002: Schedule and s. 5 proclamations</resource>
+		<resource href="https://www.gov.kn/in-skn-national-public-holidays/" lastChecked="2026-12-11">Government of St. Kitts and Nevis: national public holidays (incl. Carnival Day and Culturama Day)</resource>
+		<resource href="https://www.sknis.gov.kn/2022/12/07/st-kitts-and-nevis-publc-holidays-announcement/" lastChecked="2026-12-11">SKNIS, 7 December 2022: Monday 26 and Tuesday 27 December 2022 are public holidays under Cap. 23.23 (Christmas on a Sunday)</resource>
+		<resource href="https://www.sknis.gov.kn/2022/12/30/public-holiday-notice-request-from-the-department-of-labour/" lastChecked="2026-12-11">SKNIS, 30 December 2022: 2 and 3 January 2023 are public holidays</resource>
+		<resource href="https://www.sknis.gov.kn/2019/12/27/public-holidays-during-carnival-2019-2020" lastChecked="2026-12-11">SKNIS, 27 December 2019: Carnival Day proclamation for Thursday 2 January 2020 under s. 5 of Cap. 23.23</resource>
+		<resource href="https://www.sknis.gov.kn/2021/07/26/governor-general-proclaims-tuesday-3rd-august-2021-as-a-public-holiday/" lastChecked="2026-12-11">SKNIS, 26 July 2021: Tuesday 3 August 2021 proclaimed a public holiday (Culturama Day)</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Saint_Kitts_and_Nevis" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="sunday" forwardto="monday">New Year's Day</date>
+	<date day="2" month="1" free="true" forwardwhen="sunday" forwardto="monday" alternateforwardwhen="monday" alternateforwardto="tuesday">Carnival Day</date>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<relative day="30" month="4" relation="next monday" free="true">Labour Day</relative>
+	<easter offset="50" free="true">Whit Monday</easter>
+	<relative day="31" month="7" relation="next monday" free="true">Emancipation Day</relative>
+	<relative day="31" month="7" relation="next monday +1 day" free="true">Culturama Day</relative>
+	<date day="16" month="9" free="true" forwardwhen="sunday" forwardto="monday" firstobservance="1998">National Heroes Day</date>
+	<date day="19" month="9" free="true" forwardwhen="sunday" forwardto="monday">Independence Day</date>
+	<date day="25" month="12" free="true">Christmas Day</date>
+	<date day="25" month="12" free="true" forwardwhen="sunday" forwardto="tuesday">Christmas Day</date>
+	<date day="26" month="12" free="true" forwardwhen="sunday" forwardto="monday">Boxing Day</date>
+</holidays>

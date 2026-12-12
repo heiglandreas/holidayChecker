@@ -161,6 +161,37 @@ Currently these countries are available:
 * Faroe Islands
 * Gibraltar
 * Åland
+* Dominica
+* Dominica
+* Grenada
+* Saint Lucia
+* Saint Kitts and Nevis
+* Trinidad and Tobago
+* Jamaica
+* Cayman Islands
+* Turks and Caicos Islands
+* Dominican Republic
+* Haiti
+* Puerto Rico
+* Guatemala
+* El Salvador
+* Nicaragua
+* Panama
+* Falkland Islands
+* Aruba
+* Curaçao
+* Sint Maarten
+* Caribbean Netherlands (Bonaire, Sint Eustatius and Saba)
+* Greenland
+* Anguilla
+* Montserrat
+* British Virgin Islands
+* United States Virgin Islands
+* Saint Barthélemy
+* Saint Martin
+* Saint Pierre and Miquelon
+* Saint Vincent and the Grenadines
+* Honduras
 
 But the list is constantly extending.
 
