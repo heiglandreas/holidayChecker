@@ -161,6 +161,8 @@ Currently these countries are available:
 * Faroe Islands
 * Gibraltar
 * Åland
+* Dominica
+* Dominica
 
 But the list is constantly extending.
 
