@@ -163,6 +163,7 @@ Currently these countries are available:
 * Åland
 * Dominica
 * Dominica
+* Grenada
 
 But the list is constantly extending.
 
