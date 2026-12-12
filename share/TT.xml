@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- Eid-ul-Fitr is set each year by presidential Notification. Outside 2025,
+	  it is modelled with the islamic-civil calendar plus the Sunday-to-Monday
+	  rule. This matched the official dates for 2010, 2012, 2017, 2024, 2025
+	  and 2026, but was one day off for 2013 (official date Fri 9 Aug; I saw
+	  that only in a search excerpt because news.gov.tt has a broken TLS
+	  certificate). Future Eid dates are an approximation.
+	- Divali has no computable rule (Hindu lunisolar calendar). Only 2023 to
+	  2026 are included, from the Legal Notices I read; other years have no
+	  Divali.
+	- The 2011 clash of Eid with Independence Day (31 Aug) is not modelled.
+	- Clash shifts under s.3(2) for 2000-2050 were calculated from the law and
+	  added as year-specific entries (Indian Arrival Day on 31 May in
+	  2002/2013/2024; Labour Day on 20 Jun in 2003/2014/2025; Spiritual Baptist
+	  Liberation Shouter Day on 31 Mar in 2018/2029/2040/2043 and on 1 Apr
+	  2025). The years 2018, 2029 and 2040 give a Saturday holiday. The law
+	  implies this, but no official calendar confirms actual practice.
+	- I could not read LN 104/2002 (the last schedule amendment before 2014)
+	  because of the news.gov.tt TLS problem. The schedule is modelled as
+	  consolidated in 2014, with no firstobservance before 2003.
+	- Carnival Monday and Tuesday are public festivals, not public holidays, so
+	  they are left out. Notifications declaring one-off special holidays are
+	  not included.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://laws.gov.tt/ttdll-web2/revision/download/78757?type=act" lastChecked="2026-12-11">Public Holidays and Festivals Act, Chap. 19:05 (Act 10 of 1872, last amended by LN 104/2002), consolidated to 31 December 2014: s. 3(2) Sunday/coincidence rule and Schedule</resource>
+		<resource href="https://printery.gov.tt/e-gazette/2024/Legal%20Notices/Legal%20Notice%20No.%2068%20of%202024-Public%20Holidays%20and%20Festivals%20(Amendment%20to%20Schedule)%20Order.pdf" lastChecked="2026-12-11">Public Holidays and Festivals (Amendment to Schedule) Order, 2024 (LN 68 of 2024, 18 April 2024): Emancipation Day renamed African Emancipation Day</resource>
+		<resource href="https://printery.gov.tt/e-gazette/2025/Legal%20Notices/Legal_Notice_No._108_of_2025.pdf" lastChecked="2026-12-11">Notification LN 108 of 2025: Eid-ul-Fitr on Monday 31 March 2025</resource>
+		<resource href="https://www.printery.gov.tt/e-gazette/2023/Legal%20Notices/Legal%20Notice%20No.%20346%20of%202023.pdf" lastChecked="2026-12-11">Notification LN 346 of 2023: Divali on Sunday 12 November 2023</resource>
+		<resource href="https://printery.gov.tt/e-gazette/2024/Legal%20Notices/Legal%20Notice%20No.%20174%20of%202024-NOTIFICATION-Celebration%20of%20the%20Festival%20of%20Divali.pdf" lastChecked="2026-12-11">Notification LN 174 of 2024: Divali on Thursday 31 October 2024</resource>
+		<resource href="https://printery.gov.tt/e-gazette/2025/Legal%20Notices/Legal_Notice_No._340_of_2025.pdf" lastChecked="2026-12-11">Notification LN 340 of 2025: Divali on Monday 20 October 2025</resource>
+		<resource href="https://www.printery.gov.tt/e-gazette/2026/Legal%20Notices/Legal_Notice_No._832_of_2026.pdf" lastChecked="2026-12-11">Notification LN 832 of 2026: Divali on Sunday 8 November 2026</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Trinidad_and_Tobago" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="sunday" forwardto="monday">New Year's Day</date>
+	<date day="31" month="3" year="2025" free="true">Eid-ul-Fitr</date>
+	<date day="30" month="3" free="true" forwardwhen="sunday" forwardto="monday">Spiritual Baptist Liberation Shouter Day</date>
+	<date day="31" month="3" year="2018" free="true">Spiritual Baptist Liberation Shouter Day</date>
+	<date day="1" month="4" year="2025" free="true">Spiritual Baptist Liberation Shouter Day</date>
+	<date day="31" month="3" year="2029" free="true">Spiritual Baptist Liberation Shouter Day</date>
+	<date day="31" month="3" year="2040" free="true">Spiritual Baptist Liberation Shouter Day</date>
+	<date day="31" month="3" year="2043" free="true">Spiritual Baptist Liberation Shouter Day</date>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<date day="30" month="5" free="true" forwardwhen="sunday" forwardto="monday">Indian Arrival Day</date>
+	<date day="31" month="5" year="2002" free="true">Indian Arrival Day</date>
+	<date day="31" month="5" year="2013" free="true">Indian Arrival Day</date>
+	<date day="31" month="5" year="2024" free="true">Indian Arrival Day</date>
+	<easter offset="60" free="true">Corpus Christi</easter>
+	<date day="19" month="6" free="true" forwardwhen="sunday" forwardto="monday">Labour Day</date>
+	<date day="20" month="6" year="2003" free="true">Labour Day</date>
+	<date day="20" month="6" year="2014" free="true">Labour Day</date>
+	<date day="20" month="6" year="2025" free="true">Labour Day</date>
+	<date day="1" month="8" free="true" forwardwhen="sunday" forwardto="monday" lastobservance="2023">Emancipation Day</date>
+	<date day="1" month="8" free="true" forwardwhen="sunday" forwardto="monday" firstobservance="2024">African Emancipation Day</date>
+	<date day="31" month="8" free="true" forwardwhen="sunday" forwardto="monday">Independence Day</date>
+	<date day="24" month="9" free="true" forwardwhen="sunday" forwardto="monday">Republic Day</date>
+	<date day="25" month="12" free="true" forwardwhen="sunday" forwardto="tuesday">Christmas Day</date>
+	<date day="26" month="12" free="true" forwardwhen="sunday" forwardto="monday">Boxing Day</date>
+	<date day="1" month="10" calendar="islamic-civil" free="true" forwardwhen="sunday" forwardto="monday" lastobservance="2024">Eid-ul-Fitr</date>
+	<date day="1" month="10" calendar="islamic-civil" free="true" forwardwhen="sunday" forwardto="monday" firstobservance="2026">Eid-ul-Fitr</date>
+	<date day="12" month="11" year="2023" free="true" forwardwhen="sunday" forwardto="monday">Divali</date>
+	<date day="31" month="10" year="2024" free="true">Divali</date>
+	<date day="20" month="10" year="2025" free="true">Divali</date>
+	<date day="8" month="11" year="2026" free="true" forwardwhen="sunday" forwardto="monday">Divali</date>
+</holidays>
