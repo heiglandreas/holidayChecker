@@ -186,6 +186,7 @@ Currently these countries are available:
 * Anguilla
 * Montserrat
 * British Virgin Islands
+* United States Virgin Islands
 
 But the list is constantly extending.
 
