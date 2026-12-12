@@ -164,6 +164,7 @@ Currently these countries are available:
 * Dominica
 * Dominica
 * Grenada
+* Saint Lucia
 
 But the list is constantly extending.
 
