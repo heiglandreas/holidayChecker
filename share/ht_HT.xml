@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- I could not get the official text of the décret of 11 December 2024 (Le
+	  Moniteur 66-A) or of the décret of 23 May 1989. The list of legal
+	  holidays comes from a law-firm summary and from press reports of
+	  Présidence and Primature notices, so it is not proven by an official
+	  source I read.
+	- The new holidays from 2025 (14 August Bois-Caïman, 20 September Jour de
+	  Dessalines, 1 November as a day off) depend on that secondary summary. 14
+	  August is also supported by the 2026 Présidence note and by press reports
+	  of 2025.
+	- Lundi Gras is modelled as a day off from noon (restriction="from 12:00")
+	  in all years. The 1961 Code Art. 110 and the 2024 decree (secondary)
+	  include it. The 1989 list in the secondary source does not, although the
+	  Primature still declared it from noon in 2024.
+	- 1 November is modelled as named but not a day off until 2024 (Code Art.
+	  111) and as a day off from 2025. The law-firm summary says Art. 111 was
+	  repealed by the 1985/1989 decrees.
+	- Left out: 14 April (Pan-American Day), Ascension and 24 October (UN Day).
+	  The 2003 Code Art. 111 lists them as non-chômé, but they were reportedly
+	  dropped by the 1989 decree.
+	- Haitian Creole names are my own translations (for example Fèt Endepandans
+	  Nasyonal, Jou Zansèt yo, Lendi Gra, Fèt Dye). No official Creole source
+	  was found.
+	- The 20 September name 'Jour de Dessalines' comes from the secondary
+	  summary.
+	- Haiti often declares extra or bridge days off for a single year. None are
+	  modelled.
+	- No holiday moves when it falls on a weekend; none of the sources found
+	  gives a moving rule.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.wipo.int/wipolex/fr/legislation/details/7837" lastChecked="2026-12-11">Constitution de la République d'Haïti du 29 mars 1987, articles 275, 275.1 (fêtes nationales) et 275.2 (les fêtes légales sont déterminées par la loi)</resource>
+		<resource href="https://docs.haitidocs.org/hti-code-du-travail-2003.pdf" lastChecked="2026-12-11">Code du travail (décret du 12 septembre 1961, version mise à jour 2003), articles 108 à 111 : jours fériés chômés et non chômés</resource>
+		<resource href="https://hditcabinetvolmar.com/fr/nouveaux-jours-feries-en-haiti/" lastChecked="2026-12-11">Décret du 11 décembre 2024 modifiant les dispositions du Code du travail relatives aux fêtes légales (Le Moniteur, numéro spécial 66-A du 11 décembre 2024), avec rappel des décrets du 24 février 1984, du 7 novembre 1985 et du 23 mai 1989 (résumé par un cabinet d'avocats, texte officiel non consulté)</resource>
+		<resource href="https://www.juno7.ht/haiti-14-15-aout-2026-jours-feries-chomes/" lastChecked="2026-12-11">Note de presse du Secrétariat général de la Présidence PN/SGP/RJH/2757 du 10 août 2026 : 14 et 15 août 2026 fériés et chômés en vertu des articles 1 et 2 du décret du 11 décembre 2024</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_Haiti" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" comment="Independence Day">Fèt Endepandans Nasyonal</date>
+	<date day="2" month="1" free="true" comment="Ancestors' Day">Jou Zansèt yo</date>
+	<easter offset="-48" free="true" restriction="from 12:00" comment="Carnival Monday (from noon)">Lendi Gra</easter>
+	<easter offset="-47" free="true" comment="Carnival Tuesday">Madi Gra</easter>
+	<easter offset="-2" free="true" comment="Good Friday">Vandredi Sen</easter>
+	<date day="1" month="5" free="true" comment="Agriculture and Labour Day">Fèt Agrikilti ak Travay</date>
+	<date day="18" month="5" free="true" comment="Flag and University Day">Fèt Drapo ak Inivèsite</date>
+	<easter offset="60" free="true" comment="Corpus Christi">Fèt Dye</easter>
+	<date day="14" month="8" free="true" firstobservance="2025" comment="Bois-Caïman and Union for Liberty Day">Jou Bwa Kayiman ak Inyon pou Libète</date>
+	<date day="15" month="8" free="true" comment="Assumption Day">Lasomsyon</date>
+	<date day="20" month="9" free="true" firstobservance="2025" comment="Dessalines Day">Jou Desalin</date>
+	<date day="17" month="10" free="true" comment="Anniversary of the death of Jean-Jacques Dessalines">Anivèsè lanmò Jan-Jak Desalin</date>
+	<date day="1" month="11" free="false" lastobservance="2024" comment="All Saints' Day">Latousen</date>
+	<date day="1" month="11" free="true" firstobservance="2025" comment="All Saints' Day">Latousen</date>
+	<date day="2" month="11" free="true" comment="All Souls' Day">Fèt Mò yo</date>
+	<date day="18" month="11" free="true" comment="Battle of Vertières Day / Armed Forces Day">Komemorasyon Batay Vètyè, Jou Fòs Lame</date>
+	<date day="25" month="12" free="true" comment="Christmas Day">Nwèl</date>
+</holidays>
