@@ -174,6 +174,7 @@ Currently these countries are available:
 * Haiti
 * Puerto Rico
 * Guatemala
+* El Salvador
 
 But the list is constantly extending.
 
