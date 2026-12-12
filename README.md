@@ -188,6 +188,7 @@ Currently these countries are available:
 * British Virgin Islands
 * United States Virgin Islands
 * Saint Barthélemy
+* Saint Martin
 
 But the list is constantly extending.
 
