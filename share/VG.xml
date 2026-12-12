@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- I could not get the text of the principal Public Holidays Act (Cap. 199)
+	  or its 2015-2023 amendments; laws.gov.vg returns 'page not found'.
+	  Statutory base dates (e.g. Lavity Stoutt 7 March, Territory Day 1 July,
+	  St Ursula 21 October) are inferred from the 'in lieu of' notes in the
+	  official lists.
+	- The days actually kept are fixed every year by Cabinet proclamation under
+	  s. 5(b), not by a weekend rule in the Act. The rules in the file
+	  reproduce the official lists for 2015-2027 but are not themselves
+	  statutory.
+	- Lavity Stoutt Day: the first Monday of March (the Monday on or before 7
+	  March) fits 2015-2025; the Monday on or after 7 March fits 2026 and 2027.
+	  I modelled this as a change from 2026. It is a Cabinet choice, so it may
+	  not continue. The 2026 press release says 'in lieu of Friday 6th March',
+	  which looks like a typo for Saturday 7 March.
+	- Commonwealth Day (second Monday of March) is last listed in 2020 and
+	  missing from 2021 on. The instrument that removed it was not found.
+	- Territory Day and St Ursula's Day: the rule (Saturday moves to the
+	  previous Friday, Sunday to the next Monday) fits 2016-2019. 2015 and 2020
+	  used other dates and are entered by year. Before 2015 the same rule is
+	  assumed without an official source.
+	- Sovereign's Birthday: exact dates for 2015-2019 (some on Saturdays) and
+	  2016 (21 April). From 2020 the second Friday of June, with 2023 = 16 June
+	  by year. No data before 2015.
+	- The 2021 holiday names (Virgin Islands Day, Emancipation Monday-
+	  Wednesday, Heroes and Foreparents Day, Great March) start in 2021,
+	  following the revised 2021 Cabinet list published before Act 40/2021 was
+	  passed. I used the statutory names from Act 40/2021.
+	- A Diamond Jubilee holiday in 2012 is mentioned in a press release, but I
+	  found no date, so it is not included.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://laws.gov.vg/sites/default/files/2024-07/Act%20No%2040%20of%202021%20--%20Public%20Holidays%20%28Amendment%29%20Act%2C%202021%20%28Gazetted%20December%202%202021%29.pdf" lastChecked="2026-12-11">Public Holidays (Amendment) Act, 2021 (No. 40 of 2021, gazetted 2 December 2021): Virgin Islands Day, Heroes and Foreparents Day, Great March commemoration, Emancipation Monday/Tuesday/Wednesday</resource>
+		<resource href="https://laws.gov.vg/laws/proclamation-declaring-public-holidays-2027" lastChecked="2026-12-11">S.I. 2026 No. 79, Proclamation under s. 5 of the Public Holidays Act (Cap. 199) declaring the days of four public holidays in 2027</resource>
+		<resource href="https://laws.gov.vg/laws/proclamation-declaring-public-holidays-2026" lastChecked="2026-12-11">S.I. 2025 No. 94, Proclamation under s. 5 of the Public Holidays Act (Cap. 199) declaring the days of three public holidays in 2026</resource>
+		<resource href="https://laws.gov.vg/laws/proclamation-declaring-public-holidays-3-march-and-13-june-2025" lastChecked="2026-12-11">S.I. 2025 No. 25, Proclamation declaring public holidays 3 March and 13 June 2025</resource>
+		<resource href="https://gov.vg/sites/default/files/2025-11/press_release_cabinet_approves_2026_public_holidays.pdf" lastChecked="2026-12-11">Office of the Deputy Governor, 31 October 2025: Cabinet approves 2026 public holidays</resource>
+		<resource href="https://web.archive.org/web/20250124122752/https://bvi.gov.vg/media-centre/cabinet-approves-2025-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: Cabinet approves 2025 holidays</resource>
+		<resource href="https://web.archive.org/web/20250502194703/https://www.bvi.gov.vg/media-centre/cabinet-approves-2024-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: Cabinet approves 2024 public holidays</resource>
+		<resource href="https://web.archive.org/web/2025/https://www.bvi.gov.vg/media-centre/cabinet-approves-2023-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: Cabinet approves 2023 public holidays</resource>
+		<resource href="https://web.archive.org/web/20250505073654/https://bvi.gov.vg/media-centre/may-8-and-june-16-declared-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands, 29 March 2023: May 8 (Coronation) and June 16 (Sovereign's Birthday) declared public holidays</resource>
+		<resource href="https://web.archive.org/web/20250420005523/https://www.bvi.gov.vg/media-centre/revised-2022-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: Revised 2022 public holidays</resource>
+		<resource href="https://web.archive.org/web/2025/https://www.bvi.gov.vg/media-centre/monday-19-september-declared-public-holiday" lastChecked="2026-12-11">Government of the Virgin Islands, 13 September 2022: Monday 19 September 2022 declared a public holiday (National Day of Mourning)</resource>
+		<resource href="https://web.archive.org/web/20250315174707/https://www.bvi.gov.vg/media-centre/public-holiday-observe-her-majesty-s-platinum-jubilee" lastChecked="2026-12-11">Government of the Virgin Islands, 28 February 2022: 3 June 2022 public holiday for the Platinum Jubilee</resource>
+		<resource href="https://web.archive.org/web/20250417222246/http://www.bvi.gov.vg/media-centre/2021-public-holidays-revised" lastChecked="2026-12-11">Government of the Virgin Islands: 2021 public holidays (revised)</resource>
+		<resource href="https://web.archive.org/web/20250111172241/https://www.bvi.gov.vg/media-centre/2020-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: 2020 public holidays</resource>
+		<resource href="https://web.archive.org/web/20250417134346/https://www.bvi.gov.vg/media-centre/public-holiday-be-observed-funeral-late-honourable-ralph-t-o-neal-obe" lastChecked="2026-12-11">Government of the Virgin Islands, 29 November 2019: 11 December 2019 public holiday for the State Funeral of Ralph T. O'Neal</resource>
+		<resource href="https://web.archive.org/web/20250315162108/https://www.bvi.gov.vg/media-centre/2019-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: 2019 public holidays</resource>
+		<resource href="https://web.archive.org/web/20250318095807/https://www.bvi.gov.vg/media-centre/2018-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: 2018 public holidays</resource>
+		<resource href="https://web.archive.org/web/20250515155409/https://bvi.gov.vg/media-centre/2017-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: 2017 public holidays</resource>
+		<resource href="https://web.archive.org/web/2025/https://www.bvi.gov.vg/media-centre/revised-2016-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: Revised 2016 public holidays</resource>
+		<resource href="https://web.archive.org/web/20250317055722/https://www.bvi.gov.vg/media-centre/2015-public-holidays" lastChecked="2026-12-11">Government of the Virgin Islands: 2015 public holidays</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_the_British_Virgin_Islands" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="saturday sunday" forwardto="monday">New Year's Day</date>
+	<relative day="1" month="3" relation="first monday of this month" free="true" lastobservance="2025">The Anniversary of the Birth of Hamilton Lavity Stoutt</relative>
+	<relative day="6" month="3" relation="next monday" free="true" firstobservance="2026">The Anniversary of the Birth of Hamilton Lavity Stoutt</relative>
+	<relative day="1" month="3" relation="second monday of this month" free="true" lastobservance="2020">Commonwealth Day</relative>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<date day="21" month="4" year="2016" free="true">Sovereign's Birthday</date>
+	<date day="8" month="5" year="2023" free="true">Coronation of His Majesty King Charles III</date>
+	<easter offset="50" free="true">Whit Monday</easter>
+	<date day="3" month="6" year="2022" free="true">Observance of Queen Elizabeth II's Platinum Jubilee</date>
+	<date day="13" month="6" year="2015" free="true">Sovereign's Birthday</date>
+	<date day="17" month="6" year="2017" free="true">Sovereign's Birthday</date>
+	<date day="9" month="6" year="2018" free="true">Sovereign's Birthday</date>
+	<date day="7" month="6" year="2019" free="true">Sovereign's Birthday</date>
+	<relative day="1" month="6" relation="second friday of this month" free="true" firstobservance="2020" lastobservance="2022">Sovereign's Birthday</relative>
+	<date day="16" month="6" year="2023" free="true">Sovereign's Birthday</date>
+	<relative day="1" month="6" relation="second friday of this month" free="true" firstobservance="2024">Sovereign's Birthday</relative>
+	<date day="30" month="6" year="2026" free="true">Commemoration of the 250th Anniversary of Freedom at Nottingham Estate, Long Look</date>
+	<date day="1" month="7" free="true" lastobservance="2014" rewindwhen="saturday" rewindto="friday" forwardwhen="sunday" forwardto="monday">Territory Day</date>
+	<date day="29" month="6" year="2015" free="true">Territory Day</date>
+	<date day="1" month="7" free="true" firstobservance="2016" lastobservance="2019" rewindwhen="saturday" rewindto="friday" forwardwhen="sunday" forwardto="monday">Territory Day</date>
+	<date day="29" month="6" year="2020" free="true">Territory Day</date>
+	<relative day="1" month="7" relation="first monday of this month" free="true" firstobservance="2021">Virgin Islands Day</relative>
+	<relative day="1" month="8" relation="first monday of this month" free="true" lastobservance="2020">Festival Monday</relative>
+	<relative day="1" month="8" relation="first monday of this month +1 day" free="true" lastobservance="2020">Festival Tuesday</relative>
+	<relative day="1" month="8" relation="first monday of this month +2 days" free="true" lastobservance="2020">Festival Wednesday</relative>
+	<relative day="1" month="8" relation="first monday of this month" free="true" firstobservance="2021">Emancipation Monday</relative>
+	<relative day="1" month="8" relation="first monday of this month +1 day" free="true" firstobservance="2021">Emancipation Tuesday</relative>
+	<relative day="1" month="8" relation="first monday of this month +2 days" free="true" firstobservance="2021">Emancipation Wednesday</relative>
+	<date day="19" month="9" year="2022" free="true">National Day of Mourning</date>
+	<date day="21" month="10" free="true" lastobservance="2014" rewindwhen="saturday" rewindto="friday" forwardwhen="sunday" forwardto="monday">St. Ursula's Day</date>
+	<date day="19" month="10" year="2015" free="true">St. Ursula's Day</date>
+	<date day="21" month="10" free="true" firstobservance="2016" lastobservance="2019" rewindwhen="saturday" rewindto="friday" forwardwhen="sunday" forwardto="monday">St. Ursula's Day</date>
+	<date day="23" month="10" year="2020" free="true">St. Ursula's Day</date>
+	<relative day="1" month="10" relation="third monday of this month" free="true" firstobservance="2021">Heroes and Foreparents Day</relative>
+	<relative day="1" month="11" relation="fourth monday of this month" free="true" firstobservance="2021">The Commemoration of the 1949 Great March and the Restoration of the Legislative Council</relative>
+	<date day="11" month="12" year="2019" free="true">State Funeral of the Honourable Ralph T. O'Neal</date>
+	<date day="25" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Christmas Day</date>
+	<date day="26" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday" alternateforwardto="tuesday">Boxing Day</date>
+</holidays>
