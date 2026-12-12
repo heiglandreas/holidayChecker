@@ -190,6 +190,7 @@ Currently these countries are available:
 * Saint Barthélemy
 * Saint Martin
 * Saint Pierre and Miquelon
+* Saint Vincent and the Grenadines
 
 But the list is constantly extending.
 
