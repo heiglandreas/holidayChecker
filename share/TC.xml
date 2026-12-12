@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	Open doubts from the research for these holidays (2026-12-11).
+	These points are not proven by an official source or are
+	modelling compromises. Please check before relying on them:
+
+	- s.2 moves every holiday on Sat/Sun to 'the following Monday', but does
+	  not say what happens when Christmas and Boxing Day collide. The file uses
+	  Boxing Day on Sun/Mon -> Tuesday (as in Gibraltar), which is not proven
+	  by an official source.
+	- The Queen's/King's Birthday rule 'second Saturday of June +2 days' and
+	  the UK-based exception years 2007, 2012, 2013, 2017, 2023 and 2024 are
+	  not confirmed by TCI notices. Official TCI dates were confirmed only for
+	  2018, 2022 and 2025.
+	- Before 2014, the International Human Rights Day public holiday (date rule
+	  unknown; 'currently 18 October' in 2013) is not modelled. Columbus Day
+	  before 2014 is assumed to be the second Monday in October. National
+	  Heroes Day before 2014 is assumed to be the last Monday in May.
+	- The 2018 Emancipation Day move to Monday 6 August comes only from the
+	  official 2018 listing ('observed'). No legal notice was found. The file
+	  models 2018 as Aug 6 only.
+	- Thanksgiving 2014-2018 is modelled as the fourth Friday in November. This
+	  is based on the 2013 Cabinet decision and LN 44/2019 ('instead of Friday
+	  22 November'). The text of Ord. 2 of 2014 was not read.
+-->
+<holidays xmlns="https://heigl.org/holidays"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="holidays.xsd https://heigl.org/xml/xsd/holidays.xsd"
+          xmlns:xi="http://www.w3.org/2001/XInclude"
+>
+	<resources>
+		<resource href="https://www.gov.tc/agc/component/edocman/21-02-public-holidays-ordinance-2/viewdocument/2027?Itemid=" lastChecked="2026-12-11">Public Holidays Ordinance, Cap. 21.02 (Ordinance 4 of 1980 as amended up to Ordinance 5 of 2020), revised edition as at 31 March 2021</resource>
+		<resource href="https://www.gov.tc/agc/component/edocman/05-of-2020-public-holidays-amendment-ordinance/viewdocument/1419?Itemid=" lastChecked="2026-12-11">Public Holidays (Amendment) Ordinance 2020 (Ordinance 5 of 2020, gazetted 28 February 2020): JAGS McCartney Day, Thanksgiving on the last Friday in November</resource>
+		<resource href="https://www.gov.tc/agc/component/edocman/16-of-2025-public-holidays-amendment-act-2025/viewdocument/2526?Itemid=" lastChecked="2026-12-11">Public Holidays (Amendment) Act 2025 (Act 16 of 2025, gazetted 24 December 2025): Thanksgiving deleted, Constitution Day added</resource>
+		<resource href="https://www.gov.tc/agc/component/edocman/44-of-2019-public-holidays-notice/viewdocument/1408?Itemid=" lastChecked="2026-12-11">Legal Notice 44 of 2019: National Day of Thanksgiving on 29 November 2019 instead of 22 November 2019</resource>
+		<resource href="https://www.gov.tc/agc/component/edocman/10-of-2022-public-holiday-queens-birthday/viewdocument/2061?Itemid=" lastChecked="2026-12-11">Legal Notice 10 of 2022: Queen's Birthday on 3 June 2022 instead of 13 June 2022, Platinum Jubilee on 6 June 2022</resource>
+		<resource href="https://www.gov.tc/agc/component/edocman/64-of-2022-public-holiday-national-day-of-mourning-the-late-queen-elizabeth-ii/viewdocument/2123?Itemid=" lastChecked="2026-12-11">Legal Notice 64 of 2022: National Day of Mourning on 19 September 2022</resource>
+		<resource href="https://www.gov.tc/agc/component/edocman/10-of-2023-public-holiday-coronation-day-king-charles-iii-2/viewdocument/2201?Itemid=" lastChecked="2026-12-11">Legal Notice 10 of 2023: Coronation Day on 8 May 2023</resource>
+		<resource href="https://www.gov.tc/agc/component/edocman/18-of-2025-public-holiday-2025-kings-birthday/viewdocument/2482?Itemid=" lastChecked="2026-12-11">Legal Notice 18 of 2025: King's Birthday on 23 June 2025 instead of 16 June 2025</resource>
+		<resource href="https://www.gov.uk/government/news/twenty-fourth-tci-cabinet-meeting-update" lastChecked="2026-12-11">TCI Cabinet meeting update of 13 November 2013: Columbus Day renamed National Heritage Day, National Day of Thanksgiving introduced</resource>
+		<resource href="https://web.archive.org/web/20180126185141/https://gov.tc/pressoffice/999-listing-of-special-days-public-holidays-for-2018" lastChecked="2026-12-11">TCI Government press office: Listing of special days and public holidays for 2018</resource>
+		<resource href="https://en.wikipedia.org/wiki/Public_holidays_in_the_Turks_and_Caicos_Islands" lastChecked="2026-12-11">Wikipedia</resource>
+	</resources>
+	<date day="1" month="1" free="true" forwardwhen="saturday sunday" forwardto="monday">New Year's Day</date>
+	<relative day="1" month="3" relation="second monday of this month" free="true">Commonwealth Day</relative>
+	<easter offset="-2" free="true">Good Friday</easter>
+	<easter offset="1" free="true">Easter Monday</easter>
+	<date day="8" month="5" year="2023" free="true">Coronation Day</date>
+	<relative day="1" month="5" relation="last monday of this month" free="true" lastobservance="2019">National Heroes Day</relative>
+	<relative day="1" month="5" relation="last monday of this month" free="true" firstobservance="2020">JAGS McCartney Day</relative>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" lastobservance="2006">Queen's Birthday</relative>
+	<date day="18" month="6" year="2007" free="true">Queen's Birthday</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" firstobservance="2008" lastobservance="2011">Queen's Birthday</relative>
+	<date day="18" month="6" year="2012" free="true">Queen's Birthday</date>
+	<date day="17" month="6" year="2013" free="true">Queen's Birthday</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" firstobservance="2014" lastobservance="2016">Queen's Birthday</relative>
+	<date day="19" month="6" year="2017" free="true">Queen's Birthday</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" firstobservance="2018" lastobservance="2021">Queen's Birthday</relative>
+	<date day="3" month="6" year="2022" free="true">Queen's Birthday</date>
+	<date day="6" month="6" year="2022" free="true">Queen's Platinum Jubilee</date>
+	<date day="19" month="6" year="2023" free="true">King's Birthday</date>
+	<date day="17" month="6" year="2024" free="true">King's Birthday</date>
+	<date day="23" month="6" year="2025" free="true">King's Birthday</date>
+	<relative day="1" month="6" relation="second saturday of this month +2 days" free="true" firstobservance="2026">King's Birthday</relative>
+	<date day="1" month="8" free="true" lastobservance="2017" forwardwhen="saturday sunday" forwardto="monday">Emancipation Day</date>
+	<date day="6" month="8" year="2018" free="true">Emancipation Day</date>
+	<date day="1" month="8" free="true" firstobservance="2019" forwardwhen="saturday sunday" forwardto="monday">Emancipation Day</date>
+	<relative day="1" month="8" relation="last monday of this month" free="true" firstobservance="2026">Constitution Day</relative>
+	<date day="19" month="9" year="2022" free="true">National Day of Mourning</date>
+	<relative day="1" month="9" relation="last friday of this month" free="true">National Youth Day</relative>
+	<relative day="1" month="10" relation="second monday of this month" free="true" lastobservance="2013">Columbus Day</relative>
+	<relative day="1" month="10" relation="second monday of this month" free="true" firstobservance="2014">National Heritage Day</relative>
+	<relative day="1" month="11" relation="fourth friday of this month" free="true" firstobservance="2014" lastobservance="2018">National Day of Thanksgiving</relative>
+	<date day="29" month="11" year="2019" free="true">National Day of Thanksgiving</date>
+	<relative day="1" month="11" relation="last friday of this month" free="true" firstobservance="2020" lastobservance="2025">National Day of Prayer and Thanksgiving</relative>
+	<date day="25" month="12" free="true" forwardwhen="saturday sunday" forwardto="monday">Christmas Day</date>
+	<date day="26" month="12" free="true" forwardwhen="saturday" forwardto="monday" alternateforwardwhen="sunday monday" alternateforwardto="tuesday">Boxing Day</date>
+</holidays>
