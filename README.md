@@ -191,6 +191,7 @@ Currently these countries are available:
 * Saint Martin
 * Saint Pierre and Miquelon
 * Saint Vincent and the Grenadines
+* Honduras
 
 But the list is constantly extending.
 
