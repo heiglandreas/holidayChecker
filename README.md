@@ -182,6 +182,7 @@ Currently these countries are available:
 * Curaçao
 * Sint Maarten
 * Caribbean Netherlands (Bonaire, Sint Eustatius and Saba)
+* Greenland
 
 But the list is constantly extending.
 
