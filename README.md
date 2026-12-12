@@ -176,6 +176,7 @@ Currently these countries are available:
 * Guatemala
 * El Salvador
 * Nicaragua
+* Panama
 
 But the list is constantly extending.
 
