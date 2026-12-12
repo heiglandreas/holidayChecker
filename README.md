@@ -173,6 +173,7 @@ Currently these countries are available:
 * Dominican Republic
 * Haiti
 * Puerto Rico
+* Guatemala
 
 But the list is constantly extending.
 
