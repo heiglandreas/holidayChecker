@@ -187,6 +187,7 @@ Currently these countries are available:
 * Montserrat
 * British Virgin Islands
 * United States Virgin Islands
+* Saint Barthélemy
 
 But the list is constantly extending.
 
