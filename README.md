@@ -179,6 +179,7 @@ Currently these countries are available:
 * Panama
 * Falkland Islands
 * Aruba
+* Curaçao
 
 But the list is constantly extending.
 
