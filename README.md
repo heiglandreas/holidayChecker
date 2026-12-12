@@ -175,6 +175,7 @@ Currently these countries are available:
 * Puerto Rico
 * Guatemala
 * El Salvador
+* Nicaragua
 
 But the list is constantly extending.
 
