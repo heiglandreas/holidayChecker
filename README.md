@@ -184,6 +184,7 @@ Currently these countries are available:
 * Caribbean Netherlands (Bonaire, Sint Eustatius and Saba)
 * Greenland
 * Anguilla
+* Montserrat
 
 But the list is constantly extending.
 
