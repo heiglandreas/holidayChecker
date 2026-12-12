@@ -178,6 +178,7 @@ Currently these countries are available:
 * Nicaragua
 * Panama
 * Falkland Islands
+* Aruba
 
 But the list is constantly extending.
 
