@@ -9,7 +9,7 @@
     <easter offset="-2" free="true">Langfredag</easter>
     <easter offset="0" free="true">Påskedag</easter>
     <easter offset="1" free="true">Anden påskedag</easter>
-    <easter offset="25" free="true">Store bededag</easter>
+    <easter offset="26" free="true" lastobservance="2023" comment="Abolished from 2024 on">Store bededag</easter>
     <easter offset="39" free="true">Kristi Himmelfartsdag</easter>
     <easter offset="49" free="true">Pinsedag</easter>
     <easter offset="50" free="true">Anden Pinsedag</easter>
