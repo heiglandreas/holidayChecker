@@ -6,10 +6,10 @@
     <date day="1" month="1" free="true">New Year's Day</date>
     <date day="17" month="3" free="true">Saint Patrick's Day</date>
     <easter offset="1" free="true">Easter Monday</easter>
-    <relative day="1" month="5" relation="first monday" free="true">May Day</relative>
-    <relative day="1" month="6" relation="first monday" free="true">June Holiday</relative>
-    <relative day="1" month="8" relation="first monday" free="true">August Holiday</relative>
-    <relative day="1" month="8" relation="last monday" free="true">October Holiday</relative>
+    <relative day="1" month="5" relation="first monday of this month" free="true">May Day</relative>
+    <relative day="1" month="6" relation="first monday of this month" free="true">June Holiday</relative>
+    <relative day="1" month="8" relation="first monday of this month" free="true">August Holiday</relative>
+    <relative day="1" month="10" relation="last monday of this month" free="true">October Holiday</relative>
     <date day="25" month="12" free="true">Christmas Day</date>
     <date day="26" month="12" free="true">Saint Stephen's Day</date>
     <resources>
