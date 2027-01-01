@@ -10,8 +10,8 @@
     <easter offset="-1" free="true">Easter Saturday</easter>
     <easter offset="0" free="true">Easter Sunday</easter>
     <date day="25" month="4" free="true">Anzac Day</date>
-    <relative day="1" month="6" relation="second monday" free="true">Kings Birthday</relative>
-    <relative day="1" month="10" relation="first monday" free="true">Labour Day</relative>
+    <relative day="1" month="6" relation="second monday of this month" free="true">Kings Birthday</relative>
+    <relative day="1" month="10" relation="first monday of this month" free="true">Labour Day</relative>
     <date day="26" month="12" free="true" forwardwhen="saturday sunday" forwardto="monday">Boxing Day</date>
     <xi:include href="AU.xml" parse="xml" xpointer="xpointer(*/*)">
         <xi:fallback></xi:fallback>

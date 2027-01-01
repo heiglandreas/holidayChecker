@@ -9,9 +9,9 @@
     </resources>
     <date day="25" month="4" free="true">Anzac Day</date>
     <relative day="31" month="1" free="true" relation="second monday" comment="Hobart area only" restriction="Hobart area only">Royal Hobart Regatta</relative>
-    <relative day="1" month="3" relation="second monday" free="true">Eight Hours Day</relative>
+    <relative day="1" month="3" relation="second monday of this month" free="true">Eight Hours Day</relative>
     <easter offset="2" free="true" restriction="Public Service employees or where defined in Employment Agreement/Award">Easter Tuesday</easter>
-    <relative day="1" month="6" relation="second monday" free="true">Kings Birthday</relative>
+    <relative day="1" month="6" relation="second monday of this month" free="true">Kings Birthday</relative>
     <relative day="31" month="10" relation="first monday" free="true" restriction="Not Hobart area">Recreation Day</relative>
     <date day="26" month="12" free="true" forwardwhen="saturday sunday" forwardto="monday">Boxing Day</date>
     <xi:include href="AU.xml" parse="xml" xpointer="xpointer(*/*)">
